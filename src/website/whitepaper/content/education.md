@@ -5,444 +5,446 @@ article_kind: industry
 article_latest: true
 article_series: education
 article_summary: >-
-  AI use is now routine in New Zealand education, but the sector is still
-  building the policies, assessment models and evidence needed to show that
-  access improves learning rather than simply scaling activity.
-article_updated_at: '2026-11-01T20:47:53+13:00'
+  New Zealand education is moving from informal AI use to bounded, funded
+  deployments and formal assessment redesign. Adoption is broad, but independent
+  evidence of better learning, lower workload or improved equity remains
+  limited.
+article_updated_at: '2026-12-02T06:41:09+13:00'
 article_version: false
 description: >-
-  AI use is now routine in New Zealand education, but the sector is still
-  building the policies, assessment models and evidence needed to show that
-  access…
+  New Zealand education is moving from informal AI use to bounded, funded
+  deployments and formal assessment redesign. Adoption is broad, but
+  independent…
 permalink: /whitepaper/education/
 title: AI in Education
 ---
 
 # AI in Education in New Zealand: A Living Whitepaper
 
-AI use is now routine in New Zealand education, but the sector is still building the policies, assessment models and evidence needed to show that access improves learning rather than simply scaling activity.
+New Zealand education is moving from informal AI use to bounded, funded deployments and formal assessment redesign. Adoption is broad, but independent evidence of better learning, lower workload or improved equity remains limited.
 
 ## Executive Summary
 
-New Zealand education has moved further from experimentation towards managed AI adoption, particularly in tertiary education and national assessment. However, the strongest evidence still concerns usage, procurement, platform development and policy activity—not improved learning outcomes.
+New Zealand education has continued its shift from experimentation towards managed AI adoption. The most significant change since the previous update is that AI is now visible in a nationally funded school intervention: the Ministry of Education’s Scribo writing programme has moved from trial activity to a targeted deployment involving more than 650 registered schools. A broader Years 6–8 universal writing-tool rollout is planned for Term 2 2027, subject to further assurance work. ([Writing Acceleration Supports](https://newzealandcurriculum.tahurangi.education.govt.nz/writing-acceleration-supports/5637308076.p)) ([Universal Writing Tool](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/writing-acceleration-supports/5637308076.p?domain=newzealandcurriculum.tahurangi.education.govt.nz))
 
-The latest national school evidence remains the Education Review Office’s July 2026 review. It found that 93% of school leaders use AI, more than four in five teachers use it, and most schools remain in an “unplanned” rather than strategic stage. Only 28% of leaders reported having guidance for teachers’ AI use, and only 26% reported rules for students’ AI use in learning. ([ERO: *Ready or not*](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence)) ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+The evidence base is also becoming more nuanced:
 
-The main developments since the previous update are:
+- The Education Review Office found widespread school use: 93% of school leaders use AI, three in four students report using it for schoolwork, and around three-quarters of schools remain in an unplanned rather than strategic stage. Only 26% of school leaders reported rules for student AI use in learning. ([ERO: *Ready or not*](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report)) ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report?utm_source=openai))
+- PISA 2025 provides a contrasting but not necessarily inconsistent picture: New Zealand 15-year-olds reported AI use for learning at around the OECD average, while 42% said they had never or almost never used AI to draft assignment text, compared with 32% across the OECD. Students who had never used AI for learning had higher average science scores, but this is an observational association, not evidence that avoiding AI causes higher achievement. ([PISA 2025: Science](https://www.educationcounts.govt.nz/publications/schooling/pisa-2025-science-achievement-and-experiences-of-15-year-olds)) ([educationcounts.govt.nz](https://www.educationcounts.govt.nz/publications/schooling/pisa-2025-science-achievement-and-experiences-of-15-year-olds?utm_source=openai))
+- Tertiary providers are formalising assessment models and AI governance. The University of Auckland and AUT are implementing two-lane or two-channel approaches that distinguish assessments where AI is restricted from those where its use is permitted and evaluated. Massey University has proposed retiring a standalone generative-AI assessment policy and distributing its functions across verified assessment, academic-integrity and teaching resources. ([University of Auckland](https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-ai.html)) ([AUT](https://www.aut.ac.nz/about/teaching-learning-and-assessment/generative-ai-and-assessment-at-aut)) ([Massey Academic Board](https://www.massey.ac.nz/documents/2492/21_October_2026_Academic_Board_Meeting_-_Part_I.pdf)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-ai.html))
+- The TEC procurement for tertiary AI licences remains a procurement process rather than evidence of a national service. The public listing still records the tender as closed, without naming suppliers, participating institutions, licence volumes or a deployment timetable. ([TEC procurement notice](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091)) ([gets.govt.nz](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091))
+- Research and professional learning are becoming more structured. The University of Canterbury has launched the CLEAR research programme on critical literacies, equity and AI, while the SAIL 2.0 framework offers an Aotearoa-informed scaffold for AI literacy across education. ([CLEAR](https://www.canterbury.ac.nz/about-uc/our-structure/faculties/education-faculty/education-research/education-research-programmes-/clear--critical-literacies--equity-and-ai-research)) ([SAIL Framework 2.0](https://academyex.ac.nz/app/uploads/sites/2/2026/10/the-sail-framework-2-0-ai-literacy-in-education-1.pdf)) ([canterbury.ac.nz](https://www.canterbury.ac.nz/about-uc/our-structure/faculties/education-faculty/education-research/education-research-programmes-/clear--critical-literacies--equity-and-ai-research))
 
-- The [TEC procurement for tertiary AI licences and capability building](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091) closed on 23 October 2026. It remains a procurement process, not evidence of sector-wide deployment. No selected supplier, participation rate or go-live arrangement is identified in the public notice. ([gets.govt.nz](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091&utm_source=openai))
-- The senior-secondary curriculum has moved from announcement towards publication. Final Years 11–13 subjects began being released in October, while Applied Intelligent Systems remains under development for planned delivery from 2029. ([Tāhūrangi: Years 11–13 curriculum](https://tahurangi.education.govt.nz/years-11-13-curriculum)) ([Industry-led subjects](https://newzealandcurriculum.tahurangi.education.govt.nz/industry-led-subjects/5637386076.p)) ([tahurangi.education.govt.nz](https://tahurangi.education.govt.nz/first-group-final-years-tau-11-13-subjects-now-available?utm_source=openai))
-- NZQA’s Automated Text Scoring system has now been independently reviewed following its first live production marking run in 2026. The review supports continued use for the defined Literacy Writing assessment, while stressing that transfer to other standards would require separate validation and ongoing human oversight. ([NZCER review](https://www.nzcer.org.nz/research/publications/nzqa-automated-text-scoring-review-aug-2026?language=en)) ([nzcer.org.nz](https://www.nzcer.org.nz/research/publications/nzqa-automated-text-scoring-review-aug-2026?language=en&utm_source=openai))
-- Tertiary providers are making institutional AI environments more visible. AUT reports that more than 4,000 staff can use multiple AI models through AUTGPT, while MIT and Unitec report more than 50 Ako AI Agents supporting approximately 3,000 users. Both figures are institution-reported and do not demonstrate learning gains. ([AUT](https://www.aut.ac.nz/news/stories/claude-meetup-returns-to-aut)) ([Unitec](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/)) ([aut.ac.nz](https://www.aut.ac.nz/news/stories/claude-meetup-returns-to-aut))
-- New research activity is increasingly focused on AI literacy, authentic assessment and locally grounded implementation rather than whether AI should be used at all. The University of Canterbury launched research into GenAI in higher education, while Auckland researchers have linked AI literacy to misinformation resilience and critical evaluation. ([University of Canterbury](https://www.canterbury.ac.nz/news-and-events/news/2026/innovative-uc-research-takes-a-closer-look-at-ai-in-education-)) ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/10/05/AI-can-fake-almost-anything-but-kids-can-be-taught-to-spot-it.html)) ([canterbury.ac.nz](https://www.canterbury.ac.nz/news-and-events/news/2026/innovative-uc-research-takes-a-closer-look-at-ai-in-education-))
-
-The overall picture is therefore one of **broad use, selective operational maturity and limited outcome evidence**. New Zealand is developing the infrastructure to manage AI, but has not yet established that AI is improving achievement, reducing inequity or lowering workload after verification and governance costs are included.
+The overall assessment remains cautious: **AI adoption is broad, but evidence of educational benefit is still narrow and uneven**. New Zealand now has operating examples in targeted writing support, national assessment and tertiary tutoring. It does not yet have strong independent evidence that these deployments improve achievement at scale, reduce teacher workload after verification costs, or narrow inequities.
 
 ## What Has Changed Since the Last Update
 
-### School adoption is better measured, but not more strategically coordinated
+### A nationally funded school AI deployment is now operating at meaningful scale
 
-The ERO report published on 30 July 2026 provides a more detailed baseline than the earlier summary of school adoption.
+The Ministry’s use of Scribo is the clearest new evidence of AI operating beyond isolated school pilots.
 
-Its findings show a clear division between individual use and institutional readiness:
+Scribo is being used as a targeted writing-acceleration intervention for Years 6–10 students who are not yet meeting curriculum expectations. The programme includes pre-intervention assessment, a proposed learning pathway, teacher review, student activity and post-intervention assessment. The Ministry states that more than 650 state and state-integrated schools have registered for the programme. ([Writing Acceleration Supports](https://newzealandcurriculum.tahurangi.education.govt.nz/writing-acceleration-supports/5637308076.p)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/writing-acceleration-supports/5637308076.p?domain=newzealandcurriculum.tahurangi.education.govt.nz))
 
-- 93% of school leaders reported using AI.
-- More than four in five teachers reported using AI.
-- Leaders most commonly used AI for communications, summarising information and creating learning resources.
-- Teachers mainly used it to tailor resources and develop lesson plans.
-- Only 28% of leaders reported having guidance for teachers’ AI use.
-- Only 26% reported having rules for students’ AI use in learning.
-- Around three-quarters of schools were categorised as “unplanned”.
-- Around seven in ten leaders reported that their school did not have a policy covering data privacy and security for teachers’ AI use. ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+Registration is not the same as active use by every school or student. The programme is delivered in cohorts, access is based on identified need, and demand may exceed availability. Nevertheless, this is a material progression from a pilot or procurement announcement: the tool is available through a Ministry-funded service, with professional learning and implementation support.
 
-The report also provides a more balanced account of impact. Fifty-five percent of teachers said AI was making their work easier, while 57% of teachers believed current student use was negatively affecting critical thinking. The positive and negative effects depended heavily on how students used AI: idea generation, problem-solving and checking work were viewed more favourably than using AI to produce assessed work. ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+The next phase is broader. On 17 November 2026, the Ministry opened applications for a universal Scribo writing tool for Years 6–8 students already working at their curriculum year level. Licences are intended to be available from Term 2 2027 for the remainder of the school year. The Ministry says additional security, privacy and assurance activities must be completed before this wider rollout. ([Universal Writing Tool](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p))
 
-This strengthens the previous edition’s conclusion that **use is widespread, but strategy is uneven**. There is no evidence yet that the October curriculum releases or updated guidance have materially changed this national pattern.
+This creates an important distinction:
 
-### Senior-secondary curriculum implementation has become more concrete
+- **Targeted deployment:** operating through the Years 6–10 acceleration programme.
+- **Universal deployment:** applications open, but delivery deferred until Term 2 2027 and still subject to assurance.
+- **Impact evidence:** mainly supplier- and provider-reported, with no independent national evaluation yet located.
 
-The senior-secondary reform is no longer only a future policy direction. On 8 October 2026, the Ministry released the first group of final Years 11–13 subjects, followed by further releases later in October. The updated curriculum is intended to be implemented progressively from 2028 to 2030. ([First group of final subjects](https://tahurangi.education.govt.nz/first-group-final-years-tau-11-13-subjects-now-available)) ([tahurangi.education.govt.nz](https://tahurangi.education.govt.nz/first-group-final-years-tau-11-13-subjects-now-available?utm_source=openai))
+The Ministry’s own privacy assessment records that Scribo uses AI for adaptive writing support, real-time assessment and teacher-facing suggestions. It also records the use of student personal information for reporting and measuring intervention effectiveness. That makes privacy, retention, data location, Māori data considerations and outcome evaluation central to the programme’s legitimacy. ([Ministry privacy assessment](https://web-assets.education.govt.nz/s3fs-public/2026-09/GEMS-48810%20-%20Appendix%20A%20-%20REDACTED.pdf)) ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2026-09/GEMS-48810%20-%20Appendix%20A%20-%20REDACTED.pdf?VersionId=gs7D_3rTZXGf0JiFtFnTwjajt5gdfKGQ&utm_source=openai#page=113))
 
-The timetable remains:
+### Student use is widespread, but not uniformly intensive
 
-- 2028: updated Year 11 curriculum and Foundational Award.
-- 2029: Year 12 curriculum, new Zealand Certificate of Education and planned Year 12 industry-led subjects.
-- 2030: Year 13 curriculum, New Zealand Advanced Certificate of Education and planned Year 13 industry-led subjects. ([Years 11–13 curriculum timeline](https://tahurangi.education.govt.nz/years-11-13-curriculum)) ([tahurangi.education.govt.nz](https://tahurangi.education.govt.nz/years-11-13-curriculum?utm_source=openai))
+The previous update emphasised high teacher and leader use. The latest evidence allows a clearer separation between adult adoption, student access and student dependence.
 
-Applied Intelligent Systems is now described in more specific terms. The subject is intended to cover practical use and evaluation of intelligent systems, including workflows, agents, machine learning and large language models. Students are expected to learn not only how to build systems with low- and no-code tools, but also how to identify failure, evaluate outputs and determine when human oversight is required. ([Applied Intelligent Systems profile](https://newzealandcurriculum.tahurangi.education.govt.nz/industry-led-subjects/5637386076.p)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/industry-led-subjects/5637386076.p?utm_source=openai))
+ERO found that three in four students use AI for schoolwork. The most common uses were finding information and generating ideas. Secondary students reported more frequent use for checking work, summarising documents, language support, problem-solving and writing essays. One in five primary students and two in five secondary students reported using AI in ways they knew they should not for assessments or tests. ([ERO student findings](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report)) ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
 
-This remains a **curriculum development programme**, not an operating subject. Subject development is scheduled through 2027, with consultation and operational design still to come.
+PISA 2025, however, found that New Zealand students reported relatively low AI use for schoolwork compared with many participating systems. Forty-two percent said they had never or almost never used AI to draft text for assignments, compared with 32% across the OECD. These results cover a different population, instrument and period from ERO’s school review, so they should not be treated as a direct contradiction. ERO measured whether students reported using AI for various purposes; PISA measured frequency of use among 15-year-olds in English-medium schools. ([PISA 2025: Science](https://www.educationcounts.govt.nz/publications/schooling/pisa-2025-science-achievement-and-experiences-of-15-year-olds)) ([educationcounts.govt.nz](https://www.educationcounts.govt.nz/publications/schooling/pisa-2025-science-achievement-and-experiences-of-15-year-olds?utm_source=openai))
 
-### The tertiary procurement has passed its first evidence gate—but not the deployment gate
+The combined picture is more useful than either figure alone:
 
-The TEC’s request for proposals closed on 23 October 2026. The tender sought enterprise-grade generative-AI services for staff and students across universities, polytechnics and wānanga, potentially covering up to approximately 420,000 people for evaluation and pricing purposes. It also sought implementation support, governance, identity management, privacy controls and capability building. ([gets.govt.nz](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091&utm_source=openai))
+- AI is now accessible and used by a large majority of students.
+- Use is not necessarily daily, universal or equally distributed.
+- Students use AI for legitimate support as well as inappropriate substitution.
+- The educational effect depends heavily on the task and the level of student independence.
+- National data does not yet establish whether frequent AI use improves or weakens learning over time.
 
-The public notice currently shows the tender as closed. It does not identify:
+### Tertiary policy is shifting from prohibition to assessment architecture
 
-- The selected supplier or suppliers.
-- The participating tertiary education organisations.
-- The final commercial terms.
-- The number of licences to be activated.
-- Any deployment or evaluation timetable.
+The most significant tertiary change is not a single platform or supplier. It is the emergence of common design patterns for assessment.
 
-The distinction matters. The tender demonstrates that the sector is preparing for managed access at scale, but it does not show that a national AI service is operating or that institutions have adopted a common platform.
+The University of Auckland’s two-lane model distinguishes controlled assessments, where AI is restricted by default, from other assessments where AI use is permitted. From 2027, all courses are expected to identify which assessments fall into each lane. ([University of Auckland student guidance](https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-ai.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-ai.html))
 
-The procurement is also part of a broader policy direction. TEC’s 2027 plan guidance asks tertiary education organisations to explain how they will embrace AI in programme development, research and teaching in a manner equivalent to the Public Service AI Framework. This creates an expectation that AI should be addressed in institutional planning, even where the form of adoption remains locally determined. ([TEC Plan Guidance 2027](https://www.tec.govt.nz/assets/Forms-templates-and-guides/Plan-guidance/2027/Plan-Guidance-2027.pdf)) ([tec.govt.nz](https://www.tec.govt.nz/assets/Forms-templates-and-guides/Plan-guidance/2027/Plan-Guidance-2027.pdf))
+AUT uses a similar two-channel approach. Its first channel covers assessments completed under defined conditions without AI; its second covers assessments where AI may be used, but where the learning process must be understood, observed and evidenced beyond the final submission. AUT describes this as a whole-of-institution assessment-redesign programme rather than a detection strategy. ([AUT assessment approach](https://www.aut.ac.nz/about/teaching-learning-and-assessment/generative-ai-and-assessment-at-aut)) ([aut.ac.nz](https://www.aut.ac.nz/about/teaching-learning-and-assessment/generative-ai-and-assessment-at-aut))
 
-### NZQA’s automated marking evidence has matured
+Massey University has proposed retiring its standalone Generative Artificial Intelligence in Assessment Policy because its verified-assessment policy, academic-integrity procedures and educator resources now cover the relevant functions. This is a sign of policy consolidation rather than retreat from AI governance. ([Massey Academic Board paper](https://www.massey.ac.nz/documents/2492/21_October_2026_Academic_Board_Meeting_-_Part_I.pdf)) ([massey.ac.nz](https://www.massey.ac.nz/documents/2492/21_October_2026_Academic_Board_Meeting_-_Part_I.pdf#page=16))
 
-NZQA’s Automated Text Scoring system has moved beyond a pilot. It was used as the production marking model for the Literacy Writing assessment in Assessment Event 1 in 2026, with human marking retained for quality assurance and cases near achievement boundaries.
+At UCOL, principles, policy and procedures had been developed and consulted on by November 2026. The institution also reported developing permissions for limited use of AI agents in marking and moderation, alongside staff training. The document indicates a policy nearing implementation, not evidence that AI marking is already operating across all UCOL assessment. ([UCOL Council paper](https://www.ucol.ac.nz/media/v2cdw4ts/2026-november-2-ucol-council-meeting-agenda.pdf)) ([ucol.ac.nz](https://www.ucol.ac.nz/media/v2cdw4ts/2026-november-2-ucol-council-meeting-agenda.pdf?v=639291636482100000#page=28))
 
-The August 2026 NZCER review found:
+### The research agenda is becoming more locally grounded
 
-- 79.6% exact agreement between automated and human scores at rubric-element level.
-- 99.8% exact-or-adjacent agreement at rubric-element level.
-- 84.5% of total scores within one point of the corresponding human score.
-- A total-score Quadratic Weighted Kappa of 0.872.
-- No substantial differences in agreement across the demographic groups examined.
+The University of Canterbury’s CLEAR programme, launched on 23 November 2026, brings together research on AI literacy, equity, epistemic justice, culturally sustaining assessment and teacher knowledge. Its projects include comparisons of AI and human assessment, teacher readiness across Oceania, and the development of a scaffolded AI literacy framework. ([CLEAR research programme](https://www.canterbury.ac.nz/about-uc/our-structure/faculties/education-faculty/education-research/education-research-programmes-/clear--critical-literacies--equity-and-ai-research)) ([canterbury.ac.nz](https://www.canterbury.ac.nz/about-uc/our-structure/faculties/education-faculty/education-research/education-research-programmes-/clear--critical-literacies--equity-and-ai-research))
 
-The review considered the model fit for continued operational use in this assessment. It did not establish that the approach could be transferred automatically to other subjects. Each additional use would require its own model design, rubric alignment, training data, fairness testing, validation and ongoing oversight. The reported statistics also came from purposively selected quality-assurance samples and should not be treated as estimates of performance across every response. ([NZCER review](https://www.nzcer.org.nz/research/publications/nzqa-automated-text-scoring-review-aug-2026?language=en)) ([nzcer.org.nz](https://www.nzcer.org.nz/research/publications/nzqa-automated-text-scoring-review-aug-2026?language=en&utm_source=openai))
+This builds on SAIL 2.0, developed by researchers from the University of Canterbury, AUT and academyEX. The framework separates AI concepts, applied and technical skills, and AI digital citizenship. It includes competencies relating to social, cultural and ethical issues, risks and mitigation, and critical judgement—not simply prompt-writing or tool operation. ([SAIL Framework 2.0](https://academyex.ac.nz/app/uploads/sites/2/2026/10/the-sail-framework-2-0-ai-literacy-in-education-1.pdf)) ([academyex.ac.nz](https://academyex.ac.nz/app/uploads/sites/2/2026/10/the-sail-framework-2-0-ai-literacy-in-education-1.pdf#page=2))
 
-This is stronger evidence than the earlier vendor- and agency-reported claims of accuracy. It still supports a narrow conclusion: AI can operate responsibly in a bounded assessment workflow when the task, scoring model, data, escalation process and accountability are clearly defined.
-
-### Tertiary institutions are moving from pilots to governed platforms
-
-The previous update identified institutional communities and agent projects. Since then, more providers have published evidence of operational infrastructure.
-
-AUT reports that AUTGPT now gives more than 4,000 staff access to Claude, ChatGPT, Gemini and other tools through a central environment. The stated purpose is to replace fragmented personal accounts with a more controlled university setting. AUT’s public principles also emphasise equitable access, academic integrity, human-centred design, security and Māori and Indigenous data responsibilities. These are self-reported institutional claims; public evidence of usage rates, cost, workload reduction or learning impact is limited. ([AUTGPT report](https://www.aut.ac.nz/news/stories/claude-meetup-returns-to-aut)) ([AUT AI principles](https://www.aut.ac.nz/about/ai-at-aut/auts-ai-approach-and-principles)) ([aut.ac.nz](https://www.aut.ac.nz/news/stories/claude-meetup-returns-to-aut))
-
-MIT and Unitec report a more developed agent ecosystem. Their Ako AI Agents project now includes more than 50 agents, approximately 3,000 users and more than 8,000 conversations across teaching, assessment design, student services and multiple disciplines. The institutions describe a lifecycle approach in which agents have defined purposes, data sources, usage monitoring and review processes. The figures and impact claims are provider-reported. ([unitec.ac.nz](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/?utm_source=openai))
-
-These examples indicate that institutional maturity is beginning to mean more than purchasing licences. It includes a managed environment, use-case selection, staff capability, agent approval, data controls and continuing review.
+The significance is strategic. New Zealand’s emerging AI education research is increasingly concerned with language, culture, equity, learner agency and institutional power. The main limitation is that much of this work remains at the framework, research or capability-building stage rather than producing evaluated classroom interventions.
 
 ## Current State of AI Adoption
 
-### Schools: high use, low consistency
+### Schools: high individual use, uneven institutional control
 
-Schools are the most important area of adoption by population, but also the area with the weakest institutional consistency.
+The latest ERO findings remain the strongest national school evidence. Ninety-three percent of school leaders use AI, and more than four in five teachers use it. Common uses include:
 
-AI is being used mainly for:
-
-- Lesson and unit planning.
-- Adapting resources.
 - Drafting communications.
 - Summarising information.
-- Generating learning materials.
-- Supporting brainstorming and formative feedback.
-- School administration and policy drafting.
+- Creating learning resources.
+- Lesson and curriculum planning.
+- Adapting resources for different learners.
+- Generating ideas and formative feedback.
 
-The Ministry’s guidance continues to require human responsibility, output checking, data minimisation and attention to cultural bias. It specifically warns that many AI models are likely to be weak in mātauranga Māori, te reo Māori, Pacific languages and Polynesian cultures. ([Ministry generative-AI guidance](https://www.education.govt.nz/education-professionals/schools-year-0-13/digital-technology/generative-ai)) ([education.govt.nz](https://www.education.govt.nz/education-professionals/schools-year-0-13/digital-technology/generative-ai?trk=article-ssr-frontend-pulse_little-text-block))
+The gap is between individual activity and school-level management. Around three-quarters of schools were categorised as unplanned. Only 28% of leaders reported guidance for teacher AI use, and only 26% reported rules for student AI use in learning. Around seven in ten leaders said their school lacked a privacy and security policy for teachers’ AI use. ([ERO summary report](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report)) ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report?utm_source=openai))
 
-N4L’s 2025 Touchpoint survey provides a supplementary, self-reported view. Among 622 responding schools, 55% said they were confident and ready to use AI tools, while 45% said they were not confident or ready. The most common uses were lesson planning, research and material generation. This survey is useful as a sector signal but is not a readiness audit, and it is not directly comparable with ERO’s larger multi-stakeholder review. ([N4L Touchpoint](https://n4l.co.nz/support/reports-insights/touchpoint/)) ([n4l.co.nz](https://n4l.co.nz/support/reports-insights/touchpoint/?utm_source=openai))
+Capability remains a system-wide constraint:
 
-The school system therefore remains two-speed:
+- 56% of leaders said they did not know enough to use AI tools properly.
+- 45% of teachers reported the same concern.
+- Around half of leaders and teachers said they lacked clear guidance.
+- Around half of leaders and teachers did not consider AI tools sufficiently trustworthy or reliable.
 
-- Individual teacher use is normal.
-- School-wide rules are inconsistent.
-- Professional learning is uneven.
-- Data and privacy governance is incomplete.
-- Assessment authenticity is absorbing additional staff time.
-- Evidence of improved student achievement is absent.
+The school system is therefore not simply “behind” or “ahead”. It is differentiated:
 
-### Tertiary education: managed access is emerging
+- Some schools have formal policies, AI champions and professional learning.
+- Some rely on individual teachers to set expectations.
+- Some use AI mainly for administrative efficiency.
+- Some are beginning to embed AI literacy and assessment redesign.
+- Smaller and rural schools may have fewer staff to sustain a champion-based model.
 
-Tertiary adoption is more institutionally visible than school adoption, although it remains uneven across providers.
+### Targeted learning tools are more mature than general-purpose classroom AI
 
-The main adoption layers are now:
+Scribo represents a different category of school adoption from teachers using ChatGPT or Gemini. It is a bounded intervention with:
 
-1. Institution-level academic-integrity and assessment policies.
-2. Central AI environments such as AUTGPT.
-3. Course-specific agents such as Ako AI Agents.
-4. Staff development, communities of practice and AI literacy programmes.
-5. Research into assessment redesign and learning effects.
-6. Sector-level procurement and quality-assurance expectations.
+- A defined learner population.
+- A specific curriculum goal.
+- A prescribed programme length.
+- Teacher involvement.
+- Diagnostic and post-intervention assessments.
+- Ministry funding and implementation support.
+- A procurement and privacy-assurance process.
 
-NZQA’s tertiary self-review process for July 2026 to July 2027 has “Use of Generative AI in Delivery and Assessment” as its thematic question. Providers are being asked to report on opportunities identified, activities undertaken, outcomes and future actions. This is an important shift because AI is becoming part of routine quality-improvement reporting rather than being treated only as an academic-integrity problem. ([NZQA tertiary self-review](https://www2.nzqa.govt.nz/tertiary/quality-assurance/self-review/summary-report/)) ([www2.nzqa.govt.nz](https://www2.nzqa.govt.nz/tertiary/quality-assurance/self-review/summary-report/?utm_source=openai))
+That makes it more evaluable than open-ended classroom use. It also creates higher expectations. If the Ministry expands Scribo to more than 200,000 Years 6–8 students as indicated in Budget 2026 material, it will need evidence on writing achievement, teacher workload, student engagement, accessibility and differential effects across Māori, Pacific, disabled, rural and lower-income learners. ([Budget 2026](https://www.education.govt.nz/our-work/publications/corporate-documents/budget-2026/investing-secondary-achievement)) ([Universal Writing Tool](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p)) ([beehive.govt.nz](https://www.beehive.govt.nz/sites/default/files/2026-05/Budget%202026%20Brochure.pdf?utm_source=openai#page=2))
 
-The main limitation is that provider reporting will not automatically create comparable national evidence. Institutions may define “use”, “activity” and “outcome” differently, and many reported outcomes are likely to remain descriptive or perception-based.
+At present, claims of significant acceleration, improved writing and reduced marking workload are largely provider- or school-reported. EDconnect describes positive results from trials and classroom use, but an independent evaluation of the Ministry-funded programme has not been located. ([EDconnect Scribo information](https://edconnect.co.nz/scribo-for-learning/)) ([edconnect.co.nz](https://edconnect.co.nz/scribo-for-learning/))
 
-### Assessment: process evidence is becoming central
+### Tertiary education: governed access and agentic systems are emerging
 
-The Ministry’s 2026 assessment-design guidance gives schools a clearer framework for assessment in the presence of GenAI.
+Tertiary adoption is more visible institutionally than school adoption. Current activity includes:
 
-It recommends:
+1. Centralised AI environments and approved access.
+2. Course-specific AI agents.
+3. Academic-integrity and assessment redesign.
+4. AI literacy modules for staff and students.
+5. Institutional governance policies.
+6. Research into AI literacy, feedback and marking.
+7. Sector-level procurement.
 
-- Considering the entire assessment process, not only the final submission.
-- Using checkpoints, milestones and progress discussions.
-- Stating clearly whether, when and how AI may be used.
-- Designing tasks around interpretation, contextual judgement and ethical reasoning.
-- Connecting assessments to authentic, meaningful contexts.
-- Preserving student voice through journals, process logs, oral explanations and reflections. ([Assessment design guidance](https://web-assets.education.govt.nz/s3fs-public/2026-05/1504%20Assessment%20Design%20AI%20Guidance_04.pdf)) ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2026-05/1504%20Assessment%20Design%20AI%20Guidance_04.pdf?VersionId=vg6nrzYmNkAM6VenJrjNExZK0a9cl9uI))
+MIT and Unitec report more than 50 Ako AI Agents, around 3,000 users and more than 8,000 conversations across nursing, engineering, business, animal sciences, trades, student services and assessment design. The project is a substantial operating deployment, but the figures and impact claims are institution-reported. Usage numbers do not establish learning gains, improved retention or reduced workload. ([Ako AI Agents](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/)) ([unitec.ac.nz](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/))
 
-This is consistent with the practices reported by Aotea College and Hobsonville Point Secondary School. Both schools introduced checkpoints, staff professional learning, clearer authenticity expectations and verbal questioning. Hobsonville Point reported a significant reduction in inappropriate AI use in assessments, but this is a school case study and the result has not been independently evaluated. ([Aotea College case study](https://web-assets.education.govt.nz/s3fs-public/2025-03/GenAI%20Case%20Study%20Aotea%20College_MAR2025.pdf)) ([Hobsonville Point case study](https://web-assets.education.govt.nz/s3fs-public/2025-03/GenAI%20Case%20Study%20Hobsonville%20Point%20Secondary%20School_MAR2025.pdf)) ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2025-03/GenAI%20Case%20Study%20Aotea%20College_MAR2025.pdf?VersionId=5GxHb4y0Sf7ai__xrb.RLBfjZJY4XsJf))
+Institutional governance is also broadening beyond academic integrity. The University of Otago’s AI governance policy covers procurement, development, deployment and use. It assigns responsibilities to Council, committees and Senate, requires risk assessment for confidential data, and explicitly addresses Te Tiriti o Waitangi, Te Ao Māori principles, Pacific values, privacy, security, bias and environmental impact. ([University of Otago AI Governance Policy](https://www.otago.ac.nz/administration/policies/policy-collection/ai-governance-policy)) ([otago.ac.nz](https://www.otago.ac.nz/administration/policies/policy-collection/ai-governance-policy))
 
-At national assessment level, GenAI remains prohibited in NCEA external assessment. For internal assessment, schools must have authenticity policies and determine acceptable use in relation to each standard. NZQA advises against relying on AI detectors as definitive evidence because of false positives and recommends teacher knowledge of students, process evidence and follow-up conversations. ([NZQA AI guidance](https://www2.nzqa.govt.nz/ncea/ncea-for-teachers-and-schools/managing-national-assessment-in-schools/ai-guidance/)) ([www2.nzqa.govt.nz](https://www2.nzqa.govt.nz/ncea/ncea-for-teachers-and-schools/managing-national-assessment-in-schools/ai-guidance/?utm_source=openai))
+The TEC procurement could accelerate this pattern across the sector, but its eventual effect will depend on institutional participation and the quality of implementation support. The public tender was designed to preserve institutional choice, so it is unlikely to produce a single uniform national platform even if arrangements are established.
 
-### Curriculum: AI literacy is becoming broader and more applied
+### Assessment and national qualifications: the strongest operating evidence remains narrow
 
-AI is being addressed through several curriculum channels:
+NZQA’s Automated Text Scoring system remains the clearest example of production AI in a consequential education workflow. It is used alongside human marking, quality checks and boundary review for the Literacy Writing assessment. NZQA reports that AI-supported processes shortened result turnaround times and that substantial human checking remains in place. ([NZQA Automated Text Scoring](https://www2.nzqa.govt.nz/about-us/strategies-projects/ats/)) ([NZQA AI marking information](https://www2.nzqa.govt.nz/about-us/official-information/oia/information-releases/)) ([www2.nzqa.govt.nz](https://www2.nzqa.govt.nz/about-us/strategies-projects/ats/?utm_source=openai))
 
-- General technology and digital learning.
-- Critical evaluation of information and misinformation.
-- Digital citizenship and ethical reasoning.
-- The new senior-secondary curriculum.
-- Applied Intelligent Systems as an industry-led subject.
-- Tertiary programmes and workforce-oriented short courses.
+Budget 2026 provides $2.1 million for the first phase of pilots and proofs of concept for AI and machine learning in NCEA and New Zealand Scholarship, including marking, moderation and examination development. This is funding for development and testing, not evidence that those wider uses are operating at scale. ([Budget 2026: Secondary achievement](https://www.education.govt.nz/our-work/publications/corporate-documents/budget-2026/investing-secondary-achievement)) ([education.govt.nz](https://www.education.govt.nz/our-work/publications/corporate-documents/budget-2026/investing-secondary-achievement?utm_source=openai))
 
-The Ministry’s Tāhūrangi resource presents AI as a topic that can be integrated across local curriculum contexts rather than taught only as a specialist computing subject. It covers machine learning, generative systems, bias, privacy, data sovereignty, sustainability and human responsibility. ([Introduction to Artificial Intelligence](https://newzealandcurriculum.tahurangi.education.govt.nz/introduction-to-artificial-intelligence/5637235331.p)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/introduction-to-artificial-intelligence/5637235331.p?utm_source=openai))
+The operational lesson is consistent: AI is most defensible where the task is narrow, the training data and rubric are defined, human responsibility is explicit, and expansion requires separate validation.
 
-October research communications from the University of Auckland also placed AI literacy within a wider media-literacy agenda. The argument is that learners need to assess sources, recognise manipulation, understand context and communicate constructively—not merely identify whether an image or text was generated by AI. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/10/05/AI-can-fake-almost-anything-but-kids-can-be-taught-to-spot-it.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/10/05/AI-can-fake-almost-anything-but-kids-can-be-taught-to-spot-it.html))
+### Curriculum and AI literacy: policy is advancing faster than implementation evidence
 
-The implementation question remains unresolved. There is no national measure showing how consistently AI literacy is taught, how much professional learning teachers have received, or whether resources are equally available in Māori-medium, Pacific-medium, rural and specialist settings.
+The new senior-secondary curriculum is moving towards implementation from 2028. Applied Intelligent Systems is intended to cover intelligent systems, automation, agents, machine learning and large language models, while also requiring students to evaluate limitations, risks and the need for human oversight.
 
-### Early learning and equity evidence remain thin
+AI literacy is also being developed as a cross-curriculum capability. The Ministry’s curriculum resources address AI concepts, bias, privacy, data sovereignty, sustainability and human responsibility. The SAIL 2.0 framework similarly positions AI literacy as a combination of understanding, application, cognitive judgement, cultural awareness and risk management.
 
-The ERO review examined English-medium state and state-integrated schools with students from Year 5 upwards. It did not provide a national adoption picture for early childhood education, younger primary learners, Māori-medium education or Pacific-medium settings. ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+Professional learning is expanding. The University of Canterbury has introduced a postgraduate certificate in AI and Digital Education, with courses covering AI literacy, authentic assessment, digital pedagogy, equity, cultural responsibility and AI-enabled learning design. ([UC Online postgraduate certificate](https://uconline.ac.nz/courses/postgraduate-certificate-in-ai-and-digital-education)) ([uconline.ac.nz](https://uconline.ac.nz/courses/postgraduate-certificate-in-ai-and-digital-education))
 
-Public evidence also remains limited for:
-
-- Disabled learners and assistive use.
-- Rural and small schools.
-- Learners with limited connectivity or device access.
-- The difference between free consumer tools and institutionally approved tools.
-- Māori and Pacific learner outcomes.
-- Long-term effects on critical thinking, writing and independent learning.
-- The impact of AI use on teacher workload after checking and correcting outputs.
-
-The central equity issue is therefore broader than access to a chatbot. It includes access to safe environments, capable adults, culturally appropriate resources, reliable connectivity and opportunities to develop critical judgement.
+The unresolved issue is consistency. There is no national measure showing how many schools or tertiary courses teach AI literacy, what competencies learners attain, or whether access is comparable across English-medium, Māori-medium, Pacific-medium, rural and specialist settings.
 
 ## Governance, Policy and Regulation
 
-### National guidance remains principles-based
+### School guidance remains principles-based and locally implemented
 
-The Ministry’s school guidance and NZQA’s assessment guidance provide a clear direction:
+The Ministry continues to state that teachers retain responsibility for learning and that AI should support, not replace, professional judgement. Its guidance covers data privacy, output checking, transparency, age restrictions, assessment authenticity and the need for school-level policy.
 
-- Teachers retain responsibility for learning.
-- Human judgement must remain central.
-- AI outputs must be checked.
-- Personal, confidential and sensitive information should not be entered into unsuitable systems.
-- Student work must remain authentic.
-- Schools must establish acceptable-use policies.
-- AI tools should support, not replace, teachers.
+For assessment, the Ministry states that student evidence must be the student’s own work and that AI use is not permitted in NCEA external assessment. Its guidance on AI-assisted marking emphasises teacher responsibility, human oversight and appropriate use cases. AI is more suitable for formative feedback or straightforward, independently verifiable tasks than for complex or consequential judgements. ([Ministry generative-AI guidance](https://www.education.govt.nz/education-professionals/schools-year-0-13/digital-technology/generative-ai)) ([Marking work with AI tools](https://web-assets.education.govt.nz/s3fs-public/2025-10/1373%20GenAI%20Marking%20Tools%20flyer_V2.pdf)) ([education.govt.nz](https://www.education.govt.nz/education-professionals/schools-year-0-13/digital-technology/generative-ai))
 
-This is a useful baseline, but it leaves many operational decisions to individual schools and providers. The ERO review found that teachers and leaders wanted more specific, nationally consistent guidance, particularly around teaching practice, student use and assessment. ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+This provides a reasonable baseline, but ERO’s findings indicate that it is not consistently embedded. Schools continue to ask for more specific guidance tailored to primary, secondary, assessment, privacy and different learner contexts.
 
-### A national school AI roadmap is not yet visible publicly
+### A national school framework remains publicly unresolved
 
-An OIA-released Ministry update shows that Network for Learning contracted the UK company Faculty AI in 2025 to develop a shared vision, strategy and roadmap for AI deployment and scaling in the New Zealand school system. The work included stakeholder engagement, an AI-readiness assessment and proposed system roles for the Ministry, NZQA, Te Kura, N4L and schools. ([OIA-released AI Roadmap update](https://web-assets.education.govt.nz/s3fs-public/2026-02/OIA%201353337%20-%20Appendix%20A.pdf)) ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2026-02/OIA%201353337%20-%20Appendix%20A.pdf?VersionId=t_zHXo.YeMulng33F6pORopmAbxINEeN))
+ERO recommended a national AI-in-education framework covering policy, assessment, curriculum integration, capability development, tool selection and system support. A Ministry-commissioned roadmap project involving Network for Learning and Faculty AI was due to deliver a school-system roadmap in 2025. Publicly available records confirm the work and its intended scope, but a final national roadmap, implementation plan or government response was not located for this update. ([ERO recommendations](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report)) ([OIA-released roadmap update](https://web-assets.education.govt.nz/s3fs-public/2026-02/OIA%201353337%20-%20Appendix%20A.pdf)) ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report?utm_source=openai))
 
-The document records that a draft roadmap was being prepared. However, a public roadmap, implementation plan or government response to that work was not located for this update. This matters because ERO has since recommended a national AI-in-education framework. The public record therefore shows strategic work has been commissioned, but not that it has been converted into a published system-wide framework. ([evidence.ero.govt.nz](https://www.evidence.ero.govt.nz/documents/ready-or-not-how-are-schools-responding-to-artificial-intelligence-summary-report))
+The absence of a published framework is becoming more consequential as national and institutionally funded tools expand. A decentralised model can support local responsiveness, but it also places procurement, privacy, professional learning and assessment decisions on schools with very different capacity levels.
 
-### Tertiary governance is becoming more formal
+### Ministry and tertiary agencies are strengthening internal governance
 
-Tertiary providers are facing stronger institutional expectations through two channels:
+The Ministry’s 2026 annual report says it has established a new data and digital role in its executive leadership team and an AI governance group to oversee organisational adoption and risk management. It is also building staff capability and providing access to AI tools internally. This is evidence of agency-level governance, not a national classroom framework. ([Ministry Annual Report 2026](https://web-assets.education.govt.nz/s3fs-public/2026-10/2026%20Annual%20Report.pdf)) ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2026-10/2026%20Annual%20Report.pdf?VersionId=6NYyB13QSwjXFLS6BvN2_IoAR.B_K2nH#page=55))
 
-- TEC expects AI to be addressed in investment planning, programme development, research and teaching.
-- NZQA has made generative AI in delivery and assessment the focus of its 2026–27 self-review theme.
+Tertiary institutions are adopting their own governance structures. Otago’s policy is institution-wide; AUT and Auckland are embedding AI into assessment architecture; UCOL is developing permissions and procedures for limited AI-agent use in marking and moderation; and Lincoln University’s policy frames AI use through academic integrity, workforce preparation and Te Tiriti obligations. These developments demonstrate increasing institutional maturity, but also continued variation in terminology, thresholds and accountability.
 
-This is a significant governance development, but it also creates a measurement challenge. Providers will need to distinguish between:
+### Privacy, data sovereignty and cultural assurance remain implementation tests
 
-- Tool availability.
-- Staff and student usage.
-- Approved educational activity.
-- Demonstrated learning outcomes.
-- Administrative efficiency.
-- Risks, incidents and unintended effects.
+The practical governance risks are concentrated in:
 
-Without common definitions and evaluation methods, sector reporting may document activity without making institutions meaningfully comparable.
+- Student personal information.
+- Assessment records and identifiable writing.
+- Data retention and model training.
+- Vendor access and subcontracting.
+- Bias in language and feedback.
+- Māori and Pacific data sovereignty.
+- Accessibility and disability support.
+- Cybersecurity and unauthorised access.
+- The environmental cost of large-scale AI services.
 
-### Privacy and cultural assurance remain implementation tests
-
-The Office of the Privacy Commissioner states that AI use in education must comply with the Privacy Act 2020 and protect learners’ personal information. Its education guidance treats AI as part of the wider digital-technology environment, including instructional materials, assessment, feedback, learner tracking and administrative tools. ([Privacy Commissioner guidance](https://www.privacy.org.nz/resources-and-learning/a-z-topics/protecting-children-and-young-peoples-privacy/childrens-privacy-guidance-for-the-education-sector/chapter-16-digital-technologies/)) ([privacy.org.nz](https://www.privacy.org.nz/resources-and-learning/a-z-topics/protecting-children-and-young-peoples-privacy/childrens-privacy-guidance-for-the-education-sector/chapter-16-digital-technologies/?utm_source=openai))
-
-The Ministry similarly warns that commercial models may reuse prompts and that AI outputs may reproduce dominant cultural assumptions. This makes Māori data sovereignty and cultural safety practical procurement and design requirements, not simply values statements.
-
-AUT’s AI principles and the University of Auckland’s Huanui initiative provide visible examples of institutions attempting to embed human judgement, Māori and Indigenous perspectives, equity and data responsibility into AI adoption. Evidence of comparable practice across the wider sector remains limited. ([AUT principles](https://www.aut.ac.nz/about/ai-at-aut/auts-ai-approach-and-principles)) ([Huanui](https://www.auckland.ac.nz/en/news/2026/09/23/university-auckland-ai-research.html)) ([aut.ac.nz](https://www.aut.ac.nz/about/ai-at-aut/auts-ai-approach-and-principles?utm_source=openai))
+The Scribo rollout illustrates the issue. The Ministry has treated the tool as a service requiring privacy and assurance review before universal access. The same principle should apply to generic chatbots, AI tutors, marking tools and institutional agents, even when they are procured by individual schools or faculties.
 
 ## Case Studies
 
-### Case Study 1: NZQA Automated Text Scoring
+### Case Study 1: Scribo writing acceleration and planned universal access
+
+**Status:** Operating targeted deployment; broader rollout planned.
+
+Scribo is being used through a Ministry-funded programme for Years 6–10 students requiring accelerated writing support. More than 650 schools have registered, and the programme includes teacher involvement, professional learning, diagnostic assessment and progress measurement.
+
+The Ministry has also selected Scribo as a universal writing tool for Years 6–8. Applications opened on 17 November 2026, with access planned from Term 2 2027 after additional security, privacy and assurance work.
+
+The deployment is significant because it links AI to a defined curriculum problem and a structured intervention rather than providing unrestricted access. However, the evidence of learning gains and workload reduction remains primarily self-reported by the supplier and participating schools. The national programme should publish participation, completion, pre- and post-assessment and equity results if it is to support claims of effectiveness. ([Ministry Scribo information](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p)) ([EDconnect](https://edconnect.co.nz/scribo-for-learning/)) ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/universal-writing-tool/5637389079.p))
+
+### Case Study 2: NZQA Automated Text Scoring
 
 **Status:** Operating production deployment in a defined assessment context.
 
-NZQA uses Automated Text Scoring for Literacy Writing assessments alongside human marking and quality assurance. The 2026 live run was reviewed by NZCER and ClearPoint. The independent review supports continued operational use for the specific standard, with strong agreement against human scores and no substantial differences identified across the demographic groups examined. ([nzcer.org.nz](https://www.nzcer.org.nz/research/publications/nzqa-automated-text-scoring-review-aug-2026?language=en&utm_source=openai))
+NZQA uses Automated Text Scoring to support marking of Literacy Writing assessments. The system is trained for the specific assessment context and operates alongside human quality assurance and review, particularly for results near the achievement boundary.
 
-The model is not evidence that automated marking is suitable across education. Its strongest features are:
+The case demonstrates the value of constrained deployment:
 
-- A narrow and stable assessment task.
-- A defined scoring rubric.
-- Historic training data.
-- Human review near achievement boundaries.
-- Independent technical and educational evaluation.
-- A requirement for separate validation before expansion.
+- A stable and bounded task.
+- A defined rubric.
+- Historical human-marked data.
+- Human review of consequential cases.
+- Independent review and public documentation.
+- No automatic assumption that the model is suitable elsewhere.
 
-### Case Study 2: MIT and Unitec’s Ako AI Agents
+Budget funding may lead to further pilots in moderation, examination development and other assessment processes. Each expansion should be treated as a new validation exercise rather than as a simple extension of the existing model. ([NZQA AI marking](https://www2.nzqa.govt.nz/about-us/strategies-projects/ats/)) ([www2.nzqa.govt.nz](https://www2.nzqa.govt.nz/about-us/strategies-projects/ats/?utm_source=openai))
 
-**Status:** Operating institutional deployment; impact evidence primarily self-reported.
+### Case Study 3: AUT and the University of Auckland’s assessment redesign
 
-MIT and Unitec report more than 50 AI agents, approximately 3,000 users and more than 8,000 conversations. Agents support nursing, engineering, business, animal sciences, trades, student services, programme development and assessment design. Examples include simulated clinical conversations, automotive mathematics practice, interview preparation and Pacific-focused learning activities. ([unitec.ac.nz](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/?utm_source=openai))
+**Status:** Institutional implementation, with outcome evidence still developing.
 
-The project is notable because it treats agents as governed educational products rather than generic chatbots. The institutions report tracking purpose, data sources, usage, performance and lifecycle.
+AUT and the University of Auckland are moving away from a binary “AI allowed” or “AI prohibited” model. Their two-lane or two-channel approaches distinguish assessment conditions and require institutions to identify where student learning must be demonstrated without AI and where AI use can form part of the learning process.
 
-What remains missing is independent evaluation of:
+The approach is more robust than relying on AI detectors or declarations alone. It recognises that some learning outcomes require direct observation, while others may include responsible use of workplace technologies.
 
-- Learning gains.
-- Retention and completion.
-- Effects on staff workload.
-- Accessibility.
-- Māori and Pacific learner outcomes.
-- Accuracy and safety across subjects.
+The main unanswered questions are operational:
 
-### Case Study 3: AUTGPT
+- How much staff time does redesign require?
+- Do students understand the distinctions?
+- Are grades and workloads comparable?
+- Does the model work equally well in practical, creative, technical and culturally grounded subjects?
+- How will institutions evaluate the effect on learning rather than only compliance?
 
-**Status:** Operating institutional access platform; scale reported by AUT.
+([AUT assessment design](https://www.aut.ac.nz/about/teaching-learning-and-assessment/generative-ai-and-assessment-at-aut)) ([University of Auckland guidance](https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-ai.html)) ([aut.ac.nz](https://www.aut.ac.nz/about/teaching-learning-and-assessment/generative-ai-and-assessment-at-aut))
 
-AUT reports that more than 4,000 staff can access Claude, ChatGPT, Gemini and other tools through AUTGPT. The platform emerged partly because staff were already using personal or fragmented accounts. Centralisation is intended to improve confidence, access and governance. ([aut.ac.nz](https://www.aut.ac.nz/news/stories/claude-meetup-returns-to-aut))
+### Case Study 4: MIT and Unitec Ako AI Agents
 
-AUT has also published principles covering equity, integrity, human-centred design, Māori and Indigenous data responsibilities, transparency and public good. The institution’s public material demonstrates an increasingly mature governance approach, but does not yet provide independent evidence of productivity improvement or educational benefit.
+**Status:** Operating institutional deployment; impact evidence primarily provider-reported.
 
-### Case Study 4: School-level assessment redesign
+MIT and Unitec report more than 50 agents supporting approximately 3,000 users and more than 8,000 conversations. The agents span tutoring, simulation, student services, programme development and assessment design.
 
-**Status:** Operating school policies and processes; outcomes reported by schools and the Ministry.
+The project’s distinctive feature is lifecycle governance. Agents are developed for defined educational purposes, embedded in the learning environment and subject to institutional oversight. This is more mature than giving students access to an unrestricted general-purpose chatbot.
 
-Aotea College and Hobsonville Point Secondary School responded to GenAI-related plagiarism by changing assessment processes rather than relying primarily on detection software or returning to paper.
+The available public evidence still focuses on scale, use cases and governance. Independent evidence on learning gains, accessibility, student retention, teacher workload or Māori and Pacific outcomes is not yet available. ([Ako AI Agents](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/)) ([unitec.ac.nz](https://www.unitec.ac.nz/national-recognition-for-pioneering-work-on-responsible-ai-in-teaching-and-learning/))
 
-Their approaches included:
+### Case Study 5: Tertiary AI governance and capability building
 
-- School-wide policies.
-- Student and family communication.
-- Staff professional learning.
-- Assessment checkpoints.
-- Version-history review.
-- Authenticity declarations.
-- Verbal questioning.
-- Restorative responses to inappropriate use.
+**Status:** Operating or near-operating institutional governance, varying by provider.
 
-Hobsonville Point reported a significant decline in inappropriate AI use and improved staff confidence. The evidence is valuable as implementation experience, but it is not an independent impact evaluation and should not be generalised to all schools. ([web-assets.education.govt.nz](https://web-assets.education.govt.nz/s3fs-public/2025-03/GenAI%20Case%20Study%20Aotea%20College_MAR2025.pdf?VersionId=5GxHb4y0Sf7ai__xrb.RLBfjZJY4XsJf))
+The University of Otago’s policy establishes formal oversight across procurement, research, teaching and services. UCOL has developed principles, procedures, staff training and permission systems for limited agent use. The University of Canterbury is offering postgraduate study in AI and digital education, while CLEAR and SAIL provide research and capability frameworks.
 
-### Case Study 5: Applied Intelligent Systems
+Together, these developments suggest that tertiary maturity is increasingly defined by:
 
-**Status:** Curriculum development; not yet an operating school subject.
+- Approved use cases.
+- Risk classification.
+- Assessment architecture.
+- Staff and student capability.
+- Cultural and data governance.
+- Monitoring and review.
 
-Applied Intelligent Systems is intended to give Years 12–13 students practical experience designing, using and evaluating intelligent systems. The proposed subject combines low- and no-code tools, automation, agents, machine learning, large language models and human oversight.
-
-The subject’s strength is its attempt to connect technical use with critical judgement and workplace contexts. Its main implementation risks are teacher capability, equitable access to expertise, the quality of low-code learning experiences and the need to avoid treating tool operation as a substitute for foundational knowledge. ([newzealandcurriculum.tahurangi.education.govt.nz](https://newzealandcurriculum.tahurangi.education.govt.nz/industry-led-subjects/5637386076.p?utm_source=openai))
+They do not yet provide a consistent national model. Institutions remain responsible for translating broad principles into operational decisions.
 
 ## Trends
 
-### Adoption is moving from access to managed environments
+### Adoption is moving from generic access to bounded use cases
 
-The education sector is gradually shifting from informal use of free consumer tools towards:
+The most credible deployments now have a defined purpose:
 
-- Institutionally managed accounts.
-- Identity and access controls.
-- Approved tools and data boundaries.
-- Staff capability programmes.
-- Agent registries and lifecycle management.
-- Assessment-specific rules.
-- Usage monitoring and evaluation.
+- Accelerating writing.
+- Marking a specific national assessment.
+- Supporting a course or student service.
+- Redesigning assessment.
+- Teaching AI literacy.
+- Improving internal administrative workflows.
 
-AUTGPT, Ako AI Agents, the TEC procurement and NZQA’s self-review theme all point in this direction.
+This is a healthier direction than measuring progress by licence counts or the number of chatbot conversations. Bounded systems can be tested against a learning goal, a workflow, a risk model and an accountable owner.
 
-The risk is that managed access can scale poor practice as efficiently as good practice. Procurement should therefore be tied to educational purpose, privacy, cultural assurance and evaluation—not only licence volume or model capability.
+### Assessment is becoming the central institutional response
 
-### Assessment is becoming the principal design response
+Schools and tertiary providers are increasingly using:
 
-The most credible local responses do not attempt to determine whether AI was used solely from the final text. They redesign the evidence of learning through:
+- Checkpoints and drafts.
+- Oral explanations and vivas.
+- In-person or supervised tasks.
+- Version histories and process evidence.
+- Reflections and declarations.
+- Two-lane assessment models.
+- Tasks requiring contextual judgement and student voice.
 
-- Milestones.
-- Drafts and version histories.
-- Oral explanation.
-- Supervised activity.
-- Reflection.
-- Student voice.
-- Tasks requiring contextual judgement.
+This reflects a basic reality: it is becoming less reliable to infer learning from a polished final text alone. The trade-off is that process-based assessment can require more teacher time unless institutions redesign workload and moderation carefully.
 
-This approach is more labour-intensive than simple automation, but it is more consistent with the purpose of assessment: demonstrating what a learner knows and can do.
+### AI literacy is becoming a capability framework, not a software lesson
 
-### Agentic systems are emerging faster than evaluation systems
+The SAIL framework and the CLEAR research programme reflect a broader shift. AI literacy is increasingly understood to include:
 
-Institutional agents are appearing in student services, tutoring, simulation, employability support and assessment design. Their appeal is practical: they can be tailored to a course, a workflow or a specific learner need.
+- How AI systems work.
+- What they can and cannot do.
+- Critical evaluation of outputs.
+- Bias and misinformation.
+- Privacy and data sovereignty.
+- Social and cultural consequences.
+- Ethical decision-making.
+- The ability to decide not to use AI.
 
-The evidence base has not kept pace. Providers can report conversations, users and deployed agents, but those measures do not establish whether learners understand more, complete faster, retain knowledge or become more independent.
+This is more durable than training students in a particular interface. It also creates a delivery challenge: if AI literacy is everyone’s responsibility, it can become nobody’s measurable responsibility.
 
-### AI literacy is becoming a cross-curriculum capability
+### National intervention is advancing faster than evaluation
 
-AI is increasingly framed as a general capability involving:
+The Scribo programme, NZQA’s automated scoring, tertiary agents and new AI literacy programmes show that implementation is moving ahead. Evaluation is lagging.
 
-- Information evaluation.
-- Critical thinking.
-- Ethics.
-- Privacy.
-- Data sovereignty.
-- Misinformation resilience.
-- Human judgement.
-- Workplace readiness.
+Publicly available evidence remains stronger for:
 
-This is stronger than treating AI literacy as a narrow coding subject. However, cross-curriculum integration creates a delivery challenge: responsibility can become so distributed that no part of the system is accountable for ensuring consistent provision.
+- Participation.
+- Registrations.
+- Platform access.
+- Number of agents.
+- Conversations.
+- Policy publication.
+- Professional learning activity.
+- Faster assessment processing.
 
-### Activity evidence still exceeds outcome evidence
+It remains weaker for:
 
-New Zealand has growing evidence of:
+- Durable learning gains.
+- Writing achievement at population level.
+- Critical-thinking development.
+- Teacher workload after checking and correction.
+- Student wellbeing and agency.
+- Māori, Pacific and disabled learner outcomes.
+- Rural and small-school effects.
+- Total cost of ownership.
+- Long-term effects on independent learning.
 
-- Teacher and leader use.
-- Institutional platforms.
-- AI agents.
-- Procurement activity.
-- Curriculum design.
-- Assessment pilots.
-- Policy development.
-- Professional learning.
+### The system is becoming more institutional but not more uniform
 
-It has much less evidence of:
+The sector is moving towards governance, but governance is distributed across:
 
-- Improved achievement.
-- Durable learning.
-- Reduced workload after verification.
-- Improved equity.
-- Better outcomes for Māori, Pacific or disabled learners.
-- Reduced assessment fraud.
-- Improved critical thinking.
-- Long-term effects on learner independence.
+- The Ministry.
+- NZQA.
+- ERO.
+- N4L.
+- School boards.
+- Tertiary councils and senates.
+- Faculties and course teams.
+- Vendors and professional-learning providers.
 
-This remains the central analytical constraint on claims about transformation.
+This allows innovation, but creates variation in standards and accountability. Two schools can be following broadly similar principles while using different tools, privacy arrangements and assessment expectations.
 
 ## Outlook
 
-The next six to twelve months will be shaped by five evidence gates.
+The next twelve months will be shaped by several evidence gates.
 
-First, the TEC procurement should move from a closed tender to supplier and participation decisions. The important questions will be whether institutions actually opt in, what governance conditions are attached, and whether capability building is funded as seriously as access.
+### Scribo universal rollout
 
-Second, the Years 11–13 curriculum will continue moving from publication to implementation preparation. Applied Intelligent Systems will require clear content, assessment expectations, teacher development and a realistic delivery model for smaller and rural schools.
+The key question is whether the planned Term 2 2027 universal writing-tool rollout proceeds after privacy, security and assurance checks. Stakeholders should seek published evidence on:
 
-Third, NZQA’s tertiary self-review theme will produce a wider body of provider evidence about AI in delivery and assessment. The value of that evidence will depend on whether providers report measurable outcomes rather than only activities.
+- Number of schools and students actually using the tool.
+- Participation and completion rates.
+- Pre- and post-intervention writing results.
+- Effects by learner group and school context.
+- Teacher workload.
+- Data retention and vendor arrangements.
+- How the tool is used in assessment.
 
-Fourth, NZQA is expected to continue testing AI and machine learning for marking, moderation and examination development. Expansion should remain conditional on standard-specific validation, fairness testing, transparent quality assurance and human accountability.
+### TEC tertiary procurement
 
-Fifth, the Government and education agencies will face pressure to respond to ERO’s recommendation for a national AI-in-education framework. The released record shows that school-system roadmap work has occurred, but a public framework and implementation plan remain unclear.
+The closed TEC tender should move towards supplier and participation decisions. The important evidence will not be the existence of an arrangement, but:
 
-Stakeholders should monitor:
+- Which institutions opt in.
+- What services are actually activated.
+- Whether students and staff receive comparable access.
+- How identity, privacy and data sovereignty are handled.
+- What professional learning is funded.
+- Whether outcomes are evaluated across institutions.
 
-- The result of the TEC procurement.
-- Tertiary participation and actual usage.
-- NZQA self-review findings.
-- The final design and assessment model for Applied Intelligent Systems.
-- Independent evaluation of AUTGPT and Ako AI Agents.
-- School uptake of the Ministry’s assessment-design guidance.
-- Evidence from Māori-medium, Pacific-medium, rural and disability education settings.
-- National measures of teacher workload, learner achievement and equity.
-- Privacy, cybersecurity and data-sovereignty incidents involving education technology.
+### Assessment reform and AI-assisted marking
+
+NZQA’s funded pilots may expand AI into moderation, examination development and other assessment functions. Expansion should remain conditional on:
+
+- Standard-specific validation.
+- Independent fairness testing.
+- Transparent quality assurance.
+- Human accountability.
+- Clear appeal and review pathways.
+- Protection of Māori data and culturally specific forms of knowledge.
+
+### Senior-secondary curriculum implementation
+
+The Years 11–13 curriculum will move from publication towards implementation preparation. Applied Intelligent Systems will require:
+
+- Suitable teacher capability.
+- Curriculum and assessment clarity.
+- Equitable access to expertise and devices.
+- Delivery models for rural and small schools.
+- Clear links between AI use and foundational knowledge.
+- Integration with broader AI literacy rather than narrow tool training.
+
+### National framework and system leadership
+
+The absence of a publicly visible national school AI framework remains a strategic gap. ERO’s recommendations and the earlier Faculty AI roadmap work provide a basis for action, but the system still needs a clear public position on:
+
+- Minimum school governance expectations.
+- Student and teacher acceptable use.
+- Approved or assured tools.
+- Professional learning.
+- Assessment.
+- Privacy and data sovereignty.
+- Equity and accessibility.
+- National evaluation.
 
 ## Overall Assessment
 
-AI adoption in New Zealand education is **broad and increasingly institutional, but not yet demonstrably transformative**.
+AI adoption in New Zealand education is **broad, increasingly institutional and beginning to operate through nationally funded services, but it is not yet demonstrably transformative**.
 
-Schools are using AI at high rates, mainly for planning, resource development and administration. Their central problem is not access; it is the absence of consistent strategy, capability, privacy practice and assessment expectations.
+Schools are using AI extensively, especially for planning, communications, resource creation and information work. Students are also using it widely, although national evidence suggests that frequency and purpose vary considerably. The main school-system weakness remains institutional consistency: policies, capability, privacy controls and assessment expectations are uneven.
 
-Tertiary providers are further ahead in building managed platforms, agents and governance structures. AUTGPT and Ako AI Agents show that institution-level deployment is possible. The TEC procurement could extend this model across the sector, but it has not yet produced evidence of a shared operating service.
+The Ministry-funded Scribo programme is an important development because it moves AI from general experimentation into a defined, supported intervention. Its targeted deployment is operating at meaningful scale, while its universal Years 6–8 rollout remains a future commitment subject to assurance. It should become a valuable test of whether AI-enabled learning support can improve achievement when paired with explicit teaching and teacher oversight.
 
-NZQA provides the strongest example of production AI with defined boundaries and independent review. Its Automated Text Scoring system shows that AI can be used in consequential education workflows when scope is narrow, human responsibility is explicit and performance is continuously tested.
+Tertiary education is further ahead in developing managed environments, agents, assessment redesign and governance. AUT, the University of Auckland, Massey, Otago and UCOL illustrate a sector moving towards structured decisions about when AI should be restricted, permitted, monitored or embedded. MIT and Unitec demonstrate that agentic systems can operate within institutional settings, although their educational impact remains largely self-reported.
 
-The curriculum system is also moving. AI is now connected to digital citizenship, misinformation, technology learning, new senior-secondary subjects and workforce preparation. Applied Intelligent Systems is a significant policy development, but remains a subject under construction rather than a demonstrated educational intervention.
+NZQA remains the strongest example of production AI in a consequential education process. Its Automated Text Scoring system supports a narrow assessment task under human oversight and independent review. That model supports cautious expansion, not general permission to automate educational judgement.
 
-The sector’s most credible direction is therefore **managed, purpose-specific and human-centred adoption**. The next phase should not be judged by the number of licences, agents, conversations or AI-enabled tasks. It should be judged by whether learners understand more, whether teachers can work sustainably, whether assessment remains credible, and whether Māori, Pacific, disabled, rural and other underserved learners benefit on equitable terms.
+The sector’s most defensible direction is therefore **purpose-specific, evidence-led and human-accountable adoption**. The next stage should be judged less by the number of licences, agents or conversations and more by whether learners understand more, whether teachers work more sustainably after verification costs are included, whether assessment remains credible, and whether Māori, Pacific, disabled, rural and other underserved learners benefit on equitable terms.

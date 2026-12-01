@@ -5,378 +5,436 @@ article_kind: industry
 article_latest: true
 article_series: finance
 article_summary: >-
-  AI in New Zealand finance is moving from pilots into bounded production: open
-  banking and AI-assisted lending are scaling, adviser use is rising, and
-  regulators are tightening expectations for cyber, governance and third-party
-  risk. Autonomous high-stakes decision-making remains limited.
-article_updated_at: '2026-11-01T21:00:34+13:00'
+  AI in Aotearoa New Zealand finance is moving from pilots into bounded
+  production: open banking is scaling, banks are formalising AI-agent controls,
+  fraud networks are sharing intelligence, and human-in-the-loop use still
+  dominates consequential decisions.
+article_updated_at: '2026-12-02T06:57:59+13:00'
 article_version: false
 description: >-
-  AI in New Zealand finance is moving from pilots into bounded production: open
-  banking and AI-assisted lending are scaling, adviser use is rising, and…
+  AI in Aotearoa New Zealand finance is moving from pilots into bounded
+  production: open banking is scaling, banks are formalising AI-agent controls,
+  fraud…
 permalink: /whitepaper/finance/
 title: AI in Finance
 ---
 
 # AI in Finance in Aotearoa New Zealand: A Living Whitepaper
 
-AI in New Zealand finance is moving from pilots into bounded production: open banking and AI-assisted lending are scaling, adviser use is rising, and regulators are tightening expectations for cyber, governance and third-party risk. Autonomous high-stakes decision-making remains limited.
+AI in Aotearoa New Zealand finance is moving from pilots into bounded production: open banking is scaling, banks are formalising AI-agent controls, fraud networks are sharing intelligence, and human-in-the-loop use still dominates consequential decisions.
 
 ## Executive Summary
 
-- **Adoption is deepening in bounded workflows.** Contact-centre assistance, transcription, summarisation, sentiment analysis and fraud controls remain the strongest production use cases. Westpac has now added automated income and expense categorisation to personal-loan applications, while customers must still review the results before submitting an application. ([Westpac’s Akahu announcement](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/)) ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/))
-- **Open banking is becoming an operating utility.** MBIE reported more than 604,000 payment requests worth over NZ$165 million and more than 23.4 million data-sharing requests in September 2026. The number of accredited requestors reached 15. ([MBIE’s uptake statistics](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right)) ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right?utm_source=openai))
-- **Financial-adviser adoption appears higher than previously evidenced, but the data is survey-based.** An FPSB study reported that 87% of 104 New Zealand respondents were using AI, compared with 80% globally. This is evidence of professional experimentation and adoption, not proof that AI is generating regulated advice or operating at scale across the advice market. ([FPSB research](https://fpsb.org/impact-of-ai-on-financial-planning-global-research/); [NZ Adviser report](https://app-mpamag-eastus.azurewebsites.net/nz/news/general/nz-financial-planners-outpace-global-peers-on-ai-adoption/592623)) ([fpsb.org](https://fpsb.org/impact-of-ai-on-financial-planning-global-research/))
-- **Regulatory attention has shifted from exploration toward supervisory expectations.** On 15 October, the RBNZ and FMA outlined expectations covering frontier-AI cyber risk, governance, oversight, operational resilience and third-party concentration. ([RBNZ and FMA statement](https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-and-fma-outline-supervisory-expectations-on-cyber-and-ai-risks)) ([rbnz.govt.nz](https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-and-fma-outline-supervisory-expectations-on-cyber-and-ai-risks))
-- **Consumer uptake is growing, but trust remains conditional.** Kiwibank’s 2026 survey found that 12% of respondents had used AI for budgeting or savings advice, while AUT research found that people with lower financial capability and less investment experience were among the least willing to use robo-advice. Both findings are relevant to inclusion and consumer-protection design. ([Kiwibank State of Savings Index](https://www.kiwibank.co.nz/about-us/news-and-updates/media-releases/kiwi-are-finding-ways-to-save-the-banking-system-needs-to-keep-up/); [AUT research](https://www.aut.ac.nz/news/stories/who-is-and-isnt-using-robo-advisers)) ([kiwibank.co.nz](https://www.kiwibank.co.nz/about-us/news-and-updates/media-releases/kiwi-are-finding-ways-to-save-the-banking-system-needs-to-keep-up/))
-- **The strongest evidence remains concentrated in human-in-the-loop systems.** Public disclosures still do not demonstrate scaled autonomous lending, personalised advice, investment management, claims adjudication or agentic payments.
-- **Agentic finance is progressing through controlled access rather than open delegation.** Sharesies is developing a read-only connection between customer portfolios and external AI agents, but the feature is still in development and available only through a waitlist. ([Sharesies agentic access](https://www.sharesies.nz/agentic)) ([sharesies.nz](https://www.sharesies.nz/agentic?utm_source=openai))
-
-The overall direction is therefore one of **incremental operationalisation**: AI is increasingly embedded in live financial processes, but permissions, customer review, human accountability and existing conduct obligations remain central.
+- **Open banking has become a material operating layer.** In October 2026, regulated providers processed more than 27.5 million data-sharing requests and 666,000 payment requests worth over NZ$184 million. Seventeen organisations were accredited, and Kiwibank’s obligation to provide account-information services took effect on 1 December 2026. ([MBIE uptake statistics](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right)) ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right?utm_source=openai))
+- **AI is being embedded in information preparation and workflow management rather than final decision-making.** Westpac’s Akahu-enabled lending workflow categorises income and expenses before a customer submits a personal-loan application, while customers must review the results. ([Westpac and Akahu](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/)) ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/?utm_source=openai))
+- **Banks are beginning to formalise the boundary between customers, software and AI agents.** ASB’s November terms introduced provisions covering automated agents, including AI tools and bots, and allow the bank to refuse instructions or suspend access where unauthorised agents create security or financial-crime risks. ([ASB terms notice](https://www.asb.co.nz/legal/notices.html)) ([asb.co.nz](https://www.asb.co.nz/legal/notices.html))
+- **Fraud prevention is becoming more collaborative and behavioural.** ANZ New Zealand, ASB, BNZ and Westpac joined a BioCatch intelligence-sharing network intended to identify fraud and scams through behavioural and device signals. The deployment is vendor-reported, and public evidence of New Zealand-specific performance remains limited. ([BioCatch Trust New Zealand](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true)) ([biocatch.com](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true))
+- **Internal productivity use is becoming more visible.** Kiwibank says it is using AI for call transcription, summarisation and internal operational agents, while retaining human accountability for decisions. These claims are company-reported and do not establish sector-wide scale. ([Kiwibank at AWS Cloud and AI Day](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html)) ([reseller.co.nz](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html))
+- **Insurance is moving from isolated automation toward governed enterprise adoption.** Tower’s latest annual report describes an organisation-wide AI and Copilot foundation, while its future plans include claims triage and next-best-action prompts. The latter are aspirations, not evidence of scaled deployment. ([Tower 2026 Annual Report](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf)) ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf#page=24))
+- **Regulatory attention is broadening from model risk to resilience and concentration risk.** The RBNZ and FMA now expect regulated entities to understand where AI is used, maintain board-level accountability, prepare for AI-enabled incidents and manage dependence on common cloud and model providers. ([RBNZ and FMA supervisory expectations](https://www.fma.govt.nz/assets/Speeches/Speech-AI-roundtable.pdf)) ([fma.govt.nz](https://www.fma.govt.nz/assets/Speeches/Speech-AI-roundtable.pdf#page=6))
+- **The public evidence still does not demonstrate scaled autonomous lending, personalised regulated advice, investment management, claims adjudication or agentic payments.** The dominant model remains AI as copilot, classifier, data-preparation layer or bounded automation, with human accountability retained for higher-consequence decisions.
 
 ## What Has Changed Since the Last Update
 
-### Open banking has continued to scale
+### Open banking has crossed another scale threshold
 
-MBIE’s September figures show further growth in regulated open banking:
+MBIE’s October 2026 figures show continued month-on-month growth in regulated open banking:
 
-- More than **604,000 payment requests** were processed.
-- The combined value exceeded **NZ$165 million**.
-- More than **23.4 million data-sharing requests** were processed.
-- **15 organisations** had been approved as accredited requestors.
+- More than **27.5 million data-sharing requests** were processed.
+- More than **666,000 payment requests** were processed.
+- The value of regulated open banking payments exceeded **NZ$184 million**.
+- The number of accredited requestors reached **17**, including 13 intermediaries.
 
-Payment requests increased by 8.6% from August and payment value by 4.2%. Data-sharing requests fell by 4.8% month-on-month but remained 152.6% above the May baseline. The figures confirm live and growing use, although they do not identify how much activity supports AI-based affordability assessment, personalisation, financial coaching or fraud detection. Open banking remains an enabling infrastructure layer rather than direct evidence of AI adoption. ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right?utm_source=openai))
+Payment requests increased 10.2% from September, payment value increased 11.8%, and data-sharing requests increased 17.4%. The figures confirm that open banking is no longer merely a standards or readiness exercise. It is becoming a live distribution and data-access layer for lending, budgeting, payments and other financial services. ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-in-aotearoa-new-zealand/uptake-of-consumer-data-right?utm_source=openai))
 
-Westpac has supplied additional, company-reported evidence of adoption. It says open-banking users increased six-fold over the past year, with more than 181,000 unique users benefiting from payments or data sharing. In September, it recorded a 46% monthly increase in account-access requests. These figures are useful indicators of operational activity but have not been independently verified. ([Westpac’s adoption update](https://www.westpac.co.nz/about-us/media/westpac-nz-sees-open-banking-adoption-soar/)) ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-sees-open-banking-adoption-soar/))
+The 1 December 2026 deadline for Kiwibank to provide account-information services has also taken effect. This expands the number of institutions covered by the regulated framework, although the public data does not yet show how quickly Kiwibank services are being adopted or how much activity is linked specifically to AI-enabled products. ([MBIE participant register](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/register)) ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/register?utm_source=openai))
 
-Kiwibank’s current customer-facing pages now describe both payment initiation and account-information sharing through supported third parties. The formal regulatory deadline for Kiwibank to provide account-information services remains **1 December 2026**, so the current position appears to be an early or staged rollout rather than evidence that the entire required capability is complete. ([Kiwibank open banking](https://www.kiwibank.co.nz/banking-with-us/open-banking/); [MBIE banking regulations](https://www.mbie.govt.nz/business-and-employment/business/consumer-data-right/consumer-data-right-policy-design/open-banking)) ([kiwibank.co.nz](https://www.kiwibank.co.nz/banking-with-us/open-banking/))
+The important distinction remains that open banking is an enabling infrastructure, not direct evidence of AI adoption. It improves access to consented, structured data; institutions and third parties still need to show how that data is used, governed and converted into customer benefit.
 
-### Open banking is now being used inside lending workflows
+### Banks have started writing AI-agent risk into customer terms
 
-The most material new deployment is Westpac’s partnership with Akahu. Personal-loan applicants can have transaction data from Westpac and other uploaded statements combined and automatically categorised into income and expense groups. Customers must review and amend those categories before submitting the application.
+ASB’s changes, effective 24 November 2026, introduced specific provisions for “Automated Agents (Non-Humans)” across its personal, business and online banking services. The provisions cover authorisation, security, responsibility and acceptable use. ASB also added a definition covering software, bots and AI-based tools that access or interact with accounts. ([asb.co.nz](https://www.asb.co.nz/legal/notices.html))
 
-This is not autonomous credit decisioning. It is **data preparation and workflow automation around a lending process**. Westpac says lending applications remain subject to eligibility criteria, lending criteria and applicable terms. The deployment nevertheless matters because it moves open banking closer to a consequential financial decision while retaining a customer review step and existing lending controls. ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/))
+This is a significant change in posture. Banks are not yet generally granting unrestricted authority to customer-controlled agents, but they are preparing for software to access financial services in ways that differ from ordinary human interaction.
 
-### Evidence from financial advice has strengthened, but remains uneven
+ASB’s terms also clarify that the bank may refuse a payment or suspend an account where unauthorised agent use may compromise systems, data or services. That approach places the immediate emphasis on security and liability rather than convenience. It also illustrates why agentic finance requires more than an API: institutions need clear rules about authority, authentication, reversibility, customer responsibility and dispute resolution.
 
-The Financial Planning Standards Board’s 2026 global research found that eight in ten financial planners worldwide either use AI or plan to use it within the next 12 months. It also found that 93% reported improved work efficiency, while privacy, cybersecurity, accuracy and reliability remained the leading concerns. ([fpsb.org](https://fpsb.org/impact-of-ai-on-financial-planning-global-research/))
+### Fraud controls are becoming networked
 
-The New Zealand subset reported by NZ Adviser comprised 104 respondents, of whom 87% said they were using AI. New Zealand respondents were also more optimistic than the global sample about AI improving financial advice. These results suggest that AI is becoming a normal professional tool within at least part of the advice community. They do not establish how many firms are using AI in client-facing recommendations, how many have formal policies, or whether adoption is concentrated among larger or digitally confident practices. ([mpamag.com](https://www.mpamag.com/nz/news/general/nz-financial-planners-outpace-global-peers-on-ai-adoption/592623?utm_source=openai))
+On 18 November, ANZ New Zealand, ASB, BNZ and Westpac joined BioCatch Trust New Zealand, a real-time intelligence-sharing network based on behavioural and device signals. BioCatch says the system assesses indicators such as interaction behaviour, device characteristics and possible AI-agent use to identify fraud, scams and coercion. ([BioCatch announcement](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true)) ([biocatch.com](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true))
 
-The FMA’s own thematic review remains incomplete. Its surveys closed on **18 September 2026**, but no findings or sector-wide adoption figures had been published by 1 November. The review is therefore still a fact-finding exercise rather than a new AI-specific rulebook. ([FMA thematic review](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/)) ([fma.govt.nz](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/?utm_source=openai))
+This is best understood as a fraud-control deployment rather than a customer-facing generative-AI service. Its importance lies in the pooling of signals across institutions. A scam pattern detected at one bank may become useful to others before the same technique spreads more widely.
 
-### Regulators have made frontier-AI risk more explicit
+The evidence should nevertheless be treated cautiously. The announcement is from the vendor, and the performance figures cited in it mainly relate to BioCatch’s Australian network rather than independently validated New Zealand outcomes. Public information does not yet show false-positive rates, customer remediation, the number of New Zealand transactions assessed or the effect on fraud losses.
 
-The RBNZ and FMA’s 15 October statement is the clearest regulatory development since the previous update. The regulators identified three areas requiring attention:
+### Kiwibank has disclosed more concrete internal use
 
-1. Increased cyber risk.
-2. Evolving governance and oversight challenges.
-3. Growing third-party and concentration risk.
+Kiwibank chief executive Steve Jurkovich said in November that the bank is using AI for call transcription and summarisation, internal operational agents and information retrieval. He described the bank’s approach as focused on removing repetitive work and surfacing relevant information so staff can apply human judgement. ([Reseller News report](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html)) ([reseller.co.nz](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html))
 
-They also stated that boards and senior management should know where AI is being used, understand the associated risks and identify who is accountable. The statement builds on existing prudential, conduct, cyber and operational-resilience obligations rather than creating a standalone AI-finance regime. ([rbnz.govt.nz](https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-and-fma-outline-supervisory-expectations-on-cyber-and-ai-risks))
+The disclosure is useful because it separates current use from future ambition. Kiwibank is exploring customisable products and broader process changes, but the use cases described as operating today are principally internal productivity and service support.
 
-The National Cyber Security Centre has separately issued guidance on managing AI token consumption. For financial institutions, this adds a practical operational-resilience issue: uncontrolled model usage can affect cost, capacity, availability, service levels and vendor dependence. It is guidance rather than a finance-sector regulation, but it is relevant to institutions embedding large language models in customer service or internal operations. ([NCSC token-consumption guidance](https://www.ncsc.govt.nz/protect-your-organisation/managing-ai-token-consumption-for-operational-resilience/)) ([ncsc.govt.nz](https://www.ncsc.govt.nz/protect-your-organisation/managing-ai-token-consumption-for-operational-resilience/))
+The bank also explicitly linked AI adoption to human accountability and responsible use. That is consistent with the broader New Zealand pattern: institutions are willing to deploy AI where it improves staff capacity, but remain cautious about allowing models to act independently in high-consequence decisions.
 
-### Consumer-facing investment AI is moving toward controlled access
+### The insurance sector is publishing a more mature technology narrative
 
-Sharesies continues to offer AI Search for investment discovery. Its newer agentic-access initiative goes further: the company is developing a model-context-protocol connection that would allow an external AI agent to access portfolio values, balances and holdings on a read-only basis.
+Tower’s FY26 annual report describes a governed AI and Power Platform foundation, Microsoft Copilot capabilities across the organisation, more than 30 staff enablement sessions and GitHub Copilot for engineering teams. The report says these tools are being implemented with security and governance controls. ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf#page=19))
 
-The controls are significant. Sharesies describes explicit and scoped consent, revocable access, isolated permissions and no transfer of customer credentials to the agent. The feature is still “coming soon”, access is not guaranteed and the company says it may decide not to proceed. This is an early-access experiment, not autonomous trading or portfolio management. ([sharesies.nz](https://www.sharesies.nz/agentic?utm_source=openai))
+Tower also says it intends to move AI from “adoption to advantage”, including claims triage and next-best-action prompts in its contact centre. Its annual report frames these as forward plans rather than completed deployments. The distinction matters: production contact-centre support and developer assistance are evidenced; house-wide claims automation and next-best-action systems remain part of the company’s stated direction. ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf#page=24))
+
+### Regulators have extended the conversation from AI use to system resilience
+
+The RBNZ’s November Financial Stability Report identifies AI-company valuations as a potential global financial-stability risk and notes that technology, AI, open banking and new digital providers could accelerate changes in New Zealand banking. It also records closer trans-Tasman regulatory cooperation on third-party providers, digital innovation and systemic cyber risk. ([RBNZ Financial Stability Report](https://www.rbnz.govt.nz/financial-stability/financial-stability-report/financial-stability-reports/2026/nov/financial-stability-report-november-2026)) ([rbnz.govt.nz](https://www.rbnz.govt.nz/financial-stability/financial-stability-report/financial-stability-reports/2026/nov/financial-stability-report-november-2026))
+
+The practical regulatory development is not a new AI statute. It is a widening expectation that boards and senior managers should know where AI is deployed, understand dependencies and be able to operate if a model, cloud service or critical supplier fails.
 
 ## Current State of AI Adoption
 
 | Use case | Current position | Assessment |
 |---|---|---|
-| Contact-centre assistance | Live at ASB, Westpac, Kiwibank and insurers | Most established production pattern |
-| Voicebots and conversational IVR | Used for simple questions and call routing | Bounded, measurable and human-escalated |
-| Transcription, summarisation and knowledge assistance | Operating in banking and insurance contact centres | Production use, though performance data is limited |
-| Sentiment, complaints and vulnerability detection | Vero has rolled out analysis across consumer and business operations | Early production with conduct implications |
-| Fraud and scam prevention | Strategic priority across banks, insurers and regulators | Established capability, limited public metrics |
-| Open banking | Growing payment and data-sharing volumes | Operational infrastructure enabling future AI services |
-| Lending workflow automation | Westpac uses automated categorisation in personal-loan applications | Live, but not autonomous credit decisioning |
-| Financial advice | High reported professional adoption; FMA review ongoing | Expanding, but AI-specific conduct evidence remains thin |
-| Investment discovery | Sharesies AI Search is live | Customer-facing, expressly not advice |
-| Portfolio access by AI agents | Sharesies read-only MCP connection in development | Experimental and permissioned |
-| Claims automation | Tower reports one fully automated motor claim | Narrow straight-through processing |
-| Autonomous investment management | No strong public evidence of scaled local deployment | Limited disclosure |
-| Agentic payments | Controlled demonstrations and readiness programmes | Not mainstream customer banking |
+| Contact-centre assistance | Transcription, summarisation, routing and frontline guidance are operating across banking and insurance | Most established production pattern |
+| Internal knowledge and workflow agents | Kiwibank and other institutions report internal agents and search tools | Expanding, but performance metrics are rarely published |
+| Lending data preparation | Westpac uses automated categorisation in personal-loan applications | Live, customer-reviewed and not autonomous credit decisioning |
+| Open banking | Rapid growth in regulated payment and data-sharing requests | Operating infrastructure for future AI services |
+| Fraud and scam detection | Behavioural analytics and cross-bank intelligence-sharing are expanding | Strategic priority; public outcome data remains thin |
+| Financial advice | Advisers and firms are using AI-enabled tools; FMA review remains incomplete | Adoption is ahead of published governance evidence |
+| Digital and hybrid advice | Banks and providers are exploring scaled advice journeys | Regulated advice requires suitability, scope, records and escalation |
+| Investment discovery | AI-enabled search and information tools are available | Customer-facing but generally positioned as information, not advice |
+| Portfolio access by AI agents | Sharesies read-only MCP access remains in development | Early access, permissioned and not autonomous trading |
+| Insurance claims | Narrow straight-through and workflow automation are operating | Expansion is likely, but scale and exception data are limited |
+| Insurance enterprise productivity | Copilot, claims summaries, document handling and staff guidance are expanding | More evidence of capability-building than of autonomous decisions |
+| Autonomous lending or advice | No strong public evidence of scaled local deployment | Limited disclosure and high conduct risk |
+| Agentic payments | Demonstrations, standards work and terms changes are progressing | Not mainstream customer banking |
 
-### Customer service remains the centre of gravity
+### Customer service and internal productivity remain the centre of gravity
 
-The sector’s clearest production pattern continues to place AI between a customer interaction and a human employee.
+The strongest evidence continues to come from systems that support employees rather than replace them.
 
-ASB says conversational IVR can answer simple questions and route callers to specialists, contributing to an approximately 40% reduction in average call-wait times compared with FY25. This is a company-reported result and does not disclose containment rates, transfer rates, error rates or customer-outcome effects. ([ASB FY26 result](https://www.asb.co.nz/documents/media-centre/media-releases/as-full-year-result-2026.html)) ([asb.co.nz](https://www.asb.co.nz/documents/media-centre/media-releases/as-full-year-result-2026.html?utm_source=openai))
+These include:
 
-Westpac’s Dynamics 365 contact-centre platform supports staff with customer and product information during live conversations. Kiwibank has also reported introducing AI-powered tools into customer-service operations. Tower uses real-time transcription, summaries, knowledge assistance and automated quality monitoring, while Vero analyses interactions for sentiment, potential complaints and vulnerability indicators. ([Westpac contact-centre deployment](https://www.westpac.co.nz/about-us/media/westpac-nz-becomes-first-major-nz-company-to-launch-microsoft-ai-tool-to-support-human-to-human-customer-conversations/); [Kiwibank FY26 result](https://www.kiwibank.co.nz/about-us/news-and-updates/media-releases/kiwibank-full-year-results-for-the-year-ended-30-june-2026/); [Tower deployment](https://www.tower.co.nz/news/contact-centre-cuts-call-time/); [Vero deployment](https://suminsured.vero.co.nz/newsroom/vero-launches-ai-powered-customer-sentiment-monitoring-to-streng.html)) ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-becomes-first-major-nz-company-to-launch-microsoft-ai-tool-to-support-human-to-human-customer-conversations/?utm_source=openai))
+- Summarising calls and customer histories.
+- Transcribing voice interactions.
+- Retrieving product and policy information.
+- Categorising requests and directing them to staff.
+- Drafting or structuring internal documentation.
+- Supporting developers and operational teams.
+- Monitoring interactions for potential complaints or vulnerability.
 
-The public evidence is strongest on efficiency. Institutions disclose shorter calls, lower handling times or more interactions analysed. They disclose much less about accuracy, customer satisfaction, repeat contacts, accessibility, workforce effects or outcomes for vulnerable customers.
+The Kiwibank disclosure is representative of this pattern. AI is being used to reduce repetitive work and improve access to information, while staff retain responsibility for decisions and customer interactions. ([reseller.co.nz](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html))
 
-### Lending adoption is moving from analysis toward action
+The public evidence remains weighted toward productivity claims. Institutions report faster processing, reduced handling time or increased staff capacity, but rarely publish independent measures of accuracy, customer satisfaction, repeat contacts, accessibility or outcomes for vulnerable customers.
 
-The Westpac-Akahu deployment marks an important change in the boundary between AI assistance and consequential finance. Automatic categorisation affects the information used in a loan application, even though it does not itself approve or decline the loan.
+### Lending is moving closer to consequential workflows
 
-Separate Experian research reported that 76% of surveyed New Zealand financial institutions were using agentic AI for underwriting decision support. However, the result came from vendor-sponsored research and should not be treated as a representative measure of production deployment. The same reporting indicated that only 2% described their data as fully ready for AI-driven decisioning. ([mpamag.com](https://www.mpamag.com/nz/news/general/kiwis-open-to-ai-agents-applying-for-credit-experian-finds/590075))
+Westpac’s partnership with Akahu remains one of the clearest local examples of AI- or automation-enabled finance approaching a consequential decision. Transaction data from Westpac and other providers can be combined and categorised into income and expense groups during a personal-loan application. Customers must review and amend the information before submission. ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/?utm_source=openai))
 
-The evidence therefore points to demand ahead of maturity: lenders are testing AI-assisted affordability and underwriting workflows, but data quality, explainability, trust and accountability remain constraints.
+The deployment is not autonomous lending. It does not remove lending criteria, eligibility checks or the bank’s responsibility for the application. Its significance is that automated classification now shapes the information presented in a credit workflow.
 
-### Advice adoption is rising faster than public governance evidence
+That creates a different kind of risk from a fully automated approval model. A system can influence an outcome through misclassification, omission or misleading summaries even when a human makes the final decision. Customer review therefore matters, but it is not a complete control unless customers can understand what has been categorised, correct errors easily and see the consequences of those corrections.
 
-The FPSB survey indicates that advisers are using AI for research, analysis, documentation, workflow and client support. The FMA’s March access-to-advice review similarly found that the predominant local pattern was AI enabling advisers rather than replacing them. It identified tools for client analysis, compliance checking, records of advice, budgeting and digital advice delivery. ([FMA access-to-advice review](https://www.fma.govt.nz/assets/Reports/Access-to-advice-Financial-advice-sector-challenges-and-opportunities.pdf)) ([fma.govt.nz](https://www.fma.govt.nz/assets/Reports/Access-to-advice-Financial-advice-sector-challenges-and-opportunities.pdf?utm_source=openai))
+The next evidence threshold is not whether more lenders announce similar tools. It is whether institutions publish data on:
 
-The main evidence gap is not whether advisers are trying AI. It is how firms govern it. There is little public information on approved tools, data-retention rules, prompt and output review, record-keeping, bias testing, client disclosure or professional-indemnity treatment.
+- Customer correction rates.
+- Time saved per application.
+- Application abandonment.
+- Misclassification and exception rates.
+- Effects on approval outcomes.
+- Remediation where automated categorisation was wrong.
+- Performance across different customer groups.
 
-AUT research adds an important inclusion warning. In a survey of nearly 1,000 New Zealand adults, people with lower financial capability and less investment experience were among the least willing to use robo-advice. Feeling safe, informed and in control was strongly associated with willingness to adopt. Cheaper digital advice will not automatically reach those most in need of it. ([aut.ac.nz](https://www.aut.ac.nz/news/stories/who-is-and-isnt-using-robo-advisers))
+### Advice adoption is still ahead of formal evidence
 
-### Fraud and scam prevention remains strategically important, but poorly measured publicly
+The FMA’s thematic review of AI in financial advice remains exploratory and fact-finding. Its survey work covers governance, oversight, suitability, record-keeping and consumer outcomes, but the FMA had not published findings by 2 December 2026. ([FMA thematic review](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/)) ([fma.govt.nz](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/))
 
-Fraud detection, transaction monitoring, identity verification and scam intervention remain among the most credible AI applications in finance. Payments NZ’s 2026 consumer research found that 76% of respondents were concerned about fraud and scams when making payments, while 55% identified safety and security as the most important factor when considering a new payment method. ([Payments NZ consumer research](https://www.paymentsnz.co.nz/resources/articles/consumer-research-2026/)) ([paymentsnz.co.nz](https://www.paymentsnz.co.nz/resources/articles/consumer-research-2026/))
+The FMA’s earlier access-to-advice review found examples of AI agents, compliance-checking tools, client-analysis dashboards, records-of-advice tools and financial-wellbeing applications. It also found that the predominant pattern was AI enabling advisers rather than replacing them. Some examples of advice delivered purely through AI existed, but were not presented as the sector norm. ([FMA access-to-advice review](https://www.fma.govt.nz/assets/Reports/Access-to-advice-Financial-advice-sector-challenges-and-opportunities.pdf)) ([fma.govt.nz](https://www.fma.govt.nz/assets/Reports/Access-to-advice-Financial-advice-sector-challenges-and-opportunities.pdf#page=17))
 
-The public evidence still rarely includes:
+A November FMA case study on advice given by banks adds to the regulatory context. It describes scaled advice journeys using suitability assessments grouped around common consumer circumstances, including journeys for people in financial difficulty or with low financial literacy. It also includes scripts, training, escalation pathways and referrals for more complex needs. The case study is illustrative, not evidence that a named bank has deployed an AI advice system. ([FMA case study: Advice given by banks](https://www.fma.govt.nz/assets/Research/Case-study-Advice-given-by-banks.pdf)) ([fma.govt.nz](https://www.fma.govt.nz/assets/Research/Case-study-Advice-given-by-banks.pdf#page=1))
 
-- False-positive and false-negative rates.
-- Fraud losses avoided.
-- The number of legitimate payments delayed or blocked.
-- Customer outcomes after automated intervention.
-- How vulnerable or digitally excluded customers are treated.
-- Human review and appeal processes.
+The practical issue for advice providers is therefore not whether AI can draft a recommendation or summarise a client file. It is whether the provider can demonstrate:
 
-For boards and regulators, the relevant question is not simply whether AI flags more suspicious activity. It is whether institutions can explain, contest and remediate decisions that affect access to money.
+- Appropriate scope and suitability.
+- Client understanding.
+- Human review where required.
+- Accurate and complete records.
+- Clear responsibility for errors.
+- Controls around confidential information and model providers.
+- Escalation when a client’s circumstances fall outside the tool’s design.
 
-### Insurance automation has crossed a narrow threshold
+### Fraud and scams are the most strategically urgent use case
 
-Tower’s FY26 disclosure remains the clearest public New Zealand example of automation reaching a consequential insurance process. The company reported completing its first fully automated motor claim from lodgement through approval and payment without manual intervention. It also reported expanded claims automation and a reduction in average call-handling time. ([Tower FY26 results](https://www.tower.co.nz/wp-content/uploads/2026/05/HY26-Results-Announcement.pdf)) ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/05/HY26-Results-Announcement.pdf?utm_source=openai))
+AI is being adopted defensively as the threat environment becomes more automated. The NCSC’s 2026 Cyber Threat Report says frontier AI is increasing the speed and scale of vulnerability discovery, reconnaissance, brute-force activity, phishing and deepfake creation. ([ncsc.govt.nz](https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/))
 
-This should be classified as **bounded straight-through processing**, not general autonomous claims adjudication. The public disclosure does not establish the volume of eligible claims, the complexity or value of the reported case, exception rates, customer appeal rights or comparative outcomes.
+The NCSC’s third-quarter 2026 data provides a relevant operating signal. It recorded 1,694 incident reports between July and September, the highest quarterly total in two years, with reported direct financial losses of NZ$5.9 million. The agency specifically linked frontier AI to faster exploitation and more scalable targeting. ([NCSC Q3 Cyber Security Insights](https://www.ncsc.govt.nz/news/cyber-security-incidents-hit-highest-level-in-two-years-and-financial-losses-surge/)) ([ncsc.govt.nz](https://www.ncsc.govt.nz/news/cyber-security-incidents-hit-highest-level-in-two-years-and-financial-losses-surge/))
 
-Vero’s deployment is a different but important application. Its sentiment analysis scans interactions for dissatisfaction, possible complaints and vulnerability indicators, with staff reviewing flagged cases. The company reports more than 65,000 sentiment outcomes and analysis of approximately 10% of customer email and voice interactions. These are vendor- and company-reported results, not independent validation of classification accuracy or improved outcomes. ([suminsured.vero.co.nz](https://suminsured.vero.co.nz/newsroom/vero-launches-ai-powered-customer-sentiment-monitoring-to-streng.html?utm_source=openai))
+Financial institutions are responding with behavioural analytics, device intelligence, dynamic authentication and cross-bank information sharing. These systems are more likely to operate continuously in the background than to present themselves as visible AI products.
 
-### Agentic payments remain infrastructure-led
+The evidence gap is substantial. Public disclosures rarely include false-positive rates, blocked legitimate payments, customer appeal pathways or outcomes for people who are coerced into authorising a transaction. As banks use more automated intervention, customer protection will depend on both detection quality and the quality of the recovery process when the system is wrong.
 
-Visa’s Agentic Ready programme includes ANZ New Zealand, ASB, BNZ and Kiwibank. Mastercard and Westpac have completed authenticated agent-led transactions. These developments test identity, consent, tokenisation, fraud controls and transaction visibility. ([Visa Agentic Ready](https://www.visa.co.nz/about-visa/newsroom/press-releases/visa-welcomes-partners-into-agentic-ready-program-to-unlock-agentic-commerce.html); [Mastercard and Westpac](https://www.mastercard.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-completes-new-zealands-first-authenticated-agentic-transactions-with-westpac-bringing-trust-transparency-and-security-to-ai-powered-commerce/)) ([visa.co.nz](https://www.visa.co.nz/about-visa/newsroom/press-releases/visa-welcomes-partners-into-agentic-ready-program-to-unlock-agentic-commerce.html?utm_source=openai))
+### Insurance adoption is broadening, but claims automation remains bounded
 
-They do not demonstrate mainstream autonomous banking. The next evidence threshold is not another successful demonstration; it is controlled customer use with clear spending limits, records of consent, dispute arrangements, reversibility and reporting of failed or disputed transactions.
+Tower’s earlier disclosure of a fully automated motor claim remains an important local example of straight-through processing. Its latest annual report suggests a broader next phase involving AI foundations, claims triage and contact-centre prompts. The report does not yet establish that these future capabilities are operating at scale across complex claims. ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf#page=24))
+
+A KPMG New Zealand case study describes an unnamed financial-services client using a composite AI fraud-detection model in claims. KPMG reports a 300% improvement in fraud-detection rate and three times as many yearly customer claims identified during the pilot. Because the client is unnamed and the results are consultancy-reported, the figures should be treated as directional rather than independently verified sector benchmarks. ([KPMG insurance AI report](https://kpmg.com/nz/en/insights/financial-services/advancing-ai-across-insurance.html)) ([kpmg.com](https://kpmg.com/nz/en/insights/financial-services/advancing-ai-across-insurance.html))
+
+The broader international insurance evidence points in the same direction: investment is concentrated in operational efficiency, content generation and routine tasks, while fewer organisations are redesigning claims end to end. A KPMG survey reported by *Insurance Business* found that only 3% of respondents were functionally redesigning claims management, and that New Zealand was not separately reported. ([Insurance Business analysis](https://www.insurancebusinessmag.com/nz/news/technology/kpmg-ai-survey-gives-nz-brokers-questions-to-put-to-insurers-593525.aspx)) ([insurancebusinessmag.com](https://www.insurancebusinessmag.com/nz/news/technology/kpmg-ai-survey-gives-nz-brokers-questions-to-put-to-insurers-593525.aspx))
+
+For New Zealand insurers, this suggests that the near-term competitive advantage is more likely to come from faster triage, better document handling and stronger fraud detection than from fully autonomous claims decisions.
 
 ## Governance, Policy and Regulation
 
 ### The regulatory model remains principles-based
 
-New Zealand has not introduced a standalone AI-finance licensing regime. Existing requirements relating to conduct, privacy, credit, outsourcing, operational resilience, cyber risk, fair treatment and record-keeping continue to apply when AI is introduced.
+New Zealand’s financial-sector approach continues to rely mainly on existing conduct, prudential, privacy, outsourcing, cyber, operational-resilience and record-keeping obligations. The FMA’s AI work is intended to clarify how those obligations apply in practice; it is not a standalone AI-finance licensing regime. ([fma.govt.nz](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/))
 
-The FMA’s AI-in-advice review is intended to build practical understanding of adoption, risks and safeguards. Its stated areas include governance, oversight, suitability, record-keeping and consumer outcomes. Until the FMA publishes its findings, firms should not treat the review as permission to relax existing obligations. ([fma.govt.nz](https://www.fma.govt.nz/library/reports-and-papers/thematic-review-ai-in-financial-advice/?utm_source=openai))
+This gives institutions flexibility to experiment, but it also means that firms cannot treat AI as a separate compliance category. The relevant obligations depend on what the system does:
 
-### Frontier AI has become a supervisory issue
+- A transcription tool creates privacy, accuracy and record-keeping issues.
+- A lending categorisation tool affects the information used in a credit decision.
+- An adviser copilot raises suitability, supervision and professional-accountability questions.
+- A payment agent raises authority, authentication, fraud and liability questions.
+- A claims model raises fairness, explainability, remediation and conduct questions.
 
-The RBNZ and FMA’s October expectations make clear that frontier AI is being considered as part of regulated entities’ existing risk-management responsibilities. Particular attention is directed to:
+### RBNZ and FMA expectations now cover frontier-AI risk
 
-- Cyber attacks enabled or accelerated by frontier models.
-- AI systems that act with greater autonomy or access wider integrations.
-- Governance gaps where boards do not know where AI is deployed.
-- Concentration risk where multiple institutions depend on the same model, cloud or platform provider.
-- Operational-resilience failures if a model or provider becomes unavailable.
+The 15 October supervisory statement from the RBNZ and FMA identifies three connected risk areas:
 
-This is a significant shift in emphasis. AI risk is no longer framed only as a question of model accuracy. It is also a question of system dependency, accountability and recoverability. ([rbnz.govt.nz](https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-and-fma-outline-supervisory-expectations-on-cyber-and-ai-risks))
+1. Increased cyber risk.
+2. Governance and oversight challenges.
+3. Third-party and concentration risk.
 
-### Consumer warnings are becoming more direct
+The regulators expect boards and senior management to maintain visibility of material AI uses and dependencies, set risk appetite, allocate accountability and prepare for incidents involving model failure, AI-enabled attacks or supplier disruption. ([fma.govt.nz](https://www.fma.govt.nz/assets/Speeches/Speech-AI-roundtable.pdf#page=6))
 
-During World Investor Week in October, the FMA warned that AI-generated investment information may be inaccurate, outdated or misleading, and may present recommendations without understanding an individual’s circumstances, goals or risk tolerance. It advised consumers to treat AI output as one source of information rather than a personal recommendation. ([FMA World Investor Week](https://www.fma.govt.nz/library/campaigns/world-investor-week-2026)) ([fma.govt.nz](https://www.fma.govt.nz/library/campaigns/world-investor-week-2026?utm_source=openai))
+The statement is important because it shifts the discussion beyond model accuracy. A model can be accurate in testing and still create unacceptable risk if:
 
-This guidance is relevant to regulated firms even when the AI tool is not formally labelled as advice. Search, education and discovery products can influence investment behaviour without making an explicit recommendation. Product classification, disclosures and escalation to licensed advice therefore remain important.
+- It is connected to too many systems.
+- It cannot be disabled safely.
+- A supplier changes its behaviour or pricing.
+- Several institutions depend on the same provider.
+- Staff cannot reconstruct how an output influenced an action.
+- The organisation has no manual fallback.
 
-### Operational resilience and third-party risk are becoming central
+### Third-party concentration is becoming a board issue
 
-The FMA’s October operational-resilience work covers areas including outsourcing, technology systems, information security, business continuity and governance across several financial sectors. It is not an AI-specific review, but its themes align closely with the risks created by AI platforms and cloud dependencies. ([FMA operational-resilience thematic](https://www.fma.govt.nz/library/reports-and-papers/operational-resilience-thematic/)) ([fma.govt.nz](https://www.fma.govt.nz/library/reports-and-papers/operational-resilience-thematic/?utm_source=openai))
+Financial institutions increasingly rely on a small number of cloud, model, data and software providers. The RBNZ and FMA have explicitly warned that a disruption, model failure or cyber incident at a common provider could affect several institutions simultaneously. Accountability remains with the regulated entity even where the technology is supplied externally. ([fma.govt.nz](https://www.fma.govt.nz/assets/Speeches/Speech-AI-roundtable.pdf#page=6))
 
-For institutions deploying AI, minimum governance questions now include:
+Minimum governance questions now include:
 
-- Which systems use AI, and for what decisions?
-- What data is sent to external providers?
-- How are model changes and performance monitored?
-- What happens if a provider is unavailable?
-- Can staff reconstruct how an output influenced an action?
-- What controls prevent prompt injection, data leakage or unauthorised tool use?
-- Who owns customer remediation when an AI-enabled process fails?
+- Which systems use AI, and for what purpose?
+- Which models and providers are involved?
+- What customer or confidential data leaves the institution?
+- How are model and prompt changes controlled?
+- What testing is performed after a provider update?
+- Can the institution switch providers or operate manually?
+- How are incidents reported and customers remediated?
+- What contractual rights exist around audit, notification and data use?
 
-### Open-banking governance is entering a regulated-led phase
+### Agentic finance is forcing clearer rules around authority
 
-The Payments NZ API Centre ceased operating on 30 September 2026, while MBIE assumed responsibility for regulatory standards management. Open banking remains operational, but standards, certification, participant support and transition arrangements continue to matter.
+ASB’s automated-agent terms show that the industry is beginning to define AI agents as a distinct operational category. The issue is not simply whether an agent can log in. It is whether the customer, bank and agent have a shared understanding of what the agent is authorised to do.
 
-This is relevant to AI because future services will depend on reliable, consented and traceable access to financial data. Westpac’s lending workflow and Kiwibank’s budgeting and data-sharing integrations illustrate the direction of travel: AI capabilities will increasingly be built on top of governed data-sharing infrastructure rather than isolated models.
+A robust agentic model will need:
+
+- Explicit and limited permissions.
+- Strong customer authentication.
+- Transaction and action limits.
+- Clear records of consent.
+- Real-time visibility of agent activity.
+- Rapid revocation.
+- Human escalation.
+- Dispute and reimbursement rules.
+- Protection against prompt injection and credential theft.
+
+The current New Zealand direction is controlled access rather than unrestricted delegation. That is visible in ASB’s terms, Sharesies’ proposed read-only portfolio connection and the payment-industry focus on identity and authentication.
+
+### Cyber preparedness is now inseparable from AI governance
+
+The NCSC’s 2026 Cyber Threat Report says leaders should assume that AI-enabled threats are already changing the cyber environment. It recommends strengthening basic controls, protecting sensitive information used with AI tools and preparing for faster vulnerability discovery and exploitation. ([ncsc.govt.nz](https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/))
+
+For finance, this means AI governance cannot sit only with innovation or data teams. It must connect to identity management, software supply chains, incident response, fraud controls, outsourcing and operational continuity.
 
 ## Case Studies
 
-### Westpac and Akahu: automated financial-data preparation for lending
+### Westpac and Akahu: automated data preparation for lending
 
-Westpac’s personal-loan workflow combines transaction data from Westpac and other financial providers, automatically categorises income and expenses, and presents the results for customer review.
+Westpac’s personal-loan application now combines transaction data from Westpac and other uploaded statements, automatically categorises income and expenses, and presents the results for customer review.
 
-**Assessment:** This is strong evidence of live AI- or automation-enabled lending support, but not autonomous lending. The customer remains responsible for reviewing the categories, and Westpac retains eligibility and lending controls. The next evidence threshold is whether the system reduces application times without increasing misclassification, exclusion or customer remediation. ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/))
+**Assessment:** This is strong evidence of live workflow automation near a consequential financial decision, but not autonomous credit decisioning. The customer can correct the categories, while lending criteria and bank responsibility remain in place. The key unresolved issue is whether the system improves speed without introducing exclusion, misclassification or remediation problems. ([Westpac and Akahu](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/)) ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-partners-with-akahu-to-speed-up-lending-applications-for-customers/?utm_source=openai))
 
-### Westpac: open banking at customer scale
+### Kiwibank: internal agents and human-centred productivity
 
-Westpac reports more than 700,000 open-banking payments worth over NZ$300 million and more than 181,000 unique users across payment and data-sharing services. It has integrated with 11 third parties, including Akahu, POLi and Worldline.
+Kiwibank reports current use of call transcription, summarisation and internal agents to help operational teams retrieve information and reduce repetitive work. Its chief executive describes AI as a business capability rather than simply a technology project, while emphasising that people remain accountable for decisions.
 
-**Assessment:** The figures demonstrate that open banking is moving beyond infrastructure readiness. They remain company-reported and do not reveal how much activity is linked to AI. Their significance lies in creating the data and payment rails on which more advanced financial applications can be built. ([westpac.co.nz](https://www.westpac.co.nz/about-us/media/westpac-nz-sees-open-banking-adoption-soar/))
+**Assessment:** The case demonstrates that a smaller domestic bank can use AI as a competitive productivity layer without presenting it as autonomous banking. The limitation is measurement: Kiwibank has described qualitative and strategic benefits but has not publicly disclosed detailed accuracy, cost or workforce metrics. ([Reseller News](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html)) ([reseller.co.nz](https://www.reseller.co.nz/article/4246077/kiwi-bank-looks-to-ai-to-move-faster-in-battle-with-banking-behemoths.html))
 
-### ASB, Tower and Vero: production service automation
+### Four major banks and BioCatch: shared behavioural intelligence
 
-ASB reports a 40% reduction in average call-wait times associated with conversational IVR. Tower reports more than 796,000 minutes saved through its AI-enabled contact centre and a 15% reduction in customer interaction time. Vero reports sentiment analysis across approximately 10% of customer email and voice interactions. ([asb.co.nz](https://www.asb.co.nz/documents/media-centre/media-releases/as-full-year-result-2026.html?utm_source=openai))
+ANZ New Zealand, ASB, BNZ and Westpac joined the BioCatch Trust New Zealand network in November 2026. The system is intended to use behavioural and device signals to identify fraud, scams and possible coercion across digital banking sessions.
 
-**Assessment:** Together, these deployments show the strongest local pattern: AI supports routing, transcription, summarisation, quality monitoring and early identification of customer distress. The operational case is credible, but public outcome measurement remains limited.
+**Assessment:** This is one of the more important recent developments because it treats fraud as an ecosystem problem rather than a bank-by-bank problem. However, the announcement is vendor-reported. It does not yet provide independent evidence of New Zealand fraud losses avoided, customer harm reduced or false positives generated. ([BioCatch Trust New Zealand](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true)) ([biocatch.com](https://www.biocatch.com/press-release/new-zealand-banks-to-launch-intelligence-sharing-network-to-combat-fraud-and-scams?hs_amp=true))
 
-### Financial advice: adoption ahead of disclosure
+### Tower: from AI-enabled service to governed enterprise capability
 
-The FPSB study suggests that AI use among New Zealand financial planners may be above the global average. Financial Advice New Zealand has also developed AI-focused professional education and practical sessions for advisers.
+Tower’s annual report describes an organisation-wide AI foundation, Microsoft Copilot adoption, staff enablement and GitHub Copilot for software development. It also identifies future uses in claims triage and contact-centre recommendations.
 
-**Assessment:** The advice sector is moving from awareness to capability-building. However, the public evidence does not distinguish adequately between general productivity tools, adviser copilots, digital advice, personalised recommendations and AI-generated regulated advice. The FMA’s findings will be important in establishing that boundary. ([fpsb.org](https://fpsb.org/impact-of-ai-on-financial-planning-global-research/))
+**Assessment:** Tower provides a useful example of the transition from a single customer-service deployment to broader enterprise capability-building. The report is strongest evidence for internal enablement and governance. The claims and next-best-action ambitions should not yet be treated as scaled autonomous decision-making. ([Tower 2026 Annual Report](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf)) ([tower.co.nz](https://www.tower.co.nz/wp-content/uploads/2026/11/FY26-Annual-Report-FINAL.pdf#page=24))
 
-### Sharesies: from AI search toward permissioned agents
+### NZHL: generative AI for adviser preparation
 
-Sharesies’ AI Search is positioned as investment discovery rather than advice. Its new agentic initiative would allow external AI agents to access selected portfolio information on a read-only basis, subject to explicit and revocable permissions.
+A Deloitte and Snowflake case study says New Zealand Home Loans reduced preparation time for annual client reviews by 80% using generative AI and a governed data foundation. The process supports advisers who assess customers’ financial positions and update plans. ([Deloitte NZHL case study](https://www.deloitte.com/nz/en/services/consulting/perspectives/nzhl-adviser-productivity-generative-ai.html)) ([deloitte.com](https://www.deloitte.com/nz/en/services/consulting/perspectives/nzhl-adviser-productivity-generative-ai.html))
 
-**Assessment:** This is a useful example of staged product design. Sharesies is testing agent access before permitting actions such as trading. The waitlist and read-only scope indicate that the company is treating portfolio access as a higher-risk capability than search and summarisation. ([sharesies.nz](https://www.sharesies.nz/investments?utm_source=openai))
+**Assessment:** This is a good example of AI supporting regulated or advice-adjacent professional work rather than replacing the adviser. The result is vendor- and organisation-reported, and the public case study provides limited information about error rates, review controls or customer outcomes. It should therefore be treated as evidence of deployment and workflow redesign, not independently validated evidence of better advice.
 
 ## Trends
 
-### 1. AI is moving from the front office into decision preparation
+### 1. The next layer of adoption is decision preparation
 
-The most important change is not full automation of decisions. It is the automation of the information and workflow immediately before those decisions.
-
-Examples include:
+The most material shift is occurring before the final decision:
 
 - Categorising income and expenses before a loan application.
-- Summarising customer conversations before a staff response.
-- Flagging possible vulnerability before a complaint escalates.
-- Preparing investment information before a customer decides what to research.
-- Extracting and organising data for an adviser or underwriter.
+- Summarising customer conversations before staff action.
+- Preparing client information before adviser review.
+- Flagging possible fraud or vulnerability.
+- Assembling claims information before an adjuster intervenes.
+- Retrieving policies and procedures for frontline staff.
 
-This pattern can produce substantial efficiency gains while preserving a human decision point. It also means that risk can arise even when the final decision remains human: errors in categorisation, prioritisation or summarisation can shape the information a person sees.
+This is commercially attractive because it offers efficiency while preserving a human decision point. It also creates a less visible risk: inaccurate preparation can influence a human decision without appearing to be the decision itself.
 
-### 2. The gap between adoption and measurement is widening
+### 2. Open banking is becoming the data foundation for AI services
 
-There is now credible evidence that AI is being used in live finance workflows. There is much less evidence on whether it improves outcomes.
+The rapid growth of regulated data-sharing requests gives financial institutions and fintechs a stronger basis for budgeting, affordability analysis, cash-flow forecasting and personalised financial support.
 
-Institutions and vendors commonly report:
+But open banking does not solve data quality. Institutions still need to manage:
+
+- Identity matching.
+- Inconsistent transaction descriptions.
+- Missing or incomplete histories.
+- Consent expiry and revocation.
+- Data lineage.
+- Different definitions of income and expenditure.
+- Responsibility when third-party data is wrong.
+
+Westpac’s requirement that customers review categorised data illustrates the continuing importance of customer control.
+
+### 3. Adoption evidence is improving faster than outcome evidence
+
+There is now credible evidence that AI systems are operating in New Zealand finance. The weaker evidence concerns whether they improve customer outcomes.
+
+Public disclosures commonly report:
 
 - Time saved.
-- Reduced handling time.
-- Increased volumes processed.
-- More interactions analysed.
-- Higher user or adviser confidence.
+- Calls shortened.
+- More interactions processed.
+- More fraud detected.
+- Faster application preparation.
+- Increased staff capacity.
 
-They rarely publish:
+They rarely report:
 
-- Error and hallucination rates.
+- Hallucination or error rates.
 - Human override rates.
 - False positives and false negatives.
-- Complaint and remediation data.
+- Customer complaints and remediation.
 - Performance by demographic group.
-- Model drift and change-management records.
+- Model drift.
 - Total cost of ownership.
 - Workforce redeployment or job-quality effects.
 
-This makes cross-firm comparison difficult and allows deployment claims to appear more mature than the available evidence supports.
+This makes comparisons difficult and can cause announcements to appear more mature than their evidence base.
 
-### 3. Data foundations remain the practical constraint
+### 4. Agentic finance is progressing through permissioning
 
-Open banking is improving access to structured, consented data, but it does not solve:
-
-- Identity matching.
-- Data lineage.
-- Affordability definitions.
-- Missing or inconsistent transaction descriptions.
-- Consent expiry and revocation.
-- Explainability.
-- Responsibility when third-party data is wrong.
-
-Westpac’s requirement that customers review categorised information before submission illustrates the point. Automation can reduce friction, but data quality and customer control remain necessary safeguards.
-
-### 4. Consumer trust follows the consequence of the action
-
-Consumers appear more comfortable with AI that answers questions, detects scams or reduces administration than with AI that decides whether a loan is approved, a claim is paid or an investment is suitable.
-
-Payments NZ found that safety and security remain the leading considerations for new payment methods. AUT research similarly found that people were more willing to consider robo-advice when they felt secure, informed and in control. ([paymentsnz.co.nz](https://www.paymentsnz.co.nz/resources/articles/consumer-research-2026/))
-
-The commercial implication is that disclosure alone will not be enough. Customers will also need understandable explanations, meaningful review or appeal channels and confidence that a human or accountable institution can intervene.
-
-### 5. The access question is becoming more important
-
-AI could reduce the cost of advice and make some financial services more accessible. The risk is that tools are designed primarily for already confident, digitally capable customers.
-
-AUT’s findings suggest that people who might benefit most from lower-cost digital advice may be least willing to use it. This places greater weight on:
-
-- Plain-language explanations.
-- Trusted human support.
-- Culturally appropriate engagement.
-- Accessible complaint and remediation channels.
-- Clear boundaries between information and advice.
-- Design that does not assume high financial or digital literacy.
-
-### 6. Agentic finance is advancing through permissioning
-
-The emerging local pattern is not unrestricted delegation. It is constrained access:
+The local pattern is constrained access:
 
 - Read-only portfolio access rather than trading.
-- Authenticated payment demonstrations rather than general autonomous spending.
-- Pre-categorised lending data rather than automatic approval.
-- Human review of sentiment and vulnerability flags.
-- Narrow contact-centre permissions rather than unrestricted account action.
+- Authenticated payment demonstrations rather than unrestricted spending.
+- Automated application preparation rather than approval.
+- Agent clauses in banking terms rather than open account access.
+- Behavioural monitoring of agent use rather than reliance on credentials alone.
 
-This suggests that the immediate future of agentic finance in New Zealand will be shaped by identity, consent, limits, auditability and reversibility more than by model capability alone.
+This suggests that identity, authority, auditability, limits and reversibility will shape New Zealand’s agentic finance market as much as model capability.
+
+### 5. Insurance is likely to expand through operational niches
+
+Insurance has several strong candidates for further adoption:
+
+- Claims triage.
+- Document extraction.
+- Fraud detection.
+- Contact-centre guidance.
+- Underwriting information retrieval.
+- Next-best-action prompts.
+- Developer and back-office productivity.
+
+The sector is less likely to move immediately to fully automated complex claims or pricing decisions. Data quality, exception handling, fairness and the need to explain outcomes remain constraints.
+
+### 6. Consumer trust is likely to decline as consequence increases
+
+Customers may accept AI for transaction search, fraud warnings or administrative support more readily than for loan approval, claim denial or personalised investment advice.
+
+That implies that future adoption will depend not only on accuracy but also on:
+
+- Plain-language explanations.
+- Easy correction.
+- Human escalation.
+- Accessible complaints processes.
+- Clear disclosure when AI materially influences an outcome.
+- Assurance that the institution remains accountable.
 
 ## Outlook
 
-### Through the remainder of 2026
+### Through 2027
 
 The most important developments to watch are:
 
-1. **The FMA’s findings on AI in financial advice**  
-   The key issue will be whether the regulator distinguishes clearly between internal productivity tools, adviser support, digital guidance, personalised recommendations and AI that independently delivers regulated advice.
+1. **Publication of the FMA’s AI-in-financial-advice findings**  
+   The sector needs clearer distinctions between internal productivity tools, adviser copilots, digital guidance, personalised recommendations and AI-generated regulated advice.
 
-2. **Kiwibank’s formal account-information deadline on 1 December 2026**  
-   This should broaden the population able to use regulated open banking and increase the data available to budgeting, lending and financial-management services.
+2. **Evidence from Kiwibank’s account-information rollout**  
+   The 1 December 2026 regulatory milestone should broaden the open-banking ecosystem. The key question is whether customer adoption and commercial use follow technical availability.
 
-3. **Evidence from AI-assisted lending**  
-   Stakeholders should look for application-time reductions, customer correction rates, exclusion effects and whether automated categorisation changes approval outcomes.
+3. **AI-assisted lending outcomes**  
+   Stakeholders should look for customer correction rates, application times, affordability outcomes, exclusion effects and remediation data.
 
-4. **Claims automation at scale**  
-   The next meaningful evidence threshold for Tower and other insurers is automated-claim volume, eligibility rules, exception rates, appeals and customer outcomes.
+4. **Fraud-network performance**  
+   The BioCatch deployment and other industry initiatives should eventually be assessed using New Zealand-specific data on fraud losses, blocked payments, false positives and customer recovery.
 
-5. **Supervisory follow-through on frontier-AI risk**  
-   Boards and senior management should expect more detailed questions about AI inventories, third-party providers, cyber controls, model changes and operational resilience.
+5. **Claims automation at scale**  
+   Insurers should disclose eligibility rules, exception rates, claim values, customer appeals and outcomes—not just successful straight-through cases.
 
-6. **Agentic portfolio and payment trials**  
-   Public evidence will improve if firms disclose not only successful demonstrations but also failed, disputed, blocked or reversed transactions.
+6. **Agentic payments and account access**  
+   ASB’s terms changes and Sharesies’ read-only approach suggest that customer-controlled agents will expand cautiously. The next meaningful evidence threshold is controlled real-world use with limits, audit trails and dispute arrangements.
 
-### Into 2027
+7. **Third-party and concentration-risk supervision**  
+   Boards should expect more questions about model inventories, cloud dependencies, provider failure scenarios, data sovereignty, incident response and manual fallback capability.
 
-The likely path is incremental expansion:
+The likely path is incremental rather than revolutionary:
 
-- AI copilots will become standard in customer service, advice and operations.
-- Fraud and scam controls will integrate more closely with identity, payments and customer communications.
-- Open-banking data will support more budgeting, cash-flow and embedded-finance services.
-- Digital and hybrid advice models will expand under closer FMA scrutiny.
+- AI copilots will become standard across service, advice and operations.
+- Fraud and scam controls will become more behavioural and networked.
+- Open-banking data will support more cash-flow and embedded-finance services.
+- Hybrid advice models will expand under closer conduct scrutiny.
 - Lending and claims automation will grow in narrow, rule-defined segments.
-- Financial institutions will formalise AI inventories, approval processes and third-party controls.
-- Consumers will increasingly expect clear disclosure when AI materially shapes a financial interaction or decision.
+- Banks and insurers will formalise AI inventories, approval processes and supplier controls.
+- Agent access will develop through scoped permissions rather than unrestricted delegation.
 
-The principal strategic risk is not a failure to adopt AI. It is adoption that expands faster than measurement, accountability and resilience controls.
+The main strategic risk is not slow adoption. It is adoption that expands faster than measurement, accountability, resilience and customer-remediation capability.
 
 ## Overall Assessment
 
-As of **1 November 2026**, AI in Aotearoa New Zealand finance is **operationally established in customer service, workflow automation, fraud-related activity, open banking and selected insurance processes. Advice adoption is rising, while lending, investment access and agentic payments are moving into controlled production or early-access phases.**
+As at **2 December 2026**, AI in Aotearoa New Zealand finance is operationally established in customer service, internal productivity, open banking, fraud controls and selected insurance workflows. Lending and advice are moving closer to AI-assisted decision preparation, while agentic finance remains controlled and experimental.
 
 Since the previous update:
 
-- Open banking has continued to grow and is now being embedded in lending workflows.
-- Westpac has added automated financial-data categorisation to personal-loan applications.
-- Kiwibank is advertising customer-facing data-sharing functionality ahead of its formal 1 December deadline.
-- Adviser AI adoption has become more visible through new professional research, although the evidence remains survey-based.
-- The FMA’s AI advice review remains unfinished.
-- RBNZ and FMA have made frontier-AI cyber, governance and concentration risks explicit supervisory concerns.
-- Sharesies has progressed from AI-powered investment search toward a controlled, read-only agent-access model.
-- No evidence has emerged of scaled autonomous lending, advice, investment management or claims adjudication.
+- Regulated open banking has grown sharply and Kiwibank’s account-information obligation has taken effect.
+- Westpac’s automated categorisation has brought open banking directly into a personal-loan workflow.
+- ASB has written automated-agent controls into its banking terms.
+- Four major banks have joined a shared behavioural fraud-intelligence network.
+- Kiwibank and Tower have disclosed more concrete enterprise and internal AI use.
+- The FMA has published a scaled-advice case study, but its AI-specific thematic review remains unfinished.
+- The RBNZ and FMA have made cyber, governance, supplier and concentration risks an active supervisory focus.
+- No evidence has emerged of scaled autonomous lending, regulated advice, investment management, complex claims adjudication or unrestricted agentic payments.
 
 The dominant operating model remains:
 
 > **AI as copilot, classifier, data-preparation layer, workflow engine and bounded automation—with human accountability retained for higher-consequence outcomes.**
 
-The strategic question is now whether financial institutions can demonstrate that these systems produce reliable and fair customer outcomes, remain resilient when external models or providers fail, protect privacy and agency, and preserve meaningful human accountability as AI moves closer to execution.
+The central question for 2027 is whether financial institutions can demonstrate that these systems produce reliable and fair customer outcomes, remain resilient when models or providers fail, protect privacy and agency, and preserve meaningful human accountability as AI moves closer to execution.
