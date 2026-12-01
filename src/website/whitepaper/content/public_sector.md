@@ -5,366 +5,389 @@ article_kind: industry
 article_latest: true
 article_series: public_sector
 article_summary: >-
-  AI adoption in Aotearoa New Zealand’s public sector is now visibly operational
-  in health, biosecurity, justice and local government, but the system still
-  lacks a consolidated view of usage, value, assurance and Māori data impacts.
-article_updated_at: '2026-11-01T20:50:25+13:00'
+  AI use is moving from pilots into frontline and administrative workflows
+  across Aotearoa’s public sector. Procurement is becoming more centralised, but
+  evidence on outcomes, incidents, Māori data impacts and whole-of-system
+  assurance remains incomplete.
+article_updated_at: '2026-12-02T06:45:24+13:00'
 article_version: false
 description: >-
-  AI adoption in Aotearoa New Zealand’s public sector is now visibly operational
-  in health, biosecurity, justice and local government, but the system still…
+  AI use is moving from pilots into frontline and administrative workflows
+  across Aotearoa’s public sector. Procurement is becoming more centralised,
+  but…
 permalink: /whitepaper/public_sector/
 title: AI in Public Sector
 ---
 
 # AI in Public Sector in Aotearoa New Zealand: A Living Whitepaper
 
-AI adoption in Aotearoa New Zealand’s public sector is now visibly operational in health, biosecurity, justice and local government, but the system still lacks a consolidated view of usage, value, assurance and Māori data impacts.
+AI use is moving from pilots into frontline and administrative workflows across Aotearoa’s public sector. Procurement is becoming more centralised, but evidence on outcomes, incidents, Māori data impacts and whole-of-system assurance remains incomplete.
 
 ## Executive Summary
 
-The latest system-wide quantitative evidence remains the [2026 cross-agency AI survey](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html), which recorded:
+The latest system-wide quantitative baseline remains the [2026 cross-agency AI survey](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html). It recorded 545 use cases across 59 organisations, including 432 across 42 Public Service organisations and 113 across 17 wider public-sector organisations. Of these, 167 were in operational phases—approximately three times the 2025 figure. No newer cross-agency survey has been published. ([digital.govt.nz](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html?utm_source=openai))
 
-- 545 AI use cases across 59 organisations.
-- 432 cases across 42 Public Service organisations.
-- 113 cases across 17 wider public-sector organisations.
-- 167 cases in operational phases, approximately three times the 2025 figure.
-- Generative AI as the most common technology, followed by natural-language processing, agentic AI and machine learning.
+New evidence confirms that operational adoption is broader than the best-known examples in health, biosecurity, justice and local government. The Department of Internal Affairs reports enterprise use of Microsoft 365 Copilot and emerging AI applications in contact-centre summarisation, Charities Services risk prioritisation and internal knowledge access. ACC has published a detailed privacy impact assessment for a phased Agent Copilot rollout involving contact-centre and recovery teams. ([dia.govt.nz](https://www.dia.govt.nz/Annual-Report-2025-2026---3))
 
-No newer cross-agency survey has been published. The 2026 results therefore remain the best system-wide baseline, but new evidence shows what some of those operational cases look like in practice. Health New Zealand reports AI scribes deployed across emergency departments to 1,250 clinicians in 39 hospitals; Biosecurity New Zealand is using AI-enabled cameras in the yellow-legged hornet response; the Ministry of Justice has deployed an AI-agent workflow for contract management; and Auckland Council reports more than 4,000 citizen requests through its AI assistant. ([digital.govt.nz](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html?utm_source=openai))
+The most important system-level change is structural rather than technological. A whole-of-government direction on digital investment and procurement is now supported by a [Government Chief Digital Officer circular](https://www.digital.govt.nz/standards-and-guidance/governance/investment/gcdo-circular-roles-and-responsibilities-for-digital-investment-and-procurement), approved on 30 October 2026. It gives the GCDO a stronger role in coordinating strategically significant digital investment by specified Crown entities, including requirements for rolling digital investment strategies, information sharing and, in some circumstances, use of common government pathways or products. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/governance/investment/gcdo-circular-roles-and-responsibilities-for-digital-investment-and-procurement))
 
-Adoption remains concentrated in **bounded augmentation**. AI drafts, retrieves, summarises, classifies and transcribes, while public servants or clinicians retain responsibility for decisions. The strongest operating examples are tied to a defined workflow with a measurable administrative burden, rather than open-ended automated decision-making.
+AI procurement has also moved from planning into a limited operating mechanism. Marketplace has launched an [Artificial Intelligence Professional Services catalogue](https://www.marketplace.govt.nz/news/new-catalogue-artificial-intelligence-professional-services) covering advisory and training, assurance and risk management, and design and implementation services. However, the current supplier register shows no approved suppliers yet for the advisory/training or assurance/risk-management services, and only three for design and implementation. This is procurement infrastructure, not evidence of widespread deployment or realised value. ([marketplace.govt.nz](https://www.marketplace.govt.nz/news/new-catalogue-artificial-intelligence-professional-services?utm_source=openai))
 
-The evidence base is still uneven. Licence counts and agency-reported productivity claims show investment and activity, but there is little independent evidence on accuracy, equity, long-term service outcomes or whole-of-life cost. A September 2026 media report based on Written Parliamentary Questions identified more than **$41 million budgeted for AI-related activity in 2026/27**, including HealthX, ACC, NZ Transport Agency and education-sector initiatives. That is a spending signal, not evidence of deployment or realised value. ([z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net](https://z-umbraco-nzb-frontend-lin-as-ae-pr.azurewebsites.net/news/politics/government-agencies-budgeting-tens-of-millions-for-ai/?utm_source=openai))
+The governance picture is therefore mixed. Central digital investment and procurement controls are becoming more visible, and current cloud policy now requires multi-cloud planning, risk assessment and consideration of te ao Māori perspectives for Māori data. But Official Information Act releases still show that agencies retain most responsibility for approvals, privacy impact assessments, accountability records and contracts, while the centre lacks a consolidated view of duplication, reuse, assurance or incidents. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/cloud-services/cloud-adoption-policy-and-strategy/cabinet-requirement))
 
-The central assurance picture has not materially caught up. The current [Public Service AI Toolkit](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-toolkit) provides framework, policy and records-management resources, while the [AI Work Programme](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-work-programme) still describes an assurance model and toolkit as a deliverable. The proposed model has not been publicly evidenced as an operating, system-wide control by 1 November 2026. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-toolkit))
-
-The overall assessment is **operational expansion with uneven maturity and incomplete central assurance**.
+The overall assessment is **operational expansion with stronger digital coordination, but incomplete AI assurance and weak outcome measurement**.
 
 ## What Has Changed Since the Last Update
 
-### Operating deployments are better documented
+### Whole-of-government digital coordination is now more concrete
 
-The most important change since the 1 October 2026 edition is not a new national survey. It is the emergence of more specific evidence about systems that are already being used.
+The previous update identified centralisation of digital investment and procurement as an intended reform. Since then, the GCDO has issued an operating circular under the [Whole-of-Government Direction to Centralise Digital Investment and Procurement Decision Making 2026](https://www.digital.govt.nz/news/gcdo-sets-out-roles-and-responsibilities-for-digital-investment-and-procurement).
 
-A 20 October update from the [Public Service Commission](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies) identified three public-sector initiatives as examples of practical innovation:
+The circular applies to strategically significant digital investments by Crown entities subject to the direction. It requires entities to provide board-approved three-to-five-year digital investment strategies and related data, engage with the GCDO during the annual planning cycle, and comply with relevant GCDO determinations. The GCDO can identify common capabilities, procurement pathways or All-of-Government products that an entity must use where they substantially meet its requirements. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/governance/investment/gcdo-circular-roles-and-responsibilities-for-digital-investment-and-procurement))
 
-- HealthX and AI-assisted clinical documentation in emergency departments.
-- Biosecurity New Zealand’s AI-enabled detection work in the yellow-legged hornet response.
-- Ministry of Justice AI agents for contract management.
+This does not create a standalone AI regulator or transfer statutory accountability from agencies and boards. It does, however, create a stronger route for the centre to influence the platforms, suppliers and architectures through which AI is adopted. The practical effect will depend on which AI-related products and capabilities are classified as strategically significant and how actively the GCDO exercises its determination and information-gathering powers.
 
-The examples are presented by the agencies themselves through an official awards process, so reported benefits should be treated as self-reported. They nevertheless provide stronger evidence of operational use than generic references to pilots or planned capability. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+### AI procurement has progressed, but the marketplace remains immature
 
-### Health AI has moved from pilot to national frontline deployment
+Marketplace’s new AI Professional Services catalogue is a meaningful delivery step under the Public Service AI Work Programme. It provides three procurement categories:
 
-Health New Zealand’s AI scribe is now one of the clearest examples of scaled public-sector AI in Aotearoa. A February 2026 announcement said the tool was live in every emergency department and had reached 1,250 doctors and frontline staff. The Public Service Commission’s October update described deployment across 39 hospitals. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
+- Artificial Intelligence Advisory and Training Services.
+- Artificial Intelligence Assurance, Security and Risk Management.
+- Artificial Intelligence Design and Implementation Services.
 
-Health New Zealand has also established HealthX to identify, assess and scale clinician-led digital and AI tools. The programme says it introduced 12 initiatives between its launch in September 2025 and October 2026, including AI-assisted documentation and remote patient monitoring. This represents a shift from isolated experimentation to a repeatable adoption mechanism within a large public system.
+The catalogue explicitly covers activities across the AI adoption lifecycle, including strategy, privacy and security risk management, design, testing, deployment and ongoing monitoring. Yet the current approved-supplier list shows no suppliers approved for advisory/training or assurance/risk management, and three suppliers approved for design and implementation. New supplier processing is also paused from 6 November 2026 to 27 January 2027. ([marketplace.govt.nz](https://www.marketplace.govt.nz/news/new-catalogue-artificial-intelligence-professional-services?utm_source=openai))
 
-### The national Govt.nz assistant remains unconfirmed
+The distinction matters. The catalogue demonstrates that government has created a procurement channel for AI-related expertise. It does not demonstrate that agencies are buying through it, that suppliers have passed substantive assurance tests, or that the catalogue provides access to AI software or models themselves.
 
-The stated deadline for a Government New Zealand AI assistant was the end of September 2026. The current [Govt.nz app information](https://www.govt.nz/about/the-govt-nz-app) lists government services, emergency alerts, home-screen tools and a digital wallet, but does not identify an AI assistant as an available feature. The [Public Service AI Work Programme](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-work-programme) continues to describe the assistant as a planned deliverable. ([hansard.parliament.nz](https://hansard.parliament.nz/hansard-transcript/2026-05-21/summary-offences-move-on-orders-amendment-bill?lang=en&sId=6f6bca78dabf44dea2284d6e866c4877&utm_source=openai))
+### OIA releases provide a sharper view of central visibility
 
-An Official Information Act release published in October 2026 also provides useful context. The released privacy assessments describe an earlier proof of concept and a 2025 pilot in an isolated sandbox. The pilot documents state that a production deployment would require further privacy assessment and controls. These documents do not establish that a production service was launched later, but they reinforce the distinction between a successful pilot and a live public service. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0224-Information-request-regarding-Maori-data-governance-and-artificial-intelligence-use-Documents-released.pdf))
+A series of OIA releases published in November provides more detailed evidence about the limits of central coordination.
 
-The assistant should therefore still be described as **planned or unconfirmed**, not as a completed national deployment.
+The response to [OIA 2026-0298](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0298-Information-request-regarding-AI-Coordination-Procurement-and-Reuse-Across-Government-2025-2026.pdf) states that the Public Service Commission did not hold information on the status of the AI Marketplace Ecosystem, central AI repository, common-cases accelerator, AI sandbox, procurement savings, internal government AI systems, or post-Digital Reset analysis of duplication and reuse. The response says the requested information did not exist centrally. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0298-Information-request-regarding-AI-Coordination-Procurement-and-Reuse-Across-Government-2025-2026.pdf))
 
-### Workforce capability has become a formal system activity
+A separate response records that the Government Digital Delivery Agency does not hold approval papers, privacy impact assessments or named accountable officials for all-of-government or multi-agency generative AI tools. Each agency is responsible for obtaining its own approvals, completing its own privacy impact assessments and tracking its own accountability arrangements. The same response says there are no specific All-of-Government AI contracts or licence agreements. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0303-Information-request-regarding-generative-AI-use-and-governance.pdf))
 
-On 18 August 2026, the Government Digital Delivery Agency and Leadership Development Centre released a four-part [AI Development Series](https://dns.govt.nz/news/new-ai-training-supports-safe-and-practical-use-across-the-public-service). The material covers AI fundamentals, responsible use, practical prompting and the implications of AI for public-sector work. It is available through the Public Service Core Learning Hub. ([dns.govt.nz](https://dns.govt.nz/news/new-ai-training-supports-safe-and-practical-use-across-the-public-service))
+This does not mean that agencies have no controls. It means that controls are primarily distributed rather than centrally observable. That is a significant distinction for system-wide assurance, especially as AI becomes embedded in ordinary enterprise software.
 
-This is a meaningful capability development step, but the public evidence does not yet show participation rates, completion rates, changes in staff behaviour or whether training is tailored to higher-risk roles such as case workers, procurement officers, clinicians and regulatory staff.
+### The Govt.nz AI assistant remains unconfirmed
 
-### The assurance deadline has become a test of delivery
+The [current Govt.nz app information](https://www.govt.nz/about/the-govt-nz-app/) describes access to government services, emergency alerts, a digital wallet and digital credentials. It does not identify an AI assistant as an available feature. The [Public Service AI Work Programme](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-work-programme) continues to describe the Govt.nz AI search assistant as a programme deliverable.
 
-The September OIA response indicated that an AI Assurance Model was expected by the end of October 2026. As at 1 November, the public AI Toolkit still presents general resources rather than a clearly published assurance model with a common risk taxonomy, mandatory evidence requirements, incident reporting process or system-wide compliance view. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0222-Information-request-regarding-government-assurance-and-oversight-of-artificial-intelligence-use.pdf))
+The earlier pilot demonstrated that a retrieval-based assistant could help users navigate government information, but also found that content quality, source prioritisation, uncertainty handling and referrals to transactional services were critical. The evidence still supports describing the assistant as planned or unconfirmed rather than as a completed national production deployment. ([govt.nz](https://www.govt.nz/about/the-govt-nz-app/?utm_source=openai))
 
-This does not prove that no internal work has occurred. It does mean that the public-facing assurance infrastructure has not yet become clearly observable in the same way as the deployment activity.
+### The public assurance record has advanced, but not fully matured
+
+The public [AI glossary](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/glossary-of-ai-terms) now explicitly describes an AI adoption lifecycle associated with the New Zealand AI Assurance Model: platform selection, platform implementation, solution design, solution testing, and deployment and monitoring. This is a more concrete public description than was available in the previous update. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/glossary-of-ai-terms?utm_source=openai))
+
+However, the Public Service AI Work Programme still presents the AI Assurance Model and Toolkit as a deliverable, and recent OIA responses do not provide evidence of a consolidated compliance dashboard, cross-agency incident process or system-wide reporting of pre-deployment assurance. The public record therefore shows development of the model’s concepts, but not yet consistent implementation across operating agencies. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-ai-work-programme))
 
 ## Current State of AI Adoption
 
-### The use-case count shows momentum, not maturity by itself
+### The survey shows momentum, not comparable maturity
 
-The 2026 survey recorded a 100% increase in reported use cases compared with 2025. It also found that 167 cases were in operational phases, compared with approximately one-third of that number the previous year. The highest numbers were reported in the social, justice, central-agency, health and finance sectors. ([digital.govt.nz](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html?utm_source=openai))
+The 2026 survey recorded a doubling of reported use cases from 272 in 2025 to 545 in 2026. Generative AI was the most common technology, followed by natural-language processing, agentic AI and machine learning. The most common organisational uses were administration, digital and technology functions, communications, policy, project management, and corporate and human resources work. ([digital.govt.nz](https://www.digital.govt.nz/dmsdocument/264~report-2026-cross-agency-survey-for-artificial-intelligence-ai-use-cases/html?utm_source=openai))
 
-Common applications include:
+Common use cases include:
 
-- Drafting and editing.
-- Summarising meetings, calls and documents.
-- Information retrieval.
-- Classification and triage.
-- Consultation analysis.
+- Drafting, editing and summarising documents.
+- Meeting and call transcription.
+- Information retrieval and enterprise search.
+- Consultation and submission analysis.
 - Customer-service support.
-- Policy and legal research.
-- Claims and document processing.
-- Clinical transcription.
-- Workflow and project reporting.
+- Document classification and triage.
+- Claims, compliance and records processing.
+- Coding, testing and legacy-system analysis.
+- Image, video and sensor analysis.
+- Workflow assistance and reporting.
 
-The pattern remains consistent: organisations start with work in which inputs are largely textual, outputs can be checked by a skilled employee and the system does not itself determine an individual’s legal entitlement or treatment.
+The operating pattern remains consistent. Agencies are adopting AI first where:
 
-The survey’s “operational” category is still broad. It may include a small internal assistant, a production workflow used by a specialist team or a service handling thousands of transactions. The public sector does not yet publish a common maturity framework separating those cases.
+- Inputs are mainly text, audio, images or structured records.
+- Outputs can be checked by a trained employee.
+- The task is repetitive or administratively costly.
+- The AI system does not itself determine a person’s legal entitlement, sentence, treatment or eligibility.
 
-### Enterprise tooling is creating capacity faster than value evidence
+The survey’s “operational” category remains broad. It may describe a small internal deployment, a specialist workflow or a service operating at substantial volume. New Zealand does not yet publish a common maturity scale that separates those levels.
 
-Microsoft Copilot licensing remains a visible indicator of investment. The September OIA disclosure recorded 28,728 Microsoft 365 Copilot licences, 99 Copilot Studio subscriptions and 937 legacy Copilot Studio licences as at 13 July 2026. The figures did not cover every agency, every AI product or actual usage. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0217-Information-request-regarding-AI-licences-held-by-each-government-department.pdf))
+### Enterprise AI is spreading through existing software
 
-The appropriate distinction is:
+Microsoft Copilot remains a prominent adoption route. The Department of Internal Affairs’ 2025/26 annual report says Microsoft 365 Copilot was adopted as its primary enterprise AI tool. It reports emerging use in contact-centre call summarisation, prioritising higher-risk Charities Services annual returns and providing staff with conversational access to approved human-resources guidance. More than 100 senior leaders participated in an AI Leadership Programme. ([dia.govt.nz](https://www.dia.govt.nz/Annual-Report-2025-2026---3))
+
+These examples illustrate the advantages and limitations of enterprise tooling. Existing identity, security and collaboration environments reduce procurement friction. At the same time, AI functionality can become difficult to observe because it is embedded inside ordinary productivity platforms rather than recorded as a separate system.
+
+A licence, however, is not an outcome. The relevant progression is:
 
 1. Licence purchased.
 2. Staff member enabled.
-3. Active user.
-4. Workflow integrated.
-5. Production use.
-6. Demonstrated outcome.
+3. Active use.
+4. Workflow redesigned.
+5. Production integration.
+6. Demonstrated improvement in cost, quality, timeliness, equity or service experience.
 
-New Zealand’s public reporting currently moves most easily between the first and fifth categories. It rarely provides the evidence needed for the sixth.
+Public reporting remains strongest at stages one to five and weakest at stage six.
 
-### Health is currently the most advanced deployment domain
+### Health remains the clearest example of scaled operational use
 
-Health New Zealand’s AI scribe deployment is notable because it combines:
+Health New Zealand’s AI scribe remains the strongest public example of movement from pilot to national frontline operation. The tool is reported as live in every emergency department and available to 1,250 doctors and frontline staff. The original announcement reported an average of one additional patient per shift for doctors using the system, based on time saved on documentation. These results remain provider-reported rather than independently evaluated. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
 
-- A clearly defined administrative problem.
-- A national operating environment.
-- Human review of generated clinical notes.
-- A workforce-led adoption mechanism through HealthX.
-- Public reporting of deployment scale.
+The deployment demonstrates the advantages of a bounded augmentation model:
 
-The February announcement reported that doctors using the tool saw, on average, one additional patient per shift because of time saved on documentation. It also reported positive staff feedback from Middlemore Hospital. These results are provider-reported and early; they are not an independent evaluation of clinical quality, patient safety, equity or total system cost. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
+- The task is clearly defined.
+- The output is reviewed by a clinician.
+- The operating environment is large enough to test at scale.
+- The benefit is linked to a visible administrative burden.
+- Human responsibility for the clinical record remains explicit.
 
-Health New Zealand has also indicated interest in more than 1,000 additional licences, predominantly for mental-health teams. That would extend AI from documentation in emergency departments into a different clinical and privacy context, where language, risk and patient vulnerability require additional assurance. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
+Outstanding questions include error rates, patient awareness and consent, performance across languages and accents, retention and access to recordings, and whether time savings produce better care rather than simply higher throughput or workload.
 
-### Local government is leading in visible citizen-facing use
+### Contact-centre AI is becoming a significant adoption pathway
 
-Auckland Council’s Ask Auckland Council is a live example of a bounded public-facing service. By 20 June 2026, the council reported:
+Inland Revenue’s published AI material records a proof of concept for AI-generated call summaries that reduced after-call work by an average of 17%, with no reported degradation in note quality during the trial. The tool was subsequently reported as fully adopted in the Individuals Segment contact centre from April 2025. These results are agency-reported and relate to a defined contact-centre workflow. ([taxpolicy.ird.govt.nz](https://www.taxpolicy.ird.govt.nz/-/media/project/ir/tp/publications/2026/ir-use-of-ai.pdf?modified=20260312221429#page=4))
 
-- More than 4,000 issues submitted through the assistant.
-- More than 10,000 active sessions.
-- An estimated eight to nine minutes saved per request compared with calling the contact centre.
-- Support for reports involving tree issues, illegal dumping, graffiti, noise, roaming dogs and missed bin collections.
+ACC’s Agent Copilot assessment shows how the same pattern is being extended into a more sensitive environment involving health and injury information. The tool is designed to provide live transcription, surface relevant knowledge, suggest scripts or responses, and generate end-of-call summaries for staff review. ACC’s PIA proposes lab testing, a 30-user production test and an initial rollout to approximately 300 contact-centre users before expansion to recovery teams. ([acc.co.nz](https://www.acc.co.nz/assets/corporate-documents/Privacy-Impact-Assessment-Agent-Copilot.pdf#page=9))
 
-The council also reported that 80% of users in early testing found the tool easy or very easy to use, compared with 42% for existing channels. These are council-reported findings and do not establish whether reports are classified correctly, whether resolution times have improved or whether the service performs equally well across communities. ([ourauckland.aucklandcouncil.govt.nz](https://ourauckland.aucklandcouncil.govt.nz/news/2026/06/ai-tool-saves-aucklanders-up-to-nine-minutes-per-request/))
-
-### Agentic use is emerging in controlled administrative workflows
-
-The Ministry of Justice’s Commercial Services team has used AI agents to reconstruct contract histories from contracts, variations, statements of work and correspondence. The system produces structured contract-management plans, but mandatory human validation remains in place. The Ministry reports that the work has saved hundreds of hours across high-risk and high-value contracts. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
-
-This is a more consequential use of AI than drafting an email because the output informs commercial management and decision-making. Its governance is therefore important: retrieval boundaries, source traceability, version control and human validation matter at least as much as the language model itself.
-
-### AI is moving into field operations and surveillance
-
-Biosecurity New Zealand’s yellow-legged hornet response illustrates a different adoption path. AI-enabled cameras are being used alongside traps, radio trackers, thermal drones, bait stations and field teams. MPI says the cameras can identify hornets and automatically alert staff, allowing field resources to be directed more efficiently. ([mpi.govt.nz](https://www.mpi.govt.nz/biosecurity/how-to-find-report-and-prevent-pests-and-diseases/bee-biosecurity/yellow-legged-hornet-sightings-in-auckland-in-2025?utm_source=openai))
-
-The October Public Service Commission update said the operation had deployed 10 AI detection cameras, more than 2,300 traps, nearly 12,000 bait stations and 200 radio trackers. This is evidence of AI being embedded in a real biosecurity operation rather than tested only in a laboratory or demonstration environment. It does not, however, isolate the contribution of the AI cameras from the wider surveillance system. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+The significance is not simply that contact-centre AI is being adopted. It is that agencies are beginning to document the operational controls required when the same workflow involves personal information, health information and records that may influence later decisions.
 
 ## Governance, Policy and Regulation
 
-### The policy model remains principles-led and non-binding
+### Policy remains principles-led, with existing law doing most of the work
 
-The [Public Service AI Framework](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework) sets principles covering inclusive development, human-centred values, transparency and explainability, safety and security, and accountability. Agencies are encouraged to align with it, but the framework is not binding. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework))
+The [Public Service AI Framework](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework) and [Responsible AI Guidance for the Public Service: GenAI](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/responsible-ai-guidance-for-the-public-service-genai/overview) remain the central policy instruments. They emphasise inclusive and sustainable development, human-centred values, transparency and explainability, safety and security, and accountability.
 
-New Zealand’s stated approach remains light-touch, proportionate and risk-based. The framework points agencies to existing obligations including the Privacy Act 2020, Official Information Act 1982, Public Records Act 2005, Human Rights Act 1993, Bill of Rights Act 1990 and Treaty obligations, rather than creating a standalone AI Act. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework))
+The approach continues to rely primarily on existing obligations under the Privacy Act 2020, Official Information Act 1982, Public Records Act 2005, Human Rights Act 1993, New Zealand Bill of Rights Act 1990 and relevant Treaty responsibilities. This allows low-risk experimentation without creating a single AI statute, but leaves agencies responsible for translating broad principles into controls that work in specific settings. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/responsible-ai-guidance-for-the-public-service-genai/overview?utm_source=openai))
 
-This approach can support experimentation, particularly for low-risk internal use. Its weakness is that outcomes depend heavily on agency capability and the quality of local governance.
+### Central procurement is improving, but central AI assurance is still limited
 
-### Central visibility remains incomplete
+The new digital investment direction gives the GCDO more influence over strategically significant technology decisions, including those made by specified Crown entities. It supports system-wide reuse, common capabilities, strategic sourcing and earlier visibility of digital investment risks. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/governance/investment/gcdo-circular-roles-and-responsibilities-for-digital-investment-and-procurement))
 
-The previous update identified that the GDDA did not hold a consolidated view of agency AI policies, impact assessments, operational audits, incidents or assurance gaps. Nothing in the latest public material indicates that this problem has been resolved.
+The limitation is that the direction is primarily an investment and procurement instrument. It does not by itself establish AI-specific requirements for model evaluation, bias testing, incident reporting, impact assessment or public disclosure. Those matters continue to depend on the AI Framework, responsible-use guidance, agency policies and any future assurance model.
 
-The July [Digital Reset Plan](https://www.publicservice.govt.nz/news/rapid-review-proposes-reset-for-digital-delivery) found that digital investment across government remained fragmented, with duplication, weak system-level prioritisation and limited GDDA influence over funding, design and procurement. Those findings are broader than AI, but they directly affect the ability to scale AI safely and consistently. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/rapid-review-proposes-reset-for-digital-delivery?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI1NzAiLCJyZXF1ZXN0SWQiOiI1bU5fai1IVVRrdUM3QU0xRm84ZnRBIn0%3D&utm_source=openai))
+### Cloud policy now addresses resilience and Māori interests more directly
 
-AI adoption depends on the surrounding digital system: reliable data, identity, records, procurement, security, architecture and benefits measurement. A central AI framework cannot compensate for weak foundations in those areas.
+The current [Cloud First policy](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/cloud-services/cloud-adoption-policy-and-strategy/cabinet-requirement) requires government organisations to adopt public cloud where possible, use commercial off-the-shelf options through government framework agreements where available, implement a multi-cloud policy, assess risks case by case, and consider te ao Māori perspectives for Māori data. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/cloud-services/cloud-adoption-policy-and-strategy/cabinet-requirement))
 
-### Māori data governance is still thinly evidenced
+The policy is relevant to AI because many public-sector AI systems are delivered through cloud platforms. Multi-cloud requirements can reduce concentration and outage risk, but they can also increase architecture, skills and integration complexity. The proposed cloud-policy refresh identified that only 32.5% of Public Service systems were hosted in the cloud and that agencies faced capability constraints, legacy-system debt and uncertainty about Māori data sovereignty. ([digital.govt.nz](https://www.digital.govt.nz/dmsdocument/247~proposals-for-refreshing-the-cloud-first-policy-and-strengthening-cloud-adoption-across-the-public-service/html))
 
-An October OIA release concerning the Public Service Commission’s own AI use provides a useful, limited example. The Commission said it had no separate Te Tiriti analysis, iwi or Māori engagement, or documents specifically addressing Māori data sovereignty for its AI systems. It also said its approved Microsoft Copilot tool did not use Commission information to train, fine-tune or test the underlying models. ([publicservice.govt.nz](https://www.publicservice.govt.nz/assets/DirectoryFile/OIA-2026-0224-Information-request-regarding-Maori-data-governance-and-artificial-intelligence-use.pdf))
+### Official information practice is adapting to AI
 
-This response relates to one organisation and should not be generalised across the public sector. It does, however, illustrate a wider evidence problem: references to Māori interests and data sovereignty are common in policy, while public documentation of how those principles change system design, procurement, testing and monitoring remains limited.
+The [Office of the Ombudsman’s guidance on official information and AI](https://www.ombudsman.parliament.nz/news/ombudsmans-office-releases-new-guidance-official-information-and-use-ai) addresses AI-generated information requests, complaints and agency responses. It notes that agencies are seeing more requests and complaints prepared with AI, while warning that AI can invent legislation, cases or obligations. It permits AI assistance for tasks such as identifying relevant information and proposing possible redactions, but stresses that agencies and ministers remain accountable for decisions. ([ombudsman.parliament.nz](https://www.ombudsman.parliament.nz/news/ombudsmans-office-releases-new-guidance-official-information-and-use-ai))
 
-### Procurement assurance is becoming more important
+This is an important operational boundary: AI may assist with the administrative work of public accountability, but it cannot displace the legal responsibility of the decision-maker.
 
-AI is increasingly entering the public sector through software suites, consultants, clinical suppliers and professional-service providers. Agencies may not operate the underlying model, but they remain accountable for work they purchase and rely on.
+### Māori data governance remains unevenly evidenced
 
-Contracts and procurement processes should address:
+The AI policy framework now explicitly refers to embedding Māori views, and current cloud guidance requires consideration of te ao Māori perspectives for Māori data. Some agency-level assessments also show more detailed engagement. ACC’s Agent Copilot PIA records consultation with internal Māori advisers, including discussion of risks relating to the accuracy of te reo Māori transcription and translation. ([digital.govt.nz](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/cloud-services/cloud-adoption-policy-and-strategy/cabinet-requirement))
 
-- Whether AI may be used.
-- What suppliers must disclose.
-- Where data is processed and stored.
-- What records and prompts must be retained.
-- How outputs are checked.
-- How model changes are managed.
-- Who carries responsibility for errors.
-- What audit and remediation rights apply.
+The wider evidence remains mixed. The Public Service Commission’s October OIA release stated that it had no separate Te Tiriti analysis, iwi or Māori engagement, or documents specifically addressing Māori data sovereignty for its Copilot use. This relates to one organisation and should not be generalised across the system, but it shows the gap between policy expectations and publicly documented practice. ([livingwhitepaper.com](https://www.livingwhitepaper.com/whitepaper/public_sector/?utm_source=openai))
 
-Human sign-off is necessary in many settings, but it is not sufficient unless the reviewer has access to source material, time to check the result and clear responsibility for doing so.
+### A reported Corrections incident shows the policy-to-practice gap
+
+A non-government [AI incident register](https://aiincidents.nz/register/corrections-staff-used-copilot-to-draft-formal-reports-on-people-under-supervision/), citing RNZ reporting, records that some Corrections staff used Microsoft Copilot to help draft formal reports involving people under supervision, contrary to department policy. The register describes the event as a near miss involving privacy and accuracy risk, with no reported resulting harm.
+
+The case is not evidence of a production AI decision system. It is evidence of a different governance problem: staff may use approved tools in unapproved ways, particularly when policy boundaries are not reinforced by technical controls, training, monitoring and workflow design. In high-consequence environments, acceptable use policies need to be supported by controls that make unsafe use difficult to perform and easy to detect. ([aiincidents.nz](https://aiincidents.nz/register/corrections-staff-used-copilot-to-draft-formal-reports-on-people-under-supervision/?utm_source=openai))
+
+### New Zealand’s digital foundations remain a constraint
+
+The OECD’s [Digital Government Outlook 2026 country note](https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/new-zealand_98d772ea-en.html) gives New Zealand a 2025 Digital Government Index score of 0.48, below the OECD average of 0.70. New Zealand also scores below the OECD average on open-by-default and user-driven government, while its open-data score is 0.29 compared with an OECD average of 0.53.
+
+The OECD additionally identifies weaknesses in ex-post cost-benefit analysis, impact evaluation, dedicated digital investment mechanisms and standardised project management. These are not AI-specific deficiencies, but they make it harder to demonstrate whether AI creates durable public value. ([oecd.org](https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/new-zealand_98d772ea-en.html))
 
 ## Case Studies
 
-### Case Study 1: HealthX and emergency-department AI scribes
+### Case Study 1: Health New Zealand AI scribes
 
-**Status:** National frontline deployment; benefits evidence is early and mainly self-reported.
+**Status:** National frontline deployment; benefits evidence is early and self-reported.
 
-The AI scribe creates draft clinical notes and related documentation from consultations. Clinicians review and confirm the output. The tool has been deployed across emergency departments, reaching 1,250 clinicians in 39 hospitals according to Health New Zealand’s HealthX reporting. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+Health New Zealand’s AI scribe creates draft clinical documentation from consultations, which clinicians review and confirm. It is reported as operating in all emergency departments and reaching 1,250 doctors and frontline staff. The tool illustrates the current leading pattern of public-sector adoption: assistive AI applied to a defined workflow, with the accountable professional retaining responsibility for the final record. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
 
-This is currently the strongest example of public-sector AI moving from pilot to national operational use. The main outstanding questions concern clinical error rates, patient consent and understanding, performance across accents and languages, information retention, and whether time saved is converted into better care rather than simply higher workload.
+The unresolved evaluation questions are clinical quality, patient understanding, data retention, performance across different communities and whether reported time savings translate into improved patient outcomes.
 
-### Case Study 2: Biosecurity New Zealand’s AI-enabled hornet surveillance
+### Case Study 2: ACC Agent Copilot
 
-**Status:** Operating within a live eradication response.
+**Status:** Phased rollout documented through a detailed PIA; full-scale operating results not yet publicly established.
 
-AI-enabled cameras are being used to identify yellow-legged hornets and alert field teams. The technology operates as one component in a broader system involving public reports, traps, bait stations, radio tracking and human surveillance. ([mpi.govt.nz](https://www.mpi.govt.nz/biosecurity/how-to-find-report-and-prevent-pests-and-diseases/bee-biosecurity/yellow-legged-hornet-sightings-in-auckland-in-2025?utm_source=openai))
+ACC’s Agent Copilot is intended to assist contact-centre and recovery staff with live transcription, knowledge retrieval, scripts, suggested responses and post-call summaries. The PIA states that the tool will be tested in a lab, then with 30 users in production, followed by an intended rollout to approximately 300 contact-centre users. ([acc.co.nz](https://www.acc.co.nz/assets/corporate-documents/Privacy-Impact-Assessment-Agent-Copilot.pdf#page=9))
 
-The case demonstrates the value of AI when it is integrated into an operational response with human escalation. It also shows why attribution matters: the public evidence does not yet quantify how many detections or hours saved are attributable specifically to the AI cameras.
+The controls include:
 
-### Case Study 3: Ministry of Justice contract-management agents
+- Human review and editing before summaries are added to the system of record.
+- Exclusion of sensitive claim lines from transcription and summarisation.
+- Ninety-day retention for full call transcriptions under existing call-recording practice.
+- Ten-day retention for generated summaries within Genesys.
+- Staff training on accuracy, bias and appropriate review.
+- Consultation with internal Māori advisers.
+- Monitoring against pre-rollout measures such as average handle time and after-call work.
 
-**Status:** Operating workflow; results reported by the agency.
+This is a strong example of transparent pre-deployment governance. It is not yet evidence of realised productivity or customer outcomes at scale.
 
-The Ministry’s Commercial Services team uses AI agents to reconstruct contract histories and prepare structured management plans. Human validation is mandatory, and the solution was built using existing licences. The Ministry reports hundreds of hours saved across high-value contracts. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+### Case Study 3: Department of Internal Affairs
 
-The case is significant because it shows agentic capability being applied to a constrained back-office task without delegating final authority. A credible evaluation would report the number of contracts processed, correction rates, time saved per contract, and whether the system improves auditability.
+**Status:** Enterprise adoption with several emerging or pilot use cases.
 
-### Case Study 4: Ask Auckland Council
+DIA reports Microsoft 365 Copilot as its primary enterprise AI tool. It identifies use cases in contact-centre call summarisation, prioritising higher-risk Charities Services returns and providing staff with access to approved HR policy information through a conversational knowledge agent. The Department also reports more than 100 senior leaders participating in an AI Leadership Programme. ([dia.govt.nz](https://www.dia.govt.nz/Annual-Report-2025-2026---3))
+
+The case demonstrates how AI adoption is broadening beyond standalone pilots. It is becoming part of departmental capability programmes, enterprise software and ordinary operational processes. Public evidence does not yet show usage volumes, error rates, cost savings or whether the tools have changed workforce allocation.
+
+### Case Study 4: Ask Auckland Council and other bounded public services
 
 **Status:** Public-facing service in operation.
 
-Ask Auckland Council supports problem reporting through a conversational interface and can use photographs, follow-up questions and information about locations and issue types. The council reports growing usage and eight to nine minutes saved per request compared with contact-centre calls. ([ourauckland.aucklandcouncil.govt.nz](https://ourauckland.aucklandcouncil.govt.nz/news/2026/06/ai-tool-saves-aucklanders-up-to-nine-minutes-per-request/))
+Ask Auckland Council remains an example of a narrow citizen-facing workflow. The council reported more than 4,000 issues submitted through the assistant, more than 10,000 active sessions and an estimated eight to nine minutes saved per request compared with contact-centre calls. The service is connected to defined issue types and council workflows rather than operating as an unrestricted government chatbot. ([livingwhitepaper.com](https://www.livingwhitepaper.com/whitepaper/public_sector/?utm_source=openai))
 
-The service is a good example of a narrow citizen workflow. It avoids asking a general-purpose model to answer all government questions and instead connects AI to a defined process with a clear hand-off to council operations.
+The same bounded model appears in other reported deployments:
 
-### Case Study 5: Hutt City Council
+- Biosecurity New Zealand’s AI-enabled cameras support yellow-legged hornet surveillance alongside traps, bait stations, field teams and other detection methods.
+- The Ministry of Justice uses AI agents to reconstruct contract histories and prepare structured contract-management plans, with mandatory human validation.
+- Inland Revenue has adopted AI-assisted conversation summarisation in its Individuals Segment contact centre.
 
-**Status:** Organisation-wide adoption with public register; several initiatives remain in development.
-
-Hutt City Council reports 300 secure AI licences, a range of internal AI assistants and a public AI register. Its examples include meeting-minute drafting, project briefs, report review, traffic-management-plan review and administrative support for building and consent processes. ([huttcity.govt.nz](https://www.huttcity.govt.nz/council/our-projects/ai-at-council))
-
-The council is also developing a Community Emergency Response Assistant prototype and exploring AI for LIMs, resource-consent workflows and invoice automation. The council reports that invoice automation saves three to five minutes per invoice, but these results are early and self-reported. The LIM, consent and emergency-response initiatives should be treated as trials or prototypes rather than established production services. ([huttcity.govt.nz](https://www.huttcity.govt.nz/council/our-projects/ai-at-council))
-
-Hutt City is notable less for any single tool than for its transparency model: an AI strategy, policy, governance group, risk framework and public register are visible together.
+These examples show operational diversity, but their public benefit claims remain mainly agency-reported. Attribution is especially difficult where AI is one component of a larger service or surveillance system.
 
 ## Trends
 
-### 1. Bounded workflows are outperforming general-purpose public assistants
+### 1. Augmentation remains the dominant operating model
 
-The most credible deployments are narrow:
+The strongest evidence continues to involve transcription, summarisation, retrieval, classification, drafting and prioritisation. AI is assisting people who remain responsible for decisions, records and customer interactions.
 
-- Clinical documentation.
-- Biosecurity surveillance.
-- Contract-history reconstruction.
-- Problem reporting.
-- Invoice and document processing.
+Agentic systems are emerging, particularly in contract management and workflow automation, but public evidence of systems with authority to take consequential actions without human approval remains limited.
 
-These workflows have defined inputs, outputs, owners and escalation paths. By contrast, the national Govt.nz assistant remains unconfirmed, suggesting that broad conversational access across multiple agencies is harder to operationalise than focused services.
+### 2. Procurement governance is advancing faster than benefits measurement
 
-### 2. Deployment is accelerating faster than benefits measurement
+New central digital procurement arrangements, the AI Professional Services catalogue and the GCDO’s investment-planning powers should make future adoption more coordinated. They do not yet solve the measurement problem.
 
-The survey measures use cases. OIA releases measure licences. Agencies report time savings and user satisfaction. None of these measures alone establishes public value.
+The public sector still reports more information about:
 
-Future reporting should distinguish:
+- Licences.
+- Pilots.
+- Use-case counts.
+- Training programmes.
+- Planned rollouts.
+- Estimated time savings.
+
+It reports much less about:
 
 - Active users.
 - Transactions assisted.
+- Correction rates.
 - Human-review rates.
-- Error and correction rates.
-- Escalations and complaints.
-- Processing-time changes.
+- Complaints and escalations.
 - Cost per transaction.
-- Workforce workload.
 - Equity and accessibility outcomes.
-- Costs of integration, training and assurance.
+- Total cost of ownership.
+- Discontinued or failed projects.
 
-Without these measures, the system can identify “busy AI” but not necessarily valuable AI.
+### 3. AI is increasingly inseparable from cloud and enterprise architecture
 
-### 3. Health and local government are becoming practical test beds
+AI adoption is often being delivered through Microsoft, AWS, Google, Genesys and other cloud-based platforms. This supports rapid experimentation but creates dependencies involving data location, vendor concentration, model changes, pricing, interoperability and exit capability.
 
-Health has the strongest evidence of national deployment. Councils have produced some of the clearest public-facing examples and, in Hutt City’s case, a more visible public register.
+The move toward multi-cloud policy and centralised digital investment is therefore part of AI governance, even where the relevant policy documents do not use the word “AI”. The underlying question is who controls the infrastructure, data, configuration and records on which public-sector AI depends.
 
-This may reflect the practical advantages of smaller or more focused operating environments. A council can connect an assistant to a defined service catalogue, while a national service must reconcile content ownership, privacy, accessibility, legal responsibility and changing information across many agencies.
+### 4. Capability-building is becoming a formal system activity
 
-### 4. Enterprise software is the default adoption route
+The Public Service AI Development Series provides foundational learning for staff, while the Leadership Development Centre and GDDA are scheduling senior-leader masterclasses on moving from basic AI use towards agentic organisational models. ([dns.govt.nz](https://www.dns.govt.nz/news/new-ai-training-supports-safe-and-practical-use-across-the-public-service?utm_source=openai))
 
-Much adoption appears to be occurring through Microsoft Copilot, Copilot Studio and other existing platforms. This lowers procurement barriers and allows agencies to use familiar identity, security and records-management infrastructure.
+The evidence still does not show participation, completion, role-specific competence or changes in behaviour. Generic training is unlikely to be sufficient for clinicians, case managers, procurement staff, corrections officers, regulators or officials making decisions about people’s rights.
 
-It also makes adoption harder to observe. AI features embedded in ordinary productivity tools may not appear as separate systems in agency registers, while licences may be purchased before workflows are redesigned. The boundary between “using software with AI features” and “operating an AI system” is becoming increasingly important for reporting.
+### 5. Shadow use is a material risk
 
-### 5. AI is being linked to public-service reform and fiscal pressure
+The Corrections case and the OIA evidence point to a common pattern: agencies may have policies and approved tools without having complete visibility of how staff actually use them.
 
-Government’s wider public-service reform agenda continues to frame digital technology and AI as ways to increase productivity and reduce costs. The July Digital Reset Plan, however, found that the system’s investment and delivery settings were not working effectively. ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/rapid-review-proposes-reset-for-digital-delivery?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI1NzAiLCJyZXF1ZXN0SWQiOiI1bU5fai1IVVRrdUM3QU0xRm84ZnRBIn0%3D&utm_source=openai))
+This risk increases when AI is embedded in widely available productivity software. Agencies need monitoring and records-management practices that can identify sensitive prompts, unauthorised uses, inaccurate outputs and reliance on generated content in consequential work.
 
-This creates a risk of overclaiming. AI savings should account for licensing, integration, data remediation, staff training, human review, error correction and changes in demand. Reducing headcount is not the same as improving service productivity if remaining staff, suppliers or citizens absorb the work.
+### 6. The evidence base is strongest for administration and weakest for equity
 
-### 6. Transparency is emerging unevenly
+Time savings and workflow efficiency are relatively easy to describe. It is harder to determine whether AI performs equally well for Māori, Pacific peoples, disabled people, rural communities, people using te reo Māori, people with limited digital access or people whose interactions involve complex trauma or vulnerability.
 
-Some agencies are publishing their own AI statements, privacy assessments, registers and use-case descriptions. Hutt City Council is a strong example. The Public Service Commission also publishes a transparency statement and a privacy impact assessment for its Microsoft Copilot use. ([huttcity.govt.nz](https://www.huttcity.govt.nz/council/our-projects/ai-at-council))
-
-However, agency-level transparency remains voluntary and inconsistent. The absence of a consolidated public register means that stakeholders cannot yet determine how many systems are operating in high-impact domains, which are independently assessed, or where agencies have accepted residual risk.
+The result is an evidence imbalance: productivity narratives are becoming more visible while equity, contestability and long-term service effects remain thinly documented.
 
 ## Outlook
 
-### The AI Assurance Model remains the immediate governance test
+### The next survey should measure operating outcomes
 
-The next important milestone is publication and implementation of the proposed AI Assurance Model. A useful model should specify:
+The next cross-agency survey should retain the use-case count but add:
 
-- Risk tiers for different types of AI use.
-- Minimum pre-deployment evidence.
-- Requirements for privacy, security, accessibility and equity assessment.
-- Human oversight and contestability.
-- Monitoring and incident reporting.
-- Supplier and model-change controls.
-- Public disclosure expectations.
-- Rules for high-impact or agentic systems.
+- Lifecycle stage using a common maturity definition.
+- Number of active users and transactions.
+- Human-review requirements and actual review rates.
+- Accuracy, correction and escalation measures.
+- Incidents, complaints and system withdrawals.
+- Licensing, integration, training and assurance costs.
+- Equity, accessibility and language testing.
+- Whether the use case affects entitlements, eligibility, enforcement, clinical care or other high-consequence decisions.
 
-Publication alone will not resolve the assurance gap. The more important question is whether agencies use a common model and whether the centre can identify missing controls.
+It should also record discontinued pilots. A project that stopped because accuracy, cost, privacy or equity requirements were not met can provide more useful system learning than an announcement of a successful trial.
 
-### The next survey should measure outcomes
+### The AI Assurance Model needs visible implementation evidence
 
-The annual survey should evolve from counting use cases to measuring operational value. It should capture deployment scale, users, transactions, human-review rates, error rates, costs and outcomes.
+The public assurance model should make clear:
 
-The survey should also record discontinued pilots. A stopped project can provide more useful evidence than a successful announcement if it shows that the technology failed to meet accuracy, cost, privacy or equity requirements.
+- Which uses are low, medium or high risk.
+- What evidence is required before deployment.
+- When independent review is required.
+- How Māori engagement and data governance affect design.
+- How suppliers must disclose model and data practices.
+- What monitoring continues after deployment.
+- How incidents are reported and escalated.
+- When a system must be suspended or withdrawn.
+- What information should be published in agency registers.
 
-### Govt.nz needs a clear status decision
+The key test is not simply whether the model exists. It is whether agencies use it consistently and whether the centre can identify where controls are missing.
 
-The Government should publicly distinguish between:
+### The Govt.nz assistant needs a clear status decision
 
-- A production launch.
-- A limited or invite-only release.
-- A technical deployment not yet promoted.
-- A delayed project.
-- A revised scope within the Govt.nz app programme.
+The Government should distinguish publicly between a production service, a limited release, a technical deployment, a delayed project and a cancelled or rescoped deliverable. The current app information and public work programme do not yet provide that clarity.
 
-The longer the status remains unclear, the harder it is for the public and Parliament to assess delivery against the end-September 2026 commitment.
+Any future public assistant should retain the lessons from the earlier pilot: use authoritative retrieval sources, display citations or links, admit uncertainty, route users to transactional services, protect personal information and preserve human and non-digital channels.
 
-### High-consequence use will require stronger evidence
+### AI procurement should include model-change and exit controls
 
-AI use in clinical care, benefit administration, regulatory targeting, immigration, justice, compliance and enforcement should not be governed like internal drafting assistance.
+Contracts and Marketplace terms should address:
 
-For these uses, agencies will need to demonstrate:
+- Data location and jurisdiction.
+- Whether agency data can be used for model training.
+- Prompt, output and log retention.
+- Model and vendor changes.
+- Accuracy and performance testing.
+- Audit and inspection rights.
+- Human-review obligations.
+- Incident notification.
+- Portability and exit.
+- Responsibility for remediation and public communication.
 
-- What the system is allowed to influence.
-- How people can challenge or correct an outcome.
+The government’s existing Marketplace terms already require supplier due diligence, prohibit use of agency data for model training without consent and require appropriate human testing or validation of AI outputs in relevant services. The challenge is ensuring these provisions are applied consistently across all procurement routes, not only Marketplace. ([marketplace.govt.nz](https://www.marketplace.govt.nz/assets/service-templates/Part-2-Channel-Terms-Infrastructure-Telecommunications-and-Managed-Security-Services.pdf?utm_source=openai#page=97))
+
+### High-consequence uses should move more slowly
+
+AI used in clinical care, corrections, benefits, immigration, regulatory targeting, justice, enforcement or disability support should not be evaluated like meeting summarisation or internal drafting.
+
+For these uses, agencies should be able to show:
+
+- What the AI is permitted to influence.
+- What decisions remain exclusively human.
+- How people can challenge or correct an output.
 - How bias and unequal impacts are tested.
-- How human decision-makers use the output.
-- How performance is monitored after deployment.
-- When the system must be suspended or withdrawn.
+- How source material is shown to reviewers.
+- How performance is monitored over time.
+- What triggers suspension or withdrawal.
 
 ## Overall Assessment
 
-As of **1 November 2026**, AI in Aotearoa New Zealand’s public sector is best described as **operational expansion with uneven maturity and incomplete assurance**.
+By early December 2026, AI in Aotearoa New Zealand’s public sector is best described as **operational expansion with stronger digital coordination, but incomplete AI assurance and weak outcome measurement**.
 
-The strongest evidence is no longer limited to pilots. AI scribes are operating across emergency departments, AI-enabled cameras are supporting biosecurity surveillance, Ministry of Justice agents are assisting contract management, and councils are connecting AI to public service transactions.
+The evidence of real use is now substantial. AI scribes are operating across emergency departments; AI supports biosecurity surveillance, contract management and council service requests; Inland Revenue and DIA are using AI in contact-centre and administrative workflows; and ACC has documented a phased deployment involving sensitive health information.
 
-The public sector is still weak at proving value. Licence numbers, budget allocations and agency-reported time savings show momentum, but not necessarily durable productivity or better outcomes. Independent evidence on accuracy, equity, workforce effects, privacy and total cost remains thin.
+The most significant recent institutional change is the move toward centralised digital investment and procurement. The GCDO now has clearer authority to coordinate strategically significant digital investments by specified Crown entities, while Marketplace has begun offering AI-specific professional services. These developments should reduce duplication and improve access to expertise, but they do not yet provide a complete picture of supplier quality, agency adoption or whole-of-life cost.
 
-The governance model remains principles-led, with existing law and agency accountability doing most of the work. The proposed assurance model, public registers, system-wide monitoring and Māori data governance practices have not yet become sufficiently visible or consistent.
+The governance position remains uneven. Public guidance is principles-led, the AI Assurance Model is not yet visibly implemented as a system-wide control, and agencies retain most responsibility for approvals, privacy assessments and accountability records. New cloud requirements and digital investment controls address important foundations, but central visibility of AI use, incidents, benefits and Māori data impacts remains limited.
 
-The practical direction is nevertheless becoming clearer:
+The practical direction is becoming clearer:
 
-- Use AI first in bounded, reviewable workflows.
-- Keep decision authority with accountable people.
-- Measure actual usage and outcomes rather than licences alone.
-- Require stronger assurance for clinical, regulatory and citizen-facing systems.
-- Publish agency registers and plain-language explanations.
-- Treat Māori data governance and engagement as design requirements, not policy statements.
-- Preserve non-digital channels and meaningful human access to government.
-- Make suppliers accountable for traceability, security, quality and remediation.
+- Start with bounded and reviewable workflows.
+- Keep accountable people responsible for consequential decisions.
+- Treat enterprise licences as capability inputs, not evidence of value.
+- Measure errors, corrections, complaints and equity alongside time savings.
+- Require stronger controls for health, justice, corrections, benefits and regulatory use.
+- Build Māori data governance into system design and procurement.
+- Make suppliers accountable for traceability, model changes, security and remediation.
+- Maintain meaningful human and non-digital access to public services.
 
-The central question is no longer whether the public sector will use AI. It is whether New Zealand can turn rapidly expanding operational use into services that are demonstrably safer, fairer, more effective and better value for the public.
+The public sector has moved beyond the question of whether it will use AI. The harder question is whether New Zealand can turn expanding adoption into services that are demonstrably safer, fairer, more resilient and better value for the public.

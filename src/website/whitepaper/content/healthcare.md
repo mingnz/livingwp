@@ -5,272 +5,307 @@ article_kind: industry
 article_latest: true
 article_series: healthcare
 article_summary: >-
-  AI adoption in Aotearoa New Zealand healthcare is moving from isolated pilots
-  to a managed portfolio: documentation is operating nationally, while cancer
-  data, screening, education and workforce projects remain in validation or
-  early deployment.
-article_updated_at: '2026-11-01T20:45:23+13:00'
+  New Zealand healthcare AI is scaling fastest in documentation and primary
+  care, while screening, navigation, pathology and clinical decision support
+  remain staged, supervised and evidence-limited.
+article_updated_at: '2026-12-02T06:38:10+13:00'
 article_version: false
 description: >-
-  AI adoption in Aotearoa New Zealand healthcare is moving from isolated pilots
-  to a managed portfolio: documentation is operating nationally, while cancer…
+  New Zealand healthcare AI is scaling fastest in documentation and primary
+  care, while screening, navigation, pathology and clinical decision support
+  remain…
 permalink: /whitepaper/healthcare/
 title: AI in Healthcare
 ---
 
 # AI in Healthcare in New Zealand: A Living Whitepaper
 
-AI adoption in Aotearoa New Zealand healthcare is moving from isolated pilots to a managed portfolio: documentation is operating nationally, while cancer data, screening, education and workforce projects remain in validation or early deployment.
+New Zealand healthcare AI is scaling fastest in documentation and primary care, while screening, navigation, pathology and clinical decision support remain staged, supervised and evidence-limited.
 
 ## Executive Summary
 
-The main change since the 1 October 2026 edition is stronger evidence of breadth and scale, rather than a major shift toward autonomous clinical care.
+The most important development since the 1 November 2026 edition is not a breakthrough in autonomous clinical care. It is clearer evidence that AI adoption is spreading through primary care and that Health New Zealand is building a more deliberate pipeline for testing, governance and infrastructure.
 
-Health New Zealand’s HealthX programme now reports twelve initiatives, including AI-assisted documentation and remote patient monitoring. Its emergency-department AI scribe has reached 1,250 clinicians across 39 hospitals. This is the clearest evidence of national-scale healthcare AI adoption, although reported benefits remain largely based on clinician experience and programme monitoring rather than independent evaluation. ([Public Service Commission](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies)) ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+The emergency-department AI scribe remains the only clearly evidenced national-scale clinical AI deployment. It is live across every emergency department and was formally reported as reaching 1,250 doctors and frontline staff. Health NZ leadership has subsequently described use by about 2,500 clinical staff, but the two figures have different definitions and have not been reconciled publicly. The formal national milestone remains the safer reference point. ([Health Minister’s announcement](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department)) ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
 
-Other developments are more significant for future capability than for current clinical impact:
+Primary-care adoption appears considerably broader than national measurement has captured. A November ProCare survey of nearly 80 practices found that 95% of responding practices had staff using AI. Scribes were the dominant use case, but respondents also reported patient communications, clinical decision support and administrative applications. The result is important but not a national adoption estimate: it is a self-reported survey from one primary health organisation, with uncertain representativeness and varied definitions of “using AI”. ([RNZ report republished by SafetyNews](https://safetynews.co.nz/story/survey-finds-gp-practices-embracing-ai-amid-safety-privacy-concerns)) ([safetynews.co.nz](https://safetynews.co.nz/story/survey-finds-gp-practices-embracing-ai-amid-safety-privacy-concerns))
 
-- Te Aho o Te Kahu has expanded an AI-assisted pathology-coding pilot after processing 117 cancer pathology cases within a defined scope.
-- BreastScreen Aotearoa has moved toward validation and possible piloting of AI mammogram reading and breast-density reporting, but there is no public evidence yet of a national operating deployment.
-- The Royal New Zealand College of General Practitioners is testing AI-supported simulated consultations for GP registrars.
-- Health NZ’s public guidance and privacy material now describe a wider range of AI uses, while continuing to restrict unapproved generative AI in clinical decision-making and patient advice.
-- The proposed Medical Products Bill remains future regulation: drafting is expected to begin by the end of 2026, with introduction planned for 2027.
+Health NZ has also moved further upstream. Its first Clinical AI Academy brought 27 clinicians and digital specialists together to explore AI for surgical preparation, radiology referrals and diabetes-care gaps. A national symptom-checker project now has an initial proof-of-concept design and a governance group with Māori, Pacific and disabled-person representation. Neither activity is evidence of live clinical deployment. ([Health NZ Clinical AI Academy](https://www.healthnz.govt.nz/news-and-updates/clinicians-explore-how-ai-could-help-solve-real-healthcare-challenge); [symptom-checker update](https://www.healthnz.govt.nz/news-and-updates/symptom-checker-update)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/news-and-updates/clinicians-explore-how-ai-could-help-solve-real-healthcare-challenge?utm_source=openai))
 
-The overall pattern remains **supervised expansion**. AI is being used or tested to document, structure, prioritise, coach, schedule and support research. There is still no evidence of broad autonomous diagnosis or treatment in New Zealand.
+The overall assessment remains **supervised expansion under infrastructure and evidence constraints**. AI is operating most successfully where it drafts, structures, summarises or coordinates information. Screening, patient navigation and clinical decision support are advancing, but they remain subject to local validation, human review, equity assessment and staged implementation.
 
 ## What Has Changed Since the Last Update
 
-### HealthX has provided a clearer picture of operating scale
+### Primary-care adoption now looks widespread, but the evidence is still fragmented
 
-The previous edition identified Heidi’s AI scribe as the strongest live deployment. That assessment still holds, but the reported scale is now clearer.
+The November ProCare survey is the strongest recent signal that AI has moved beyond a small group of early-adopting general practices.
 
-The Public Service Commission says HealthX has introduced twelve digital and AI initiatives since launching in September 2025. These range from AI-assisted clinical documentation to remote patient monitoring. The AI scribe is operating across New Zealand emergency departments and reaches 1,250 clinicians in 39 hospitals. ([Public Service Commission](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies)) ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+Among nearly 80 responding practices in ProCare’s network of 131 practices, 95% said that some staff were using AI. More than 40 respondents reported using free clinical scribes such as Heidi or Nabla, while just under 40 reported using paid versions. Other applications included patient communications, clinical decision support and administrative work.
 
-This is evidence of national operating access, not proof that all twelve initiatives are operating at comparable scale. The public account does not provide a complete register of each initiative, its status, user numbers, clinical scope or evaluation results.
+The survey also identified the main barriers:
 
-The reported benefits at Middlemore include better documentation, improved clinician wellbeing and more time for patient care. These findings are useful operational signals, but they remain programme- and clinician-reported. They do not yet establish effects on patient safety, length of stay, documentation error rates, clinician retention or total system cost.
+- Privacy and security.
+- Clinical accuracy.
+- Cost.
+- Confidence in vendor due diligence.
+- The reliability of AI-generated outputs.
 
-The deployment model remains bounded:
+The survey does not establish that 95% of New Zealand general practices use AI. Nor does it show what proportion of staff use AI regularly, whether use is formally approved, or whether patient-identifiable information is being processed. It does, however, suggest that primary care adoption is now ahead of the sector’s formal measurement and governance infrastructure. ([safetynews.co.nz](https://safetynews.co.nz/story/survey-finds-gp-practices-embracing-ai-amid-safety-privacy-concerns))
 
-- Patients are expected to consent to recording where required.
-- The system produces draft documentation.
-- Clinicians review and amend the output.
-- The responsible clinician remains accountable for the final record.
-- The tool is not authorised to make autonomous clinical decisions.
+This is consistent with earlier primary-care surveys, which found growing use of AI scribes but continuing uncertainty around consent, offshore processing, data security, integration with practice-management systems and the accuracy of notes. A 2025 survey of 256 respondents found that 68% used AI tools and 40% used them daily, but the sample was voluntary and not representative of all practices. ([AI in Primary Care survey](https://gpnz.org.nz/media-releases/round-two-ai-in-primary-care-survey-highlights-growing-adoption/)) ([gpnz.org.nz](https://gpnz.org.nz/media-releases/joint-media-release-round-two-ai-in-primary-care-survey-highlights-growing-adoption/))
 
-### AI-assisted cancer pathology has moved from proof of concept to expansion
+### HealthX is developing an adoption pipeline, not just deploying individual tools
 
-The October CanShare newsletter provides the clearest new example of AI being used to turn unstructured clinical information into reusable national data.
+HealthX’s first Clinical AI Academy, held in Wellington and reported by Health NZ on 4 November 2026, is a material change in the system’s approach.
 
-The AI-assisted Structured Anatomical Pathology Reporting pilot, known as ASAP, processed 117 breast and colorectal pathology cases. Pathologists narrated or transferred reports into Health NZ’s Tuhi application, which converted the text into SNOMED CT-coded information and made it available through CanShare. Te Aho o Te Kahu reports near-100% accuracy for SNOMED CT coding within the pilot’s defined scope. ([Te Aho o Te Kahu](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter)) ([teaho.govt.nz](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter))
+The three-day programme involved 27 people from clinical, digital, data and HealthX teams. Participants worked in a controlled sandbox and considered:
 
-The important achievement is not that AI diagnosed cancer. The pilot used AI-assisted extraction and coding to make pathology information more structured, interoperable and reusable for:
+- Summarising patient information before anaesthetic assessments.
+- Improving the quality and consistency of radiology referrals.
+- Identifying people with diabetes who may be missing recommended care.
 
-- Clinical care.
+The programme explicitly treated “is AI the right solution?” as part of the design process. Health NZ says any proposals taken forward must pass its established approval and oversight processes.
+
+This is evidence of capability-building and structured discovery. It is not evidence that any of the three concepts is operating in patient care. ([Health NZ](https://www.healthnz.govt.nz/news-and-updates/clinicians-explore-how-ai-could-help-solve-real-healthcare-challenge)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/news-and-updates/clinicians-explore-how-ai-could-help-solve-real-healthcare-challenge?utm_source=openai))
+
+### The symptom-checker project has reached proof-of-concept design
+
+Health NZ’s symptom-checker programme has moved from exploratory research to an initial proof-of-concept design.
+
+The proposed testing sequence would begin with example patient scenarios, then potentially progress to controlled user-group testing under clinical oversight. Health NZ has also established a governance group covering primary, urgent, emergency and ambulance care, with expertise in AI safety, clinical decision support, equity, accessibility, data sovereignty and Te Tiriti obligations.
+
+The project remains pre-deployment:
+
+- No supplier has been selected.
+- No public-facing tool is operating nationally.
+- Further review is required before the proof of concept begins.
+- User expectations, escalation, accessibility and integration with the wider health system remain under development.
+
+This is an appropriate level of caution for a system that could influence whether a person seeks urgent care, waits, self-manages or presents to the wrong service. ([Health NZ symptom-checker update](https://www.healthnz.govt.nz/news-and-updates/symptom-checker-update)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/news-and-updates/symptom-checker-update?utm_source=openai))
+
+### Documentation AI is broadening beyond emergency departments
+
+The national emergency-department scribe remains the best-evidenced deployment, but documentation tools are now appearing in other professions and settings.
+
+The Midwifery and Maternity Providers Organisation’s Tiaki Scribe is an Aotearoa-developed tool for community midwives. It records a consultation with consent, generates a draft summary and requires the midwife to review, edit and approve the final record. Its terms describe it as a documentation tool rather than a clinical decision-support system.
+
+Tiaki Scribe has operated commercially for eligible midwives under MMPO terms since April 2026. However, the midwifery sector’s October consensus statement describes it as approved by Health NZ for extended pilot use and still under review through Health NZ’s assurance process for final approval. It should therefore be classified as an operating extended pilot, not as a fully authorised national maternity service. ([Tiaki Scribe terms](https://mmpo.org.nz/documents/92/Tiaki_Scribe__Terms_of_Use_and_Sign-Up_Agreement_2_April_2026_.pdf); [midwifery consensus statement](https://www.midwife.org.nz/wp-content/uploads/2026/10/UPDATED-AI-Consensus-Statement-Word.pdf)) ([mmpo.org.nz](https://mmpo.org.nz/documents/92/Tiaki_Scribe__Terms_of_Use_and_Sign-Up_Agreement_2_April_2026_.pdf?utm_source=openai#page=1))
+
+The Royal New Zealand College of General Practitioners also published member guidance on AI scribes in November. It addresses consent, clinician responsibilities, clinical records, transcripts, patient access and tool selection. The publication is evidence that professional governance is beginning to catch up with the speed of primary-care adoption. ([RNZCGP guidance](https://www.rnzcgp.org.nz/resources/advocacy/using-ai-scribes-for-consultation-notes/)) ([rnzcgp.org.nz](https://www.rnzcgp.org.nz/resources/advocacy/using-ai-scribes-for-consultation-notes/))
+
+### Screening and pathology have progressed, but no new national clinical deployment is evident
+
+BreastScreen Aotearoa remains on a pathway toward AI-assisted mammogram reading. The Government said in May that procurement was underway, with planned testing and validation before a potential rollout from early 2027. The proposed model would use AI for one of the two independent reads while retaining qualified clinicians for diagnosis and follow-up decisions.
+
+Public information reviewed for this edition still does not establish that a supplier has entered production or that AI is operating within the national screening programme. ([Beehive announcement](https://www.beehive.govt.nz/release/ai-breast-screening-tool-one-step-closer)) ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-breast-screening-tool-one-step-closer?utm_source=openai))
+
+The AI-assisted Structured Anatomical Pathology Reporting programme has moved into expansion. The ASAP pilot processed 117 breast and colorectal pathology cases and reported near-100% SNOMED CT coding accuracy within its defined scope. It is now being extended to structured surgical, pathology, radiology and multidisciplinary-meeting reporting for ovarian cancer and brain tumours. This remains an implementation and data-structuring programme, not autonomous cancer diagnosis. ([Te Aho o Te Kahu CanShare update](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter)) ([teaho.govt.nz](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter?utm_source=openai))
+
+### Digital infrastructure is becoming an adoption constraint and an investment priority
+
+Health NZ’s digital modernisation programme is increasingly relevant to AI adoption because many proposed systems depend on better interoperability, imaging infrastructure, identity management and cloud services.
+
+The Health Digital Investment Plan focuses on:
+
+- Modernising radiology systems.
+- Providing a more consistent clinical desktop.
+- Moving to modern cloud platforms.
+- Strengthening cyber security.
+- Consolidating ageing corporate systems.
+- Improving the ability to share health information across care settings.
+
+Budget 2026 provided $300 million for the first three years of the plan and $153.6 million over four years for cyber-security capability. The cyber-security programme includes third-party risk management, annual audits of critical systems and AI-enabled assessments for primary care. These investments are not AI deployments, but they address the conditions required for safe AI adoption at scale. ([Health Digital Investment Plan](https://www.healthnz.govt.nz/publications/health-digital-investment-plan); [Budget 2026 cyber-security release](https://budget.govt.nz/budget/pdfs/releases/l16-brown-investing-in-cyber-security-to-protect-patient-data.pdf)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/publications/health-digital-investment-plan?utm_source=openai))
+
+## Current State of AI Adoption
+
+### A maturity view
+
+The current evidence supports five broad categories:
+
+1. **Operating nationally:** AI-assisted clinical documentation in emergency departments.
+2. **Operating in selected services:** primary-care scribes, patient-engagement tools and selected documentation services such as Tiaki Scribe.
+3. **In pilot or validation:** breast imaging, diabetic-retinal-screening AI, structured pathology, AI rostering, symptom checking and GP education.
+4. **In research or prospective evaluation:** AI-guided intensive-care treatment and other clinical decision-support projects.
+5. **Without evidence of broad deployment:** autonomous diagnosis, prescribing or treatment decisions.
+
+The boundary between these categories is important. A vendor announcement, procurement process, research grant or proof of concept does not demonstrate routine operation.
+
+### Documentation is the leading operational use case
+
+AI-assisted documentation has the clearest combination of:
+
+- A defined workflow.
+- A limited and understandable task.
+- Human review.
+- A measurable administrative burden.
+- Relatively low autonomy.
+- A clear productivity rationale.
+
+Health NZ reported that its emergency-department scribe was live across all emergency departments by 28 February 2026, reaching 1,250 doctors and frontline staff. The initial pilot reported that doctors could see, on average, one additional patient per shift. These figures are useful operational signals, but they are not an independent evaluation of patient safety, note accuracy, total cost, clinician retention or emergency-department outcomes. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
+
+Health NZ’s privacy statement lists additional AI uses, including transcription of letters and clinical reports, consultation summarisation, staff knowledge tools such as Microsoft Copilot, and preliminary review of images, X-rays, scans and mammograms. It says many of these uses remain pilots and that AI-generated material affecting a record or clinical decision must be reviewed by the responsible clinician. ([Health NZ privacy statement](https://www.healthnz.govt.nz/privacy/privacy-statement)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/privacy/privacy-statement?utm_source=openai))
+
+The main unresolved questions are now less about whether scribes can save time and more about whether the health system can measure:
+
+- Omitted or distorted information.
+- Effects on clinical reasoning and attention.
+- Patient consent and refusal.
+- Audio and transcript retention.
+- Effects across accents, languages and clinical contexts.
+- Long-term changes in documentation quality.
+- Whether released time improves access or is absorbed by demand.
+
+### Primary care is adopting faster than it is being measured
+
+Primary care has no single national AI deployment programme comparable with HealthX’s emergency-department rollout. Instead, adoption is occurring through practices, primary health organisations, vendors and individual clinicians.
+
+The latest ProCare survey suggests high practice-level penetration, especially for scribes. But the evidence also shows a fragmented market:
+
+- Free and paid tools are being used side by side.
+- Some tools are formally procured; others may be chosen by individual clinicians.
+- Practice-management-system integration is inconsistent.
+- Data residency and subcontractor arrangements vary.
+- Patient-consent expectations are not uniformly understood.
+- The clinical significance of “decision support” differs greatly between tools.
+
+The sector is therefore in a state of **high adoption but low comparability**. There is no public national denominator for the number of practices using AI, the number of consultations affected, or the proportion of tools that have completed a consistent privacy, security and clinical-assurance process. ([safetynews.co.nz](https://safetynews.co.nz/story/survey-finds-gp-practices-embracing-ai-amid-safety-privacy-concerns))
+
+### Screening AI is promising but implementation-heavy
+
+New Zealand’s experience with diabetic-retinal screening illustrates why technical accuracy is only one part of clinical adoption.
+
+The model uses community-based retinal cameras and kaiāwhina to improve access for populations that have experienced low screening rates. AI tools were investigated to help grade images and identify people needing ophthalmology follow-up. The associated New Zealand Medical Journal analysis reported challenges involving legacy systems, image sharing, privacy and security contracting, automation bias, algorithmic drift and potential performance differences related to retinal pigmentation.
+
+The paper is particularly important because it reports that implementation was delayed by system and workflow problems, not simply by model accuracy. It reinforces that AI adoption depends on:
+
+- Imaging infrastructure.
+- Information exchange.
+- Local validation.
+- Human grading processes.
+- Clinical readiness.
+- Equity monitoring.
+- Clear escalation pathways.
+
+The National Diabetes Roadmap records completion of the retinal-screening model-of-care pilot but continues to identify evaluation of AI’s role as an action. This supports a classification of the service model as progressed, while the AI component remains under evaluation. ([New Zealand Medical Journal](https://www.nzmj.org.nz/journal/vol-139-no-1637/implementation-of-artificial-intelligence-in-healthcare-in-aotearoa-new-zealand-learnings-from-the-diabetic-retinal-screening-us); [National Diabetes Roadmap](https://www.healthnz.govt.nz/assets/Publications/national-diabetes-roadmap-2026.pdf)) ([nzmj.org.nz](https://www.nzmj.org.nz/journal/vol-139-no-1637/implementation-of-artificial-intelligence-in-healthcare-in-aotearoa-new-zealand-learnings-from-the-diabetic-retinal-screening-us))
+
+BreastScreen Aotearoa is taking a similarly staged approach. AI is being positioned as a second reader within an existing double-reading system, rather than as an autonomous replacement for radiologists. The proposed rollout from early 2027 remains conditional on procurement, validation and implementation evidence. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-breast-screening-tool-one-step-closer?utm_source=openai))
+
+### Structured data may deliver earlier system value than autonomous diagnosis
+
+ASAP demonstrates a strategically important application of AI: converting narrative clinical information into structured, coded and reusable data.
+
+The immediate value is not that the system identifies cancer independently. It is that information already generated by pathologists can become more consistent and available for:
+
 - Multidisciplinary meetings.
 - Cancer intelligence.
 - Service planning.
 - Research.
 - Equity monitoring.
+- Future tumour-specific registers.
 
-The programme is now expanding to structured surgical, pathology, radiology and multidisciplinary-meeting reporting for ovarian cancer and brain tumours. This remains an implementation programme, not an autonomous diagnostic service.
+The New Zealand Cancer Action Plan 2026–2029 now explicitly identifies AI opportunities in digital pathology reporting, diagnostic image resolution and analysis, case triage, report generation, surveillance and navigation. The plan also acknowledges that broader use of emerging technologies remains limited compared with some comparable countries. ([New Zealand Cancer Action Plan 2026–2029](https://www.healthnz.govt.nz/publications/new-zealand-cancer-action-plan-2026-to-2029)) ([iccp-portal.org](https://www.iccp-portal.org/sites/default/files/webform/cancer_plan/119/new_zealand_cancer_action_plan_2026-2029_3_july_2026.pdf#page=46))
 
-The result should also be treated as provider-reported. The sample was small, the accuracy measure applied within a defined coding scope, and the public report does not provide independent replication, error analysis by cancer type or evidence of impact on patient outcomes.
+### Patient-facing AI is moving toward supervised hybrid models
 
-### BreastScreen AI remains in validation and procurement
+Tāmaki Health and Groov’s AI Health Coach remains the clearest public example of AI being used between primary-care appointments.
 
-Health NZ’s BreastScreen Aotearoa AI procurement is further advanced than a general exploratory announcement, but it has not become evidence of live deployment.
+In the first six weeks of the rollout across six clinics, the provider reported:
 
-The [GETS tender](https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=34058803) sought commercially available systems for mammogram reading and breast-density reporting. The proposed pathway has three stages:
+- Seven times higher enrolment in a targeted outreach campaign than a comparable previous human-only campaign.
+- An 8% increase in collection of patient-reported outcome information.
+- 105 additional patient touchpoints without additional workforce time.
+- Māori and Pacific peoples representing 56% of enrolments.
 
-1. Validation trials.
-2. Implementation through a pilot.
-3. Phased post-implementation rollout and support.
+These are provider-reported, early and uncontrolled results. The programme includes human coaching, clinical review and referral back to clinical teams, which makes it a hybrid service rather than an autonomous health adviser. The provider also reports that all AI conversations were anonymised and clinically reviewed during the pilot, with no unsafe responses identified to date. That is a programme claim, not independent safety evidence. ([Tāmaki Health](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients)) ([tamakihealth.co.nz](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients))
 
-The systems must fit BreastScreen Aotearoa’s existing blind double-reading process. The tender excludes unapproved or still-in-development systems, and requires solutions that can operate with the programme’s existing imaging infrastructure. ([GETS](https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=34058803)) ([gets.govt.nz](https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=34058803&utm_source=openai))
+The Health NZ symptom-checker project is taking a more cautious pre-deployment route. Its governance structure recognises that patient-facing triage creates risks that are different from those of a draft clinical note. A clinician can correct a note before it enters the record; a patient may act on a chatbot’s reassurance before a clinician becomes involved.
 
-The tender closed on 22 June 2026. The public tender record reviewed for this edition does not show a supplier award or confirm that a system is operating in production.
+### Workforce optimisation and education remain bounded use cases
 
-A recent Health and Disability Commissioner decision also indicates that Health NZ is still assessing the benefits, costs, requirements and timing of breast-density measurement. The decision records an expectation that this work could take three years, with AI forming one of several workstreams. ([Health and Disability Commissioner](https://www.hdc.org.nz/decisions/search-decisions/2026/cas-14382-g8m0d0/)) ([hdc.org.nz](https://www.hdc.org.nz/decisions/search-decisions/2026/cas-14382-g8m0d0/?utm_source=openai))
+HealthX’s RosterLab pilot is being conducted with approximately 900 clinicians across medical-imaging technologist teams in Counties Manukau, Waikato and Canterbury, as well as selected Starship teams. The pilot is evaluating time savings alongside fairness, transparency, work-life balance and staff preferences. Final rosters remain subject to review and approval by authorised roster writers and senior clinicians. ([MobiHealthNews](https://www.mobihealthnews.com/news/anz/te-whatu-ora-expands-ai-rostering)) ([mobihealthnews.com](https://www.mobihealthnews.com/news/anz/te-whatu-ora-expands-ai-rostering?trk=article-ssr-frontend-pulse_little-text-block))
 
-The practical conclusion is unchanged: BreastScreen AI is a serious national pathway, but it remains a validation and implementation project rather than a deployed clinical service.
+The Royal New Zealand College of General Practitioners’ Gestalt pilot uses simulated consultations and differential-diagnosis practice for GP registrars, including international medical graduates. This remains a relatively safe setting for testing hallucination, cultural fit, communication quality and over-reliance without exposing patients to an unvalidated system. ([RNZCGP](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/)) ([rnzcgp.org.nz](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/?utm_source=openai))
 
-### Health NZ’s public AI inventory is becoming more explicit
-
-Health NZ’s current privacy statement lists several AI-related activities:
-
-- Transcription of letters and clinical reports.
-- Automatic transcription and summarisation of consultations.
-- Document summarisation and generation for staff.
-- Knowledge and training tools, including chatbots and generative AI.
-- Preliminary review of images, X-rays, scans and mammograms.
-
-Health NZ says many of these activities remain in pilot phases and that information generated by AI which could affect a patient record or clinical decision is reviewed by the responsible clinician. It also says that, where AI operates in a closed Health NZ environment, personal information does not leave Health NZ’s technology or become available to train commercial AI systems. ([Health NZ privacy statement](https://www.healthnz.govt.nz/privacy/privacy-statement)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/privacy/privacy-statement?utm_source=openai))
-
-This is a useful update because it distinguishes the health system’s AI portfolio from the better-publicised AI scribe rollout. It also reinforces the need to distinguish between an acknowledged use case, a limited pilot and routine service operation. Public information does not yet provide enough detail to establish the maturity or scale of each listed activity.
-
-### The regulatory timetable has become clearer
-
-The previous edition correctly identified the Medical Products Bill as the intended future framework for software as a medical device, but its timetable was uncertain.
-
-The Ministry of Health’s 2025/26 annual report now says drafting is expected to commence by the end of 2026, with introduction planned for 2027. The proposed framework is intended to include risk-proportionate regulation of medical-device software, including artificial intelligence used for a therapeutic purpose. ([Ministry of Health annual report](https://www.health.govt.nz/system/files/2026-10/ministry-health-annual-report-year-ended-30-june-2026.pdf)) ([health.govt.nz](https://www.health.govt.nz/system/files/2026-10/ministry-health-annual-report-year-ended-30-june-2026.pdf?utm_source=openai))
-
-This is progress in policy development, not a change in current legal status. The Bill has not yet become an operative AI-health regulation regime. Current healthcare AI continues to be governed through privacy law, professional obligations, clinical governance, procurement controls, consumer law and any existing medical-device requirements that may apply.
-
-### New activity is appearing in medical education and information exchange
-
-The Royal New Zealand College of General Practitioners has begun a pilot with New Zealand-built platform Gestalt. GP registrars, including international medical graduates, use simulated consultations, work through differential diagnoses and receive structured feedback. The College says it will assess engagement, user experience and educator feedback before deciding whether the tool should have a wider role in training. ([RNZCGP](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/)) ([rnzcgp.org.nz](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/))
-
-ACC has also completed a request for information about its Medical Notes Service. The RFI sought information about secure digital requests and transfers of medical information, privacy, security, delivery models and future innovation opportunities. It was explicitly market research and not a procurement process or contract award. ([GETS](https://www.gets.govt.nz/ACC/ExternalTenderDetails.htm?id=35045525)) ([gets.govt.nz](https://www.gets.govt.nz/ACC/ExternalTenderDetails.htm?id=35045525))
-
-The ACC activity is not evidence of an AI deployment. It does, however, show how the health sector’s AI pathway depends on more basic digital information flows.
-
-## Current State of AI Adoption
-
-### Documentation is the only clearly scaled national use case
-
-AI-assisted documentation remains the most mature application in New Zealand healthcare.
-
-The emergency-department rollout has national reach, a defined workflow and a clear human-review requirement. The latest public account confirms use across 39 hospitals and 1,250 clinicians. ([Public Service Commission](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies)) ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
-
-Primary-care adoption is broader than the public national rollout but more fragmented. A 2025 peer-reviewed survey of New Zealand primary-care providers found that 40% of respondents had experience with AI scribes. Among those with experience, 80% found the tools helpful or very helpful, while 56% said the tool changed consultation dynamics. The main concerns were legal and ethical compliance, data security, errors or omissions, and information leaving New Zealand. Only 59% of respondents with experience reported seeking patient consent. ([University of Otago research repository](https://ourarchive.otago.ac.nz/esploro/outputs/journalArticle/Using-AI-scribes-in-New-Zealand/9926780884301891)) ([ourarchive.otago.ac.nz](https://ourarchive.otago.ac.nz/esploro/outputs/journalArticle/Using-AI-scribes-in-New-Zealand/9926780884301891))
-
-The survey was exploratory and based on a self-selected sample from 2024, so it is not an adoption-rate estimate. Its significance is that it documents both enthusiasm and uneven governance in a part of the sector where use grew faster than formal national measurement.
-
-### Patient engagement remains promising but weakly evaluated
-
-The Tāmaki Health and Groov AI Health Coach pilot remains the strongest publicly reported example of patient-facing AI in primary care.
-
-The provider reported that AI-supported outreach engaged seven times more priority patients than a comparable previous human-only text campaign, generated 105 additional patient touchpoints and increased collection of patient-reported information by 8%. Māori and Pacific peoples represented 56% of enrolments. ([Tāmaki Health](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients))
-
-These results remain preliminary and provider-reported. There is no public controlled evaluation demonstrating improved diabetes control, reduced hospital use or durable improvement in health equity.
-
-The use case also carries a different risk profile from documentation. A clinician can correct a draft note before it enters the record. A patient-facing system may shape behaviour or delay escalation before a clinical team becomes involved. The model therefore requires active monitoring of:
-
-- Escalation for acute symptoms.
-- Mental-health and self-harm content.
-- Language and cultural fit.
-- Digital exclusion.
-- False reassurance.
-- Patient understanding of the tool’s limits.
-- Safety for people with complex or unstable conditions.
-
-### Imaging is advancing through infrastructure and validation
-
-Imaging is the leading candidate for the next infrastructure-scale phase of AI adoption.
-
-The national radiology modernisation procurement described in the previous edition remains open to interpretation: it includes an imaging-AI orchestrator but does not itself establish deployment. BreastScreen Aotearoa’s separate procurement similarly creates a route for AI-assisted mammogram reading, but the public record does not yet show that validation has translated into routine clinical use.
-
-This staged approach is appropriate for a high-consequence use case. It allows the health system to assess:
-
-- Performance against historical cases.
-- Prospective comparison with radiologists.
-- Performance across Māori, Pacific, Asian and other populations.
-- Integration with different imaging systems.
-- Effects on recall rates and interval cancers.
-- Human override and escalation.
-- Model updates and change control.
-
-The key risk is that capacity gains could be measured without showing who benefits. Breast-screening coverage is not evenly distributed across ethnic groups, so an AI system that makes reading more efficient will not automatically improve access or equity. This concern is also highlighted in recent New Zealand policy analysis of AI and breast screening. ([BERL](https://www.berl.co.nz/economic-insights/risks-and-opportunities-artificial-intelligence-ai-healthcare)) ([berl.co.nz](https://www.berl.co.nz/economic-insights/risks-and-opportunities-artificial-intelligence-ai-healthcare))
-
-### Structured data capture may be more immediately valuable than autonomous diagnosis
-
-The ASAP cancer pathology pilot illustrates a less visible but strategically important direction.
-
-AI is being used to extract structured information from reports and align it with national terminology and interoperability standards. This may create value before AI is trusted to make or recommend a diagnosis. Better data can support multidisciplinary review, service planning, research and equity monitoring without transferring final clinical responsibility to an algorithm.
-
-This pattern is likely to be repeated elsewhere. In many settings, the first practical benefit of AI may come from converting information into a form that health systems can use reliably, rather than from replacing specialist judgement.
-
-### Workforce optimisation remains at pilot stage
-
-The HealthX and RosterLab pilot continues to test AI-assisted rostering for medical radiation technologists and related teams.
-
-RosterLab’s earlier work at Middlemore reportedly reduced roster-production and management time from about 120 hours a month to less than 20 hours. Those figures are company-reported and relate to previous work. The current HealthX pilot has not yet produced public independent results on staffing gaps, overtime, fairness, fatigue, service capacity or staff satisfaction. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/09/15/the-hidden-healthcare-problem-rosterlab-is-trying-to-solve.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/09/15/the-hidden-healthcare-problem-rosterlab-is-trying-to-solve.html?utm_source=openai))
-
-The use case remains strategically important because workforce operations can affect patient access without placing an algorithm directly in the diagnostic or treatment chain. It is also a reminder that “AI adoption” includes optimisation and administrative systems, not only clinical decision support.
-
-### Clinical decision support remains research-led
-
-The REVOLUTION trial remains the most ambitious New Zealand-linked clinical AI evaluation. It is designed to test whether machine-learning guidance can improve personalised oxygen therapy for critically ill patients across 50 intensive-care units in New Zealand and Australia, with more than 24,000 patients expected to be recruited. ([Health Research Council](https://www.hrc.govt.nz/news-and-events/major-nz-led-clinical-trial-test-ai-guided-treatment-critically-ill-patients)) ([hrc.govt.nz](https://www.hrc.govt.nz/news-and-events/major-nz-led-clinical-trial-test-ai-guided-treatment-critically-ill-patients?utm_source=openai))
-
-New research activity is also expanding into cardiac imaging. University of Auckland researcher Debbie Zhao has received Heart Foundation funding to investigate AI and computer modelling for recognising and measuring heart structures in echocardiograms. The work is intended to reduce manual workload and improve consistency, but it is a research project rather than a clinical deployment. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/10/07/heart-foundation-grants-for-university.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/10/07/heart-foundation-grants-for-university.html))
-
-The distinction remains essential:
-
-- A funded trial is not a live service.
-- A model-development project is not a validated clinical tool.
-- A procurement is not deployment.
-- A vendor-reported accuracy result is not evidence of patient benefit.
+Clinical decision support remains research-led. The REVOLUTION trial is designed to test machine-learning guidance for oxygen therapy in critically ill patients across 50 intensive-care units in New Zealand and Australia, with more than 24,000 patients expected to be recruited. There is no evidence that this approach is operating as routine treatment in New Zealand. ([Health Research Council](https://hrc.govt.nz/news-and-events/major-nz-led-clinical-trial-test-ai-guided-treatment-critically-ill-patients)) ([hrc.govt.nz](https://hrc.govt.nz/news-and-events/major-nz-led-clinical-trial-test-ai-guided-treatment-critically-ill-patients?utm_source=openai))
 
 ## Governance, Policy and Regulation
 
-### Health NZ has formalised internal AI oversight
+### Health NZ has a formal approval and assurance structure
 
-Health NZ’s National Artificial Intelligence and Algorithm Expert Advisory Group is responsible for oversight and advice across AI research, procurement, partnerships and implementation.
+Health NZ’s National Artificial Intelligence and Algorithm Expert Advisory Group is responsible for oversight of AI and algorithm development, procurement, research, partnerships and implementation.
 
-Its stated functions include:
+Its stated responsibilities include:
 
-- Reviewing AI initiatives using Health NZ data.
+- Reviewing projects using Health NZ data.
 - Assessing clinical utility, ethics, equity and Māori health implications.
-- Advising on legal, technical and operational risks.
-- Establishing a register and review process for algorithms in use.
-- Setting expectations for communication with staff and the public.
-- Working with appropriate Māori governance bodies.
+- Advising on legal, privacy, technical and operational risks.
+- Endorsing specific AI algorithms for use within Health NZ.
+- Establishing a register and review process.
+- Directing auditing and monitoring.
+- Working with Māori governance bodies.
+- Publishing summaries of advice and approvals.
 
-([Health NZ](https://www.healthnz.govt.nz/about-us/who-we-are/expert-groups-and-networks/expert-groups/national-artificial-intelligence-and-algorithm-expert-advisory-group)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/about-us/who-we-are/expert-groups-and-networks/expert-groups/national-artificial-intelligence-and-algorithm-expert-advisory-group?utm_source=openai))
+The group’s published terms also commit to a publicly available national register of AI in use within Health NZ. The public information reviewed for this edition describes that commitment but does not provide a single, comprehensive inventory showing the status, scale, supplier, evaluation results and review date for every Health NZ AI system. That limits external scrutiny of the difference between approved, piloted and operational tools. ([Health NZ advisory group](https://www.healthnz.govt.nz/about-us/who-we-are/expert-groups-and-networks/expert-groups/national-artificial-intelligence-and-algorithm-expert-advisory-group)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/about-us/who-we-are/expert-groups-and-networks/expert-groups/national-artificial-intelligence-and-algorithm-expert-advisory-group?utm_source=openai))
 
-This is a material governance capability. Its effectiveness will depend on whether the register becomes visible and maintained, whether projects can be paused or rejected, and whether monitoring continues after procurement and implementation.
+### Health NZ’s generative-AI guidance remains restrictive
 
-### Generative AI guidance remains cautious
+Health NZ employees and contractors must not:
 
-Health NZ’s current guidance says staff and contractors must not enter personal, confidential or sensitive information into unapproved large language models or generative AI tools. It also prohibits use of generative AI for clinical decisions or personalised advice to patients.
+- Enter personal, confidential or sensitive information into unapproved generative-AI tools.
+- Use large language models for clinical decisions.
+- Use them to provide personalised advice to patients.
 
-The guidance says users remain responsible for checking generated information and must seek advice from the national advisory group for proposed uses. It also states that Health NZ does not currently provide a private large language model for general use. ([Health NZ](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/using-generative-ai-and-large-language-models)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/using-generative-ai-and-large-language-models?utm_source=openai))
+Users remain responsible for checking generated material and acknowledging AI use in relevant content. Health NZ also says it does not currently provide a private large language model for general use.
 
-This creates a clear distinction between approved, bounded tools such as the AI scribe and general-purpose experimentation by staff. The existence of an approved AI deployment should not be interpreted as permission to use public chatbots with patient information.
+This creates an important distinction between approved, bounded tools and informal use of public chatbots. The existence of Health NZ-approved AI scribes does not authorise staff to use ChatGPT, Claude, Gemini or other public tools with clinical information. ([Health NZ generative-AI guidance](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/using-generative-ai-and-large-language-models)) ([healthnz.govt.nz](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/using-generative-ai-and-large-language-models?utm_source=openai))
 
-### Privacy and cybersecurity are now part of clinical safety
+Health NZ’s privacy statement says that approved AI operates in a controlled environment and that information disclosed to technology providers for support or processing is deleted shortly afterwards and is not used to train commercial AI models. The statement also confirms that information affecting a clinical record or clinical decision must be reviewed by the responsible clinician. ([healthnz.govt.nz](https://www.healthnz.govt.nz/privacy/privacy-statement?utm_source=openai))
 
-The 2025 Manage My Health breach and subsequent compliance notices remain relevant to AI adoption because AI adds data flows, suppliers, cloud environments, application interfaces and subcontractors to already complex health-information systems.
+### Professional obligations are becoming more explicit
 
-The October University of Auckland analysis of agentic AI and cybersecurity argued that organisations will need to test not only conventional attackers but also AI systems capable of adapting their behaviour and navigating digital interfaces. The analysis specifically connected this risk to the security improvements required after the New Zealand health-data breach. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/10/07/medicare-cybersecurity-ai-agents.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/10/07/medicare-cybersecurity-ai-agents.html?utm_source=openai))
+The Medical Council’s March 2026 guidance states that doctors remain responsible for clinical decisions and must check AI outputs before using them in patient care or records. It also says that where AI influences clinical decision-making, its use should be documented, and that patients should know when AI is being used. High-risk uses require more explicit explanation than low-risk administrative tools. ([Medical Council guidance](https://www.mcnz.org.nz/assets/standards/Guidance-on-using-artificial-intelligence-AI-in-patient-care-March-2026.pdf)) ([mcnz.org.nz](https://www.mcnz.org.nz/assets/standards/Guidance-on-using-artificial-intelligence-AI-in-patient-care-March-2026.pdf#page=1))
 
-For healthcare organisations, the practical requirements include:
+The November RNZCGP guidance and the midwifery consensus statement apply these principles to practical documentation questions, including consent, transcript retention, patient access to source material, cultural safety and deletion processes.
 
-- Strong identity and access management.
-- Multifactor authentication.
-- Least-privilege access for AI tools and agents.
-- Audit logs that capture system actions.
-- Clear data-retention and deletion rules.
-- Supplier and subcontractor assurance.
+The direction of travel is clear: professional accountability remains with the clinician, but safe use increasingly requires documented organisational controls rather than informal individual judgement.
+
+### Privacy and cyber security are part of clinical safety
+
+AI systems increase the number of data flows and suppliers involved in care. They may process audio, transcripts, images, structured records, prompts, outputs, logs and metadata. They may also connect to clinical systems or workflow tools.
+
+Budget 2026’s investment in cyber security and digital modernisation recognises that AI cannot be separated from the condition of the underlying health-technology environment. The government has specifically identified third-party systems, primary-care security, ageing infrastructure and vendor risk as areas requiring stronger oversight. ([budget.govt.nz](https://budget.govt.nz/budget/pdfs/releases/l16-brown-investing-in-cyber-security-to-protect-patient-data.pdf#page=1))
+
+For organisations deploying AI, the practical control set should include:
+
+- Privacy impact assessment.
+- Data-residency and subcontractor review.
+- Retention and deletion rules for audio and transcripts.
+- Access controls and audit logs.
 - Model and prompt-injection testing.
-- A safe way to suspend or disable the system.
-- Incident reporting that covers both privacy and clinical harm.
+- Human override and escalation.
+- Change control for model updates.
+- Incident reporting covering both privacy and clinical harm.
+- A tested process for suspending the tool.
 
-### Medical-device regulation is still future-facing
+### Medical-device regulation remains future-facing
 
-The proposed Medical Products Bill is intended to regulate software and artificial intelligence when used for a therapeutic purpose. The Ministry’s published policy material describes software-as-a-medical-device settings as part of the proposed framework. ([Ministry of Health](https://www.health.govt.nz/regulation-legislation/our-legislation/regulatory-documents/innovative-medical-products-and-regulatory-pathways-to-market)) ([health.govt.nz](https://www.health.govt.nz/regulation-legislation/our-legislation/regulatory-documents/innovative-medical-products-and-regulatory-pathways-to-market?utm_source=openai))
+The Ministry of Health’s 2025/26 annual report confirms that drafting of the Medical Products Bill is expected to commence by the end of 2026, with introduction planned for 2027. The proposed framework would include risk-proportionate regulation of medical-device software, including AI used for a therapeutic purpose.
 
-The Bill has not yet been introduced. Until the framework is enacted and implemented, organisations must work across existing regimes. This creates uncertainty for systems that sit between administrative software, clinical decision support and regulated medical devices.
+As of 2 December 2026, the Bill has not become an operative AI-health regulation regime. Current obligations continue to arise from privacy law, professional standards, clinical governance, procurement, consumer law and existing medical-device requirements where applicable. ([Ministry of Health annual report](https://www.health.govt.nz/publications/ministry-of-health-manatu-hauora-annual-report-for-the-year-ended-30-june-2026-online-version)) ([health.govt.nz](https://www.health.govt.nz/publications/ministry-of-health-manatu-hauora-annual-report-for-the-year-ended-30-june-2026-online-version))
 
-The absence of a standalone AI Act does not mean healthcare AI is unregulated. It means obligations are distributed and may depend on the tool’s purpose, data, deployment setting and level of clinical influence.
+### Accountability for patient-facing AI is becoming a distinct legal issue
 
-### Patient communication is becoming an implementation control
+A University of Auckland paper published in the November 2026 issue of the *New Zealand Law Journal* proposes the principle of “attributable artificial care”. The proposal is that an identifiable person or organisation should remain legally responsible when an AI service gives health advice that users could reasonably rely on.
 
-Patient communication is most developed in imaging, where professional bodies have published resources explaining how AI may support imaging and radiotherapy.
+The researchers identify five practical protections:
 
-The relevant question is not simply whether AI is used, but what role it plays:
+1. Clear disclosure that the user is interacting with AI.
+2. Avoidance of personalised reassurance when important information is missing.
+3. Tested escalation for urgent symptoms.
+4. Records of interactions and model versions.
+5. Clear pathways for correction, complaints and redress.
 
-- Recording a consultation.
-- Producing a draft note.
-- Prioritising a referral.
-- Reconstructing or enhancing an image.
-- Providing a second read.
-- Measuring breast density.
-- Suggesting a clinical action.
-- Communicating directly with a patient.
-
-Consent and explanation should be proportionate to that role. A transcription tool may require a different communication approach from an AI system that influences diagnosis, treatment or access to care.
+This is an academic proposal, not current New Zealand law. Its significance is that patient-facing AI may create responsibility through trust and reliance even when the system does not make an explicit diagnosis. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/11/30/ai-health-advice-needs-accountability--researchers-say.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/11/30/ai-health-advice-needs-accountability--researchers-say.html))
 
 ## Case Studies
 
@@ -280,208 +315,259 @@ Consent and explanation should be proportionate to that role. A transcription to
 
 **Status:** Operating nationally across emergency departments.
 
-**Reported scale:** 1,250 clinicians across 39 hospitals.
+**Reported scale:** 1,250 doctors and frontline staff in the formal national announcement. A later CEO interview described approximately 2,500 clinical users, but the denominator and scope are unclear.
 
-**Reported benefits:** Better documentation, improved clinician wellbeing and more time for patient care.
+**Reported benefits:** Less documentation time and, during the initial pilot, an average of one additional patient seen per doctor per shift.
 
-**Evidence status:** Public-service and programme-reported. No independent national evaluation of patient outcomes, error rates, total cost or long-term workforce effects is publicly available.
+**Evidence status:** Health NZ and ministerial reporting, supported by programme experience. Independent national evidence on patient outcomes, documentation accuracy, total cost and long-term workforce effects is not publicly available.
 
-**Implementation lesson:** Bounded tools with human review can scale faster than systems that directly influence diagnosis or treatment. ([Public Service Commission](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies)) ([publicservice.govt.nz](https://www.publicservice.govt.nz/news/creating-positive-change-through-new-approaches-and-technologies?_searchAnalytics=eyJlbmdpbmVOYW1lIjoicHJvZC10a20iLCJxdWVyeVN0cmluZyI6IiIsImRvY3VtZW50SWQiOiJzaWx2ZXJzdHJpcGVfY21zX21vZGVsX3NpdGV0cmVlXzI2MjciLCJyZXF1ZXN0SWQiOiJCRVlDM3RJYlEyT0ZidUxCN1YxN3V3In0%3D&utm_source=openai))
+**Implementation lesson:** Bounded, human-reviewed tools can scale faster than systems that directly influence diagnosis or treatment. ([beehive.govt.nz](https://www.beehive.govt.nz/release/ai-scribe-now-every-emergency-department?utm_source=openai))
 
-### Case Study 2: ASAP AI-assisted cancer pathology reporting
+### Case Study 2: ProCare general-practice adoption
 
-**Use case:** Extracting structured cancer information from pathology reports and coding it for interoperable reuse.
+**Use case:** Scribing, administration, patient communications and other clinical-support tasks.
 
-**Status:** Pilot completed and expanding.
+**Status:** Widespread within the responding ProCare sample; not a national deployment.
 
-**Reported result:** 117 breast and colorectal cases processed with near-100% SNOMED CT coding accuracy within scope.
+**Reported result:** 95% of nearly 80 responding practices said some staff were using AI.
 
-**Evidence status:** Agency-reported pilot result; independent replication and patient-outcome evidence are not yet available.
+**Evidence status:** Self-reported organisational survey with uncertain national representativeness. It does not establish how often tools are used, whether use is formally approved or what data is processed.
 
-**Implementation lesson:** AI can create immediate system value by improving data structure, terminology and information flow without replacing specialist interpretation. ([Te Aho o Te Kahu](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter)) ([teaho.govt.nz](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter))
+**Implementation lesson:** Primary-care adoption may be occurring faster than national standards, procurement support and outcome measurement. ([safetynews.co.nz](https://safetynews.co.nz/story/survey-finds-gp-practices-embracing-ai-amid-safety-privacy-concerns))
 
-### Case Study 3: BreastScreen Aotearoa AI procurement
+### Case Study 3: Tiaki Scribe for community midwives
 
-**Use case:** AI-assisted mammogram reading and breast-density reporting.
+**Use case:** Drafting antenatal and postnatal documentation from recorded consultations.
 
-**Status:** RFP closed; validation, pilot and possible phased rollout remain ahead.
+**Status:** Operating as an MMPO service for eligible midwives, with Health NZ extended-pilot and assurance activity continuing.
 
-**Proposed operating model:** AI would support one part of a blind double-reading workflow, with qualified professionals retaining responsibility for diagnostic and follow-up decisions.
+**Operating model:** Informed consent, audio capture, AI-generated draft, midwife review and approval, followed by transfer into the authorised clinical system.
 
-**Evidence status:** Procurement and planned validation, not deployment.
+**Evidence status:** Tool and professional-body reporting; public independent evaluation of accuracy, time saved, cultural safety and patient experience is not yet available.
 
-**Implementation lesson:** High-consequence imaging AI is being approached through local validation, workflow integration, data-sovereignty requirements and phased implementation. ([GETS](https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=34058803)) ([gets.govt.nz](https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=34058803&utm_source=openai))
+**Implementation lesson:** Local development can address Aotearoa-specific requirements such as Māori data sovereignty, maternity workflows and te reo Māori support, but local design does not remove the need for formal assurance. ([mmpo.org.nz](https://mmpo.org.nz/documents/92/Tiaki_Scribe__Terms_of_Use_and_Sign-Up_Agreement_2_April_2026_.pdf?utm_source=openai#page=1))
 
 ### Case Study 4: Tāmaki Health and Groov AI Health Coach
 
-**Use case:** Chronic-disease outreach and health coaching between appointments.
+**Use case:** Diabetes outreach and health coaching between appointments.
 
-**Status:** Early primary-care rollout.
+**Status:** Early supervised primary-care rollout.
 
-**Reported results:** Higher outreach engagement, more patient-reported information and additional patient touchpoints.
+**Reported results:** Seven-fold higher enrolment in one targeted outreach comparison, an 8% increase in patient-reported outcome collection and 105 additional patient touchpoints.
 
-**Evidence status:** Provider- and vendor-reported, small and uncontrolled.
+**Evidence status:** Provider- and vendor-reported, small and uncontrolled. No public evidence yet demonstrates improved glycaemic control, reduced admissions or durable equity gains.
 
-**Implementation lesson:** Patient-facing AI may extend human teams, but engagement measures must be followed by evidence on safety, sustained behaviour change, clinical outcomes and equity. ([Tāmaki Health](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients))
+**Implementation lesson:** The most credible patient-facing model currently combines AI availability with human coaching, clinical review and escalation. ([tamakihealth.co.nz](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients))
 
-### Case Study 5: RosterLab and HealthX
+### Case Study 5: ASAP structured cancer pathology
 
-**Use case:** AI-assisted rostering for medical radiation technologists and other clinical teams.
+**Use case:** Extracting structured information from pathology reports and coding it with SNOMED CT for CanShare.
 
-**Status:** Pilot across Health NZ services.
+**Status:** Pilot completed and expanding to additional cancer pathways.
 
-**Reported result from earlier work:** A reduction in roster-management time from about 120 hours per month to less than 20 hours.
+**Reported result:** 117 breast and colorectal cases processed with near-100% coding accuracy within scope.
 
-**Evidence status:** The current HealthX pilot has not publicly reported independent outcomes.
+**Evidence status:** Agency-reported pilot result. The sample was small, the scope was defined, and independent replication and patient-outcome evidence are not yet available.
 
-**Implementation lesson:** Workforce optimisation offers a lower-risk entry point, but fairness, fatigue, transparency and staff acceptance must be measured alongside administrative time savings. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/09/15/the-hidden-healthcare-problem-rosterlab-is-trying-to-solve.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/09/15/the-hidden-healthcare-problem-rosterlab-is-trying-to-solve.html?utm_source=openai))
+**Implementation lesson:** AI can create system value through information structure and interoperability before it is trusted with diagnostic authority. ([teaho.govt.nz](https://teaho.govt.nz/index.php/our-work/canshare/canshare-updates/canshare-october-2026-newsletter?utm_source=openai))
 
-### Case Study 6: Gestalt AI-supported GP training
+### Case Study 6: AI-assisted diabetic-retinal screening
 
-**Use case:** Simulated consultations, differential diagnosis practice and structured feedback for GP registrars.
+**Use case:** Supporting grading of retinal images taken in community primary care.
 
-**Status:** Targeted pilot, including international medical graduates.
+**Status:** Model-of-care pilot completed; AI component remains under evaluation and implementation learning.
 
-**Evidence status:** Evaluation is still in progress; the College plans to assess engagement, user experience and educator feedback.
+**Key issues:** Legacy-system integration, image sharing, privacy and security contracts, automation bias, algorithmic drift and possible population-performance differences.
 
-**Implementation lesson:** Simulation provides a way to test AI-supported clinical reasoning without exposing patients to an unvalidated system. It also creates an opportunity to assess how well AI handles New Zealand referral pathways, cultural contexts and communication expectations. ([RNZCGP](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/)) ([rnzcgp.org.nz](https://www.rnzcgp.org.nz/news/media-releases/college-of-gps-and-gestalt-trial-ai-powered-practice-for-future-gps/))
+**Evidence status:** Peer-reviewed implementation analysis and Health NZ planning documents. No evidence of a nationwide autonomous retinal-screening service.
+
+**Implementation lesson:** Technical accuracy is insufficient without an operating model that is accessible, interoperable, clinically governed and equitable. ([nzmj.org.nz](https://www.nzmj.org.nz/journal/vol-139-no-1637/implementation-of-artificial-intelligence-in-healthcare-in-aotearoa-new-zealand-learnings-from-the-diabetic-retinal-screening-us))
+
+### Case Study 7: HealthX Clinical AI Academy
+
+**Use case:** Identifying and shaping possible AI applications in surgery preparation, radiology referrals and diabetes care.
+
+**Status:** Discovery and capability-building programme.
+
+**Evidence status:** Early-stage proposals, not deployed services.
+
+**Implementation lesson:** A secure sandbox and clinician-led problem definition may reduce the risk of technology-led procurement and help determine when a non-AI intervention is more appropriate. ([healthnz.govt.nz](https://www.healthnz.govt.nz/news-and-updates/clinicians-explore-how-ai-could-help-solve-real-healthcare-challenge?utm_source=openai))
 
 ## Trends
 
-### 1. Adoption is widening before clinical authority deepens
+### 1. Primary care is becoming the largest adoption frontier
 
-AI is now visible in documentation, patient engagement, rostering, pathology data, imaging procurement, medical education and research. Yet most applications remain assistive.
+The public health system has the clearest national deployment, but primary care may contain the largest number of active users and use cases.
 
-The sector is adding tools faster than it is transferring responsibility to them. This reflects a rational risk gradient: administrative and operational tools are easier to supervise than systems that make or materially influence clinical decisions.
+This creates a governance challenge. A national deployment can set consistent consent, procurement and monitoring expectations. Distributed primary-care adoption produces more experimentation, but also more variation in vendor assurance, data processing, integration and patient communication.
 
-### 2. The workflow is becoming more important than the model
+The next phase of primary-care governance will need to distinguish between:
 
-The strongest projects connect AI to a defined workflow:
+- Administrative AI.
+- Documentation AI.
+- Inbox and workflow management.
+- Patient communications.
+- Clinical decision support.
+- Patient-facing health advice.
 
-- Scribes connect conversations to clinical records.
-- ASAP connects narrative pathology reports to coded cancer information.
-- BreastScreen proposals must integrate with existing double-reading processes.
-- RosterLab connects workforce preferences and service constraints to staffing schedules.
+These categories should not be treated as equivalent risk levels.
 
-This suggests that implementation quality, integration and change management may matter more than marginal improvements in model capability.
+### 2. Adoption is accelerating faster than evaluation
 
-### 3. Structured data is emerging as a strategic priority
-
-The CanShare work shows how AI can support national data infrastructure. Standardised information is valuable not only for analytics but also for multidisciplinary care, research, planning and equity monitoring.
-
-This is particularly important in New Zealand, where data is distributed across primary care, hospitals, laboratories, screening programmes and community services. AI cannot compensate for missing or poorly structured information, but it may reduce some of the manual work required to make existing information usable.
-
-### 4. Evidence remains concentrated in productivity and engagement
-
-The public evidence base is strongest for:
+The public evidence base remains concentrated in:
 
 - Time saved.
-- Documentation workload.
-- Staff-reported experience.
+- Clinician-reported experience.
 - Patient engagement.
-- Data-extraction accuracy within a defined task.
+- Note-generation performance.
+- Coding accuracy within a defined task.
 
-It remains much weaker for:
+Evidence remains weak for:
 
-- Reduced mortality.
-- Improved disease control.
-- Fewer hospital admissions.
-- Better diagnostic outcomes.
-- Long-term workforce retention.
-- Improved equity.
-- Reduced total cost after implementation and maintenance.
+- Diagnostic accuracy in routine New Zealand care.
+- Reduced mortality or complications.
+- Disease-control outcomes.
+- Total cost after licensing and integration.
+- Clinician retention.
+- Equity across Māori, Pacific, rural and disabled populations.
+- Long-term effects of automation on clinical reasoning.
 
-This is not a reason to reject all adoption. It is a reason to avoid presenting operational indicators as proof of clinical benefit.
+This gap is becoming more consequential as tools move from pilots into ordinary workflows.
 
-### 5. Equity is becoming a technical and operational requirement
+### 3. The workflow and information architecture matter more than the model alone
 
-Equity cannot be assessed only through a general statement that a system should be fair.
+The strongest New Zealand examples connect AI to a specific workflow:
 
-The BreastScreen pathway raises questions about performance across ethnicities and how additional capacity will be allocated. The Tāmaki Health pilot raises questions about language, digital access and sustained engagement. The pathology programme raises questions about whether national data structures accurately represent all populations and cancer pathways.
+- Scribes connect consultations to records.
+- ASAP connects pathology narratives to structured cancer data.
+- Retinal AI connects community imaging to specialist review.
+- RosterLab connects staff preferences to workforce constraints.
+- Symptom-checker proposals connect patient descriptions to navigation and escalation.
 
-Organisations should expect to provide evidence on:
+This suggests that integration, data quality, human review and change management will often determine value more than small differences between foundation models.
 
-- Māori and Pacific performance.
-- Rural and remote reliability.
-- Language and accessibility.
-- Digital exclusion.
-- Representation in validation datasets.
-- Māori data governance.
-- Patient understanding and choice.
-- Whether benefits reach people who are currently underserved.
+### 4. Screening AI is exposing the limits of imported evidence
 
-### 6. Security is shifting from data protection to system behaviour
+International performance claims are not enough for New Zealand deployment.
 
-Traditional health-data security asks who can access information and whether it is disclosed appropriately. Agentic systems add a second question: what actions can an AI system take once it has access?
+Local testing must consider:
 
-This matters for systems that can search records, call tools, write to applications, generate referrals, send messages or alter workflows. The safety boundary must cover not only the model’s output but also the actions it is permitted to take.
+- Population representation.
+- Māori and Pacific health equity.
+- Rural and regional workflows.
+- Image quality and equipment variation.
+- Language and communication.
+- Existing human error.
+- Automation bias.
+- Model updates and algorithmic drift.
 
-### 7. National infrastructure is advancing, but evaluation capacity is scarce
+The retinal-screening experience demonstrates that a tool can be technically promising while implementation remains delayed by infrastructure, contracts and clinical workflow.
 
-Health NZ now has a formal AI advisory group, HealthX provides an adoption pathway, and national programmes are using interoperability standards and shared data platforms.
+### 5. Governance is becoming an implementation capability
 
-The constraint is likely to be implementation capacity. Health services need clinical informatics, cybersecurity, data engineering, Māori governance, procurement, change management and evaluation expertise. Without those capabilities, pilots may proliferate without producing comparable evidence or reusable implementation knowledge.
+Health NZ now has:
 
-### 8. Education is becoming an early adoption pathway
+- HealthX as a discovery and deployment pathway.
+- A national AI and algorithm advisory group.
+- Formal generative-AI guidance.
+- A stated register and review process.
+- A Clinical AI Academy.
+- A national digital modernisation programme.
+- Significant cyber-security investment.
 
-The GP registrar pilot indicates that AI may become part of workforce development before it becomes a major part of clinical decision-making.
+The remaining question is whether these mechanisms will produce consistent public reporting of approvals, deployment scale, incidents, evaluation results and discontinued systems.
 
-Training applications can provide repeatable practice, feedback and simulation while preserving a clear boundary between education and patient care. They also offer a relatively safe environment for examining hallucinations, bias, cultural fit and over-reliance.
+### 6. Patient-facing AI has a different risk profile from documentation AI
+
+A documentation tool produces a draft that a clinician can review. A symptom checker or health coach may influence a person before any clinical contact occurs.
+
+The key controls therefore shift toward:
+
+- Escalation for urgent symptoms.
+- Avoidance of false reassurance.
+- Clear disclosure of AI use.
+- Cultural and linguistic safety.
+- Accessibility.
+- Digital inclusion.
+- Records of interactions and model versions.
+- Clear responsibility for complaints and harm.
+
+The proposed “attributable artificial care” principle captures this shift, although it is not yet part of New Zealand law. ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/11/30/ai-health-advice-needs-accountability--researchers-say.html))
+
+### 7. Equity is becoming a technical requirement
+
+Equity cannot be established by general statements that a system is intended to help underserved communities.
+
+Organisations should expect to show:
+
+- Who was represented in validation data.
+- Whether performance varies by ethnicity, age, sex, disability, language or geography.
+- How Māori data governance was incorporated.
+- Whether rural and low-connectivity settings are supported.
+- Whether AI-created capacity improves access for underserved groups.
+- Whether patients can refuse or use an alternative pathway.
+- Whether benefits are distributed beyond high-resource practices.
+
+The Tāmaki Health pilot provides an encouraging engagement signal, but its equity findings remain early and provider-reported. The retinal-screening research shows why equity must be assessed during implementation, not only after deployment. ([tamakihealth.co.nz](https://www.tamakihealth.co.nz/news/early-t%C4%81maki-health-trial-shows-human-plus-ai-model-reaching-7x-more-priority-patients))
 
 ## Outlook
 
 The most plausible developments over the next 12 to 18 months are:
 
-- Supplier selection or further validation activity for BreastScreen Aotearoa AI.
-- Continued procurement and design work for national radiology modernisation.
-- Expansion of the ASAP pathology-data programme into additional cancer pathways.
-- More HealthX deployments in documentation, remote monitoring, workforce operations and diagnostic support.
-- Publication of outcomes from the RosterLab, Gestalt and Tāmaki Health pilots.
-- Wider use of AI registers, privacy impact assessments and clinical-assurance processes.
-- Further primary-care adoption of AI scribes and integrated practice-management tools.
-- Drafting of the Medical Products Bill and possible introduction in 2027.
-- Greater scrutiny of model updates, data residency, subcontractors and agentic capabilities.
-- Progression of the REVOLUTION trial and other prospective clinical studies.
+- Supplier selection, validation and possible early implementation of AI-assisted mammogram reading for BreastScreen Aotearoa.
+- Further progress on Health NZ’s radiology modernisation and clinical-desktop programmes.
+- Expansion of CanShare’s AI-assisted structured reporting into ovarian cancer, brain tumours and other cancer pathways.
+- Additional HealthX trials in surgery preparation, referrals, diabetes care, remote monitoring and workforce operations.
+- Wider primary-care adoption of AI scribes and practice-management tools.
+- Further assurance and evaluation of Tiaki Scribe and other profession-specific documentation tools.
+- Controlled testing of the symptom-checker proof of concept.
+- Publication of outcomes from RosterLab, Gestalt, Tāmaki Health and diabetic-retinal-screening work.
+- More explicit use of AI registers, privacy impact assessments, supplier assurance and model-change controls.
+- Drafting of the Medical Products Bill by the end of 2026 and possible introduction in 2027.
+- Greater scrutiny of patient consent, data residency, clinical-record access, subcontractors and agentic capabilities.
 
-The most likely near-term pattern is continued supervised augmentation. New Zealand is unlikely to see widespread autonomous diagnosis or treatment before the health system has stronger evidence, clearer regulation and more mature monitoring infrastructure.
+The most likely near-term pattern is not autonomous diagnosis or treatment. It is the continued spread of supervised tools that document, structure, prioritise, navigate and coordinate care.
 
-The strategic risk is not simply that the health system will adopt too little AI. It is that disconnected tools will be introduced faster than organisations can measure their effects, secure their data, manage changes and ensure that benefits reach underserved communities.
+The main strategic risk is therefore not simply under-adoption. It is fragmented adoption that creates many local tools without comparable measurement, interoperable data, consistent consent practice or reliable mechanisms to stop systems when they fail.
 
 ## Overall Assessment
 
-AI adoption in New Zealand healthcare is now more operational and more diverse than it was a year ago, but it is not yet clinically transformative.
+AI adoption in New Zealand healthcare is now operationally significant but clinically incremental.
 
 The sector has:
 
 - A nationally operating AI documentation service in emergency departments.
-- A growing but fragmented primary-care AI-scribe market.
-- Patient-facing AI coaching in early supervised use.
-- National imaging and breast-screening pathways moving through procurement and validation.
-- AI-assisted pathology data extraction connected to national cancer information systems.
+- Rapidly expanding and increasingly visible primary-care use.
+- Profession-specific documentation activity in midwifery.
+- Early patient-facing AI coaching under human supervision.
+- Screening and imaging programmes moving through procurement and validation.
+- AI-assisted pathology data extraction linked to national cancer information infrastructure.
 - Workforce-rostering pilots.
 - AI-supported clinical education.
-- Research into AI-guided intensive-care treatment and cardiac imaging.
-- A formal Health NZ advisory and assurance structure.
-- A clearer policy timetable for future software-as-a-medical-device regulation.
+- A large prospective trial of AI-guided intensive-care treatment.
+- A formal Health NZ AI assurance structure.
+- A national digital-investment and cyber-security programme that addresses adoption prerequisites.
+- A future regulatory pathway for software and AI used for therapeutic purposes.
 
-The evidence still supports a cautious hierarchy:
+The evidence supports the following hierarchy:
 
-1. **Operating at national scale:** AI-assisted documentation in emergency departments.
-2. **Operating in selected services:** primary-care scribes and patient-engagement tools.
-3. **In pilot or validation:** breast imaging, pathology reporting, rostering and GP education.
-4. **In research:** AI-guided treatment, predictive imaging and other clinical decision-support applications.
-5. **Without evidence of broad deployment:** autonomous diagnosis or treatment.
+1. **Operating nationally:** AI-assisted documentation in emergency departments.
+2. **Operating in selected services:** primary-care scribes, patient-engagement tools and selected profession-specific documentation.
+3. **In pilot or validation:** breast imaging, retinal screening, pathology, rostering, symptom checking and GP education.
+4. **In research:** AI-guided treatment and other clinical decision-support applications.
+5. **Without evidence of broad deployment:** autonomous diagnosis, prescribing or treatment.
 
-The most important development is the emergence of a more coherent adoption system around the technology. HealthX, the AI advisory group, national data programmes, procurement frameworks and proposed medical-device regulation are beginning to connect experimentation with governance.
+The most important change is the emergence of a more coherent adoption system around AI. HealthX, the national advisory group, professional guidance, digital-modernisation investment and sector-led training are beginning to connect experimentation with governance.
 
-The next test is whether that system can produce independent evidence, not just more deployments. Progress should be measured by:
+The next test is whether New Zealand can produce independent evidence at the same pace as it produces deployments. Progress should be measured by:
 
-- Reliable use in real workflows.
-- Patient safety and clinical outcomes.
-- Equity across Māori, Pacific, rural and other populations.
-- Data and cybersecurity resilience.
+- Safety in real workflows.
+- Clinical and patient outcomes.
+- Equity across populations and regions.
+- Data and cyber-security resilience.
 - Transparent human accountability.
-- Evidence that released capacity improves access rather than only throughput.
-- The ability to monitor, correct and stop systems when they fail.
+- Integration with national information systems.
+- Evidence that released capacity improves access.
+- The ability to monitor, correct and stop systems when necessary.
 
-New Zealand’s healthcare AI trajectory is best described as **nationally coordinated, clinically supervised expansion under evidence and infrastructure constraints**. The sector is moving beyond experimentation, but the strongest case for AI remains assistance with documentation, coordination and information management—not autonomous clinical authority.
+New Zealand healthcare is moving beyond experimentation, but the strongest case for AI remains assistance with documentation, coordination and information management—not autonomous clinical authority.
