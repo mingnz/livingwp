@@ -22,6 +22,11 @@ interface ModelPricing {
 // long-context rate for requests over 272K input tokens; a research run is
 // well under that, so the short-context rate is the right one here.
 const DEFAULT_MODEL_PRICING: Record<string, ModelPricing> = {
+  'claude-opus-5-5': {
+    input_per_million_usd: 4.0,
+    cached_input_per_million_usd: 0.2,
+    output_per_million_usd: 20.0,
+  },
   'gpt-5.4': {
     input_per_million_usd: 2.5,
     cached_input_per_million_usd: 0.25,
