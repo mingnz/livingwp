@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-04T04:50:53.093Z",
+  "article_filter": "nz",
+  "articles": [
+    {
+      "industry": "nz",
+      "topic": "State of AI in New Zealand",
+      "model": "gpt-5.6-luna",
+      "pricing_model": "gpt-5.6-luna",
+      "requests": 1,
+      "input_tokens": 49274,
+      "cached_input_tokens": 12010,
+      "output_tokens": 4273,
+      "reasoning_tokens": 916,
+      "total_tokens": 53547,
+      "web_search_calls": 5,
+      "estimated_cost_usd": "0.062821",
+      "cost_complete": true
+    }
+  ],
+  "totals": {
+    "articles": 1,
+    "requests": 1,
+    "input_tokens": 49274,
+    "cached_input_tokens": 12010,
+    "output_tokens": 4273,
+    "reasoning_tokens": 916,
+    "total_tokens": 53547,
+    "web_search_calls": 5,
+    "estimated_cost_usd": "0.062821",
+    "cost_complete": true
+  },
+  "unpriced_models": []
+}

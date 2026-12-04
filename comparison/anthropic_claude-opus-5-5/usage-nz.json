@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-04T04:52:47.918Z",
+  "article_filter": "nz",
+  "articles": [
+    {
+      "industry": "nz",
+      "topic": "State of AI in New Zealand",
+      "model": "anthropic/claude-opus-5-5",
+      "pricing_model": "claude-opus-5-5",
+      "requests": 1,
+      "input_tokens": 277591,
+      "cached_input_tokens": 0,
+      "output_tokens": 7781,
+      "reasoning_tokens": 1544,
+      "total_tokens": 285372,
+      "web_search_calls": 20,
+      "estimated_cost_usd": "1.465984",
+      "cost_complete": true
+    }
+  ],
+  "totals": {
+    "articles": 1,
+    "requests": 1,
+    "input_tokens": 277591,
+    "cached_input_tokens": 0,
+    "output_tokens": 7781,
+    "reasoning_tokens": 1544,
+    "total_tokens": 285372,
+    "web_search_calls": 20,
+    "estimated_cost_usd": "1.465984",
+    "cost_complete": true
+  },
+  "unpriced_models": []
+}
