@@ -1,4 +1,0 @@
-anthropic key set: no
-openai key set: yes
-healthcare exit=0 seconds=67
-nz exit=0 seconds=59

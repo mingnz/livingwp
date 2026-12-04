@@ -1,4 +1,5 @@
 # TEMPORARY: one-off side-by-side model comparison for PR 117. Not for main.
+# Run 2: after ANTHROPIC_API_KEY was added.
 name: Model comparison (temporary)
 
 on:
