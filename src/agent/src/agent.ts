@@ -13,7 +13,7 @@ import { getFileLinkTool, getFileSearchTool } from './fileSearch.js';
 import { loadInstruction, type IndustryConfig } from './files.js';
 
 export const DEFAULT_MODEL_NAME =
-  process.env['RESEARCH_MODEL'] ?? 'gpt-5.6-luna';
+  process.env['RESEARCH_MODEL'] ?? 'anthropic/claude-opus-5-5';
 export const DEFAULT_INSTRUCTIONS_FILENAME =
   process.env['RESEARCH_INSTRUCTIONS_FILENAME'] ?? 'instructions_research.md';
 export const STREAMING_ENABLED =
@@ -125,7 +125,10 @@ export function resolveModel(
       return {
         provider: 'anthropic',
         model: anthropic(rest),
-        searchTools: { web_search: anthropic.tools.webSearch_20250305({ maxUses: 20 }) },
+        // web_search_20260209 adds dynamic filtering (the model trims results
+        // with code before they reach its context). It needs Claude Opus 4.6,
+        // Sonnet 4.6, or a later model.
+        searchTools: { web_search: anthropic.tools.webSearch_20260209({ maxUses: 20 }) },
         providerOptions: { anthropic: { effort: ANTHROPIC_EFFORT[reasoningEffort] } },
       };
     case 'google':
