@@ -5,138 +5,146 @@ article_kind: snapshot
 article_latest: true
 article_series: nz
 article_summary: >-
-  November made New Zealand’s AI adoption measurable: a national survey reported
-  productivity gains, regulators issued practical governance guidance, cyber
-  warnings intensified, and public agencies moved cautiously from trials to live
-  tools.
-article_updated_at: '2026-12-02T06:34:01+13:00'
+  In December, AI in New Zealand became mainly a security and infrastructure
+  story. The cyber agency said it was handling about one AI-enabled attack a
+  day, Datagrid secured its grid connection, two large funding rounds were
+  reported, and a Luxon-led government took office.
+article_updated_at: '2027-01-01T21:36:07+13:00'
 article_version: false
 description: >-
-  November made New Zealand’s AI adoption measurable: a national survey reported
-  productivity gains, regulators issued practical governance guidance, cyber…
+  In December, AI in New Zealand became mainly a security and infrastructure
+  story. The cyber agency said it was handling about one AI-enabled attack a
+  day,…
 permalink: /whitepaper/nz/
 title: State of AI in New Zealand
 ---
 
 # State of AI in New Zealand
 
-November made New Zealand’s AI adoption measurable: a national survey reported productivity gains, regulators issued practical governance guidance, cyber warnings intensified, and public agencies moved cautiously from trials to live tools.
+In December, AI in New Zealand became mainly a security and infrastructure story. The cyber agency said it was handling about one AI-enabled attack a day, Datagrid secured its grid connection, two large funding rounds were reported, and a Luxon-led government took office.
 
 ## Executive Summary
 
-November was a month of **measurement, accountability and controlled deployment**.
+December was a month of **security, compute and capital**. National AI policy was quieter.
 
-The clearest new evidence came from the Government’s first large-scale national survey of business AI use. The [Survey of Business Operations 2026](https://www.mbie.govt.nz/dmsdocument/32796-survey-of-business-operations-2026-summary-report-artificial-intelligence-pdf) found that **52% of businesses were using AI**, with a further **18% planning to adopt it**. Among current users, 58% reported increased worker productivity and 68% said AI had improved access to information for decision-making. The results provide stronger evidence that AI is moving beyond isolated experiments, although the survey also shows that adoption is usually organic rather than guided by a formal strategy. ([mbie.govt.nz](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai?utm_source=openai))
+The most urgent signal came from cyber security. The National Cyber Security Centre (NCSC) said it was [dealing with about one AI-enabled cyber attack each day](https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily). It also published [updated joint guidance with the UK's NCSC on adopting agentic AI safely](https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/). By 23 December the issue had become political. Ministers were asked why [Five Eyes warnings to "brace for impact" had been running for eight months](https://www.rnz.co.nz/news/politics/3315689/five-eyes-warned-nz-to-brace-for-impact-from-ai-cyber-threats). The Government pointed to a larger cyber budget and a new coordination unit in the Prime Minister's department. In September and November, AI cyber risk was something agencies warned about. By December they were reporting it as a daily operational problem.
 
-The regulatory response also became more practical. The Commerce Commission published guidance explaining how competition and consumer-protection law applies when businesses use AI systems and agents. Standards New Zealand added 59 internationally adopted publications covering AI, privacy, cyber security and technology governance. The National Cyber Security Centre then issued two warnings that treated AI-enabled attacks as an immediate operational threat rather than a future possibility. ([comcom.govt.nz](https://www.comcom.govt.nz/news-and-media/news-and-events/2026/commerce-commission-issues-ai-guidance-for-new-zealand-businesses/?utm_source=openai))
+Infrastructure also moved forward. Datagrid signed a [development agreement with Transpower](https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/) for a substation that gives its Southland campus up to 350MW. This came shortly after [Meridian bought an 11.27% stake](https://www.nzx.com/announcements/484445). By mid-December, Transpower was reportedly [fielding enquiries for almost 6GW of new data-centre connections](https://certifiedstrategic.com/insights/new-zealand-data-centres-end-2026-6gw-enquiries).
 
-Public-sector deployment became more visible, but not frictionless. Police began using an AI transcription tool for recorded interviews from **2 November**, while its own expert panel continued to emphasise accuracy, privacy, Māori and Pacific language performance, human checking and cautious expansion. NZ Post opened a tender for an AI-enabled workplace safety-monitoring system, showing that applied AI procurement is spreading into operational environments. ([briefly.co.nz](https://briefly.co.nz/stories/police-start-using-ai-to-turn-interview-recordings-into-text?utm_source=openai))
+Capital was the month's biggest change from November. An AI funding tracker lists [two large New Zealand rounds](https://agenccy.ai/ai-funding/2026-12/): Re-Leased (US$120 million) and Halter (US$255 million). The amounts are presumed to be US dollars. Both rounds go to companies that apply AI to a specific sector.
 
-The political environment became less decisive. The **7 November 2026 general election** produced a result requiring coalition negotiations, and the incumbent Government remained in caretaker mode while a new administration was formed. That makes major new AI policy decisions less likely in the short term, leaving campaign proposals such as an Office of AI, data-centre rules and creator protections unresolved. ([elections.nz](https://elections.nz/media-and-news/2026/2026-general-election-official-results))
-
-The overall picture is **broadening adoption with stronger accountability pressure**. New Zealand is producing more evidence of practical use, but the country still lacks a visible outcome from its largest AI research investment, a comprehensive cross-sector regulatory framework, or convincing evidence of economy-wide transformation.
+The political uncertainty from November ended. Christopher Luxon was [sworn in again as Prime Minister on 9 December](https://en.wikipedia.org/wiki/Christopher_Luxon), with Mark Mitchell as deputy. Labour's campaign plans for an Office of AI and data-centre rules are now opposition policy. The public material reviewed does not yet show the new government's AI priorities or which ministers hold the AI-related portfolios.
 
 ## What Happened in the Past Month
 
-**Business adoption became measurable at national scale.** The MBIE and Stats NZ survey, conducted with Ipsos and completed by almost 10,000 businesses, found that 52% were already using AI and another 18% planned to do so. AI adopters most commonly reported faster access to accurate information, improved productivity and resource optimisation, better employee experience, and improved customer engagement.
+### Cyber security: from warnings to a steady stream of incidents
 
-The findings are important because they shift the national discussion from anecdotal adoption claims to a more consistent evidence base. They also temper the headline numbers. Only 21% of adopters reported increased revenue, profit or cash flow, while qualitative research found that most businesses began with low-risk tasks such as administration, reporting, compliance and information retrieval. Few described having a formal AI strategy. ([mbie.govt.nz](https://www.mbie.govt.nz/dmsdocument/32796-survey-of-business-operations-2026-summary-report-artificial-intelligence-pdf#page=1))
+On 11 December, RNZ reported that the NCSC was [handling roughly one AI-enabled attack per day](https://www.rnz.co.nz/news/science-and-technology/3163504/pace-is-just-escalating-national-cyber-security-centre-dealing-with-one-ai-cyber-attack-daily). It said both state actors and criminals were behind them. The agency described agentic AI tools that probe systems repeatedly until they find a way in. It also warned that such tools can find weaknesses that ordinary security basics miss.
 
-The main barriers were practical rather than ideological. **Forty-four percent** identified a lack of skills, knowledge or training as an obstacle; 28% cited security concerns; 20% cited ethical or safety concerns; and only 4% identified government regulation as a barrier. That suggests New Zealand’s immediate adoption constraint is less a lack of interest than the ability to identify useful applications, train staff and deploy systems safely. ([mbie.govt.nz](https://www.mbie.govt.nz/dmsdocument/32796-survey-of-business-operations-2026-summary-report-artificial-intelligence-pdf#page=1))
+On 14 December, the NCSC and the UK's NCSC published [updated guidance, *Careful adoption of agentic AI services*](https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/). It now also covers managed AI service providers, the software that coordinates AI agents, supply-chain dependencies, and risks from how agents behave. It is the clearest official advice yet for New Zealand organisations deploying AI agents, not just chatbots.
 
-**The Commerce Commission moved AI accountability into ordinary business law.** On **18 November**, the Commission published guidance on the [Fair Trading Act and Commerce Act](https://www.comcom.govt.nz/news-and-media/news-and-events/2026/commerce-commission-issues-ai-guidance-for-new-zealand-businesses/).
+There is a gap in the wider framework. Reseller News noted that the [updated national cyber incident plan](https://www.reseller.co.nz/article/4260688/new-zealand-sharpens-focus-on-cyber-security-and-ai-governance.html) does not specifically address AI-enabled attacks, autonomous agents or the risks of deploying agentic AI. The NCSC is also continuing its [post-quantum cryptography transition work](https://www.reseller.co.nz/article/4260688/new-zealand-sharpens-focus-on-cyber-security-and-ai-governance.html), which points to longer-term security planning.
 
-The guidance makes clear that businesses remain responsible when an AI system generates marketing claims, recommends prices, communicates with consumers, ranks products or influences commercial decisions. It highlights risks including misleading AI-generated content, fake endorsements and reviews, algorithmic collusion, self-preferencing and misuse of market power.
+By 23 December the issue was political. RNZ reported that [Five Eyes partners had warned New Zealand's cyber defences for eight months](https://www.rnz.co.nz/news/politics/3315689/five-eyes-warned-nz-to-brace-for-impact-from-ai-cyber-threats). The Prime Minister said the Government had been "monitoring and actively all over this threat." Ministers pointed to extra cyber funding, the NCSC's Cortex and Malware Free Networks programmes, and a new coordination unit in the Prime Minister's department. They were adamant the unit was not an admission of a cyber crisis.
 
-This is not a standalone AI law. Its significance is that businesses cannot treat AI as a legal intermediary: existing obligations continue to apply regardless of whether an outcome is produced by a person, an algorithm or an AI agent. The guidance therefore makes AI governance a board-level consumer and competition issue, not only an information-security concern. ([comcom.govt.nz](https://www.comcom.govt.nz/news-and-media/news-and-events/2026/commerce-commission-issues-ai-guidance-for-new-zealand-businesses/?utm_source=openai))
+On 4 December, the Privacy Commissioner called for a [modernised Privacy Act](https://www.thelawyermag.com/nz/news/general/privacy-commissioner-calls-for-stronger-privacy-laws-following-recent-cyber-attacks/599917), citing recent breaches including AI-driven attacks. The Office's 2026 survey found 73% of New Zealanders support large court-ordered fines for serious privacy breaches. Privacy reform therefore sits alongside cyber as one of the two main areas of governance pressure.
 
-**Standards and cyber security activity strengthened the accountability layer.** Standards New Zealand released **59 standards publications** on **20 November**, including material covering artificial intelligence, privacy protection, cyber security, digital identity, IT governance and quantum computing. The publications are internationally adopted standards and technical reports rather than new statutory requirements, but they give New Zealand organisations a common reference point for system design, risk management and assurance. ([standards.govt.nz](https://www.standards.govt.nz/news-and-updates/new-digital-standards-support-a-more-trusted-connected-new-zealand))
+### Infrastructure: Datagrid secures its power supply
 
-The NCSC’s messaging was more urgent. On **20 November**, it warned that AI-enabled tools were allowing attackers to identify vulnerabilities, steal credentials and move through networks at machine speed. On **27 November**, it published more detailed advice urging organisations to use defence-in-depth and assume-breach approaches.
+On 8 December, Datagrid signed a [development agreement with Transpower](https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/) for a 360MVA substation at Makarewa. The substation will supply up to 350MW and will be owned and operated by Transpower. Datagrid had already paid for the major equipment, including four high-voltage transformers. Site works are expected to start in early 2027.
 
-This extends September’s warning about frontier-AI cyber risk. The focus is no longer only on how organisations use AI; it is also on how quickly malicious actors can use AI to attack ordinary organisations that may have limited security resources. ([ncsc.govt.nz](https://www.ncsc.govt.nz/protect-your-organisation/businesses-need-to-plan-now-for-ai-disruption/))
+This follows [Meridian's US$30 million investment for an 11.27% stake](https://www.nzx.com/announcements/484445) in late November. Meridian also signed a 140MW, 15-year power-purchase option. That option still needs [Electricity Authority clearance](https://www.nzx.com/announcements/484445). Together with Mercury's stake from July, both of New Zealand's largest renewable electricity generators now own part of the project.
 
-**Financial regulators kept AI risk in the system-wide risk conversation.** The Reserve Bank’s **17 November** Financial Stability Report linked AI to two distinct risks for New Zealand: financial exposure to a correction in stretched global AI valuations, and the cyber and concentration risks created by dependence on common cloud, software and AI providers.
+The project is still not certain to go ahead. Datagrid says it will make a [final investment decision in early 2027](https://newzealandenergy.substack.com/p/chip-wars). Newsroom also reported that the [first stage could cost around NZ$5 billion](https://newsroom.co.nz/2026/11/26/gentailers-gamble-on-big-ai-factory-despite-trump-crackdown/). Two questions remain unanswered: who will buy the compute, and how [a load of about 3.1TWh a year](https://newzealandenergy.substack.com/p/chip-wars) will fit into a tight electricity system.
 
-The report noted that data-centre investment in New Zealand remains relatively limited, but that banks are beginning to develop frameworks for assessing the specialised risks of financing such projects. This is a more cautious framing than the infrastructure debate heard during the election campaign: compute is being treated not only as a growth opportunity, but also as a source of financial, energy and third-party dependency risk. ([rbnz.govt.nz](https://www.rbnz.govt.nz/financial-stability/financial-stability-report/financial-stability-reports/2026/nov/financial-stability-report-november-2026/web-version))
+The national pipeline is widening:
 
-**Police moved from policy and controversy towards a live AI deployment.** Police began using Axon’s Auto-Transcribe system on **2 November** to turn recorded interviews into text for investigators and prosecution staff. The tool is intended to reduce administrative workload, but the generated transcript must be checked before it is relied on.
+- Transpower is reportedly handling [almost 6GW of data-centre connection enquiries](https://certifiedstrategic.com/insights/new-zealand-data-centres-end-2026-6gw-enquiries).
+- Contact Energy and CDC have lodged consent for a 250MW site at Stratford.
+- Microsoft's [second Auckland data centre at Westgate](https://b2bnews.co.nz/articles/microsoft-second-auckland-data-centre-consent/) has been under construction since September. It has a $290 million building consent and eight data halls.
 
-The rollout followed months of scrutiny of Police use of automated transcription and translation. Police’s expert panel recommended a precautionary approach, testing before wider rollout, controls matched to the sensitivity of the use case, accuracy standards for high-risk work, and staff training. It also specifically raised concerns about te reo Māori and Pacific languages, data security, privacy and the possibility that checking automated transcripts could offset some of the expected efficiency gains. ([briefly.co.nz](https://briefly.co.nz/stories/police-start-using-ai-to-turn-interview-recordings-into-text?utm_source=openai))
+A 10 December University of Auckland commentary warned that [New Zealand risks becoming an "extraction site" for Big Tech](https://www.auckland.ac.nz/en/news/2026/12/10/nz-extraction-site-big-tech.html). It noted that the Westgate build became public only because a journalist happened to drive past the site. The gap between how fast data centres are being built and how little the public is told about them remains a live issue.
 
-The significance is not that Police has solved these problems. It is that the organisation is now working through the difficult middle ground between a blanket prohibition and unrestricted deployment. October’s exposed workarounds showed the risks of staff using unapproved external tools; November’s rollout showed the equally important need to make approved tools accurate, accessible and operationally useful.
+### Capital: larger rounds for sector-specific AI
 
-**Applied AI procurement continued to spread.** On **20 November**, NZ Post opened a request for proposals for an enterprise AI-enabled safety-monitoring system. The proposed system would use existing CCTV infrastructure where possible to detect and prioritise safety-related interactions involving pedestrians, vehicles, machinery and other mobile assets.
+November's snapshot found no funding round large enough to change the national picture. December appears different. An AI funding tracker lists two New Zealand rounds ([agenccy.ai](https://agenccy.ai/ai-funding/2026-12/)):
 
-The tender asks suppliers to demonstrate measurable safety benefits, privacy and cyber-security controls, responsible AI governance and a scalable commercial model. It is not yet a deployment or a contract award, but it is a useful signal of where commercial adoption is heading: bounded systems connected to specific operational risks, with human oversight and evidence requirements built into procurement. ([gets.govt.nz](https://www.gets.govt.nz/NZPL/ExternalTenderDetails.htm?id=35594454))
+- **Re-Leased**, a commercial property-management platform that uses AI: a **US$120 million Series C** led by FTV Capital on 2 December.
+- **Halter**, the smart-collar company for cattle: a **US$255 million round** led by Blackbird, ICONIQ and DST Global on 15 December.
 
-Agritech provided a similar commercial signal. Halter launched **Mav**, an AI farming assistant that analyses farm data, answers questions, supports updates and can incorporate reports, photos and other farm records. The product is designed around Halter’s existing livestock-management dataset rather than as a general-purpose chatbot, reinforcing the pattern seen in earlier snapshots: New Zealand’s strongest commercial opportunities are often sector-specific systems built around local operational data. ([halterhq.com](https://www.halterhq.com/en-us/mav?utm_source=openai))
+These figures come from a third-party tracker. The companies' own announcements were not reviewed, so treat the exact amounts with some caution.
 
-Auckland-based Hectre also opened a laboratory associated with a near-**NZ$5 million**, three-year research programme to detect internal fruit quality without cutting produce open. The project is an example of applied research moving into a physical development environment, linking public co-investment, agritech expertise and export-oriented product development. ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html?utm_source=openai))
+If confirmed, the rounds are significant because of who received the money. Both companies build AI into a specific sector, drawing on their own operational data. Halter launched its Mav farm assistant in November. Investors are backing New Zealand firms for AI applied to particular industries, not for general-purpose AI.
 
-**The election created a pause in national AI policymaking.** The official results of the **7 November 2026 election** were released on **27 November**. The result required negotiations to form a government, and the incumbent administration continued under the caretaker convention.
+### Public sector: adoption continues, but the evidence is thin
 
-For AI, that means the policy proposals advanced during the campaign remain proposals rather than an agreed programme. The future of ideas such as an Office of AI, online-safety regulation, creator-payment rules, data-centre obligations and new investment settings will depend on coalition negotiations and the priorities of the incoming government. The caretaker period does not stop normal administration, but significant new policy or long-term commitments are generally deferred where possible. ([elections.nz](https://elections.nz/media-and-news/2026/2026-general-election-official-results))
+Two Official Information Act releases showed how government is adopting AI.
+
+**MBIE's AI Advisory Pilot.** The data shows [204 applicants, 202 assessed as eligible, and 174 matched with one of 12 providers](https://www.thepost.co.nz/nz-news/361141085/ai-advisory-pilot-expanded-despite-unclear-long-term-payoff). Of those, 128 completed an AI roadmap and 46 sought implementation funding. Officials had warned that long-term productivity effects and value for money were not yet clear. The final evaluation is due in February 2027, and the pilot runs to 30 June 2027. This matches November's national survey: businesses are interested, but the evidence of lasting benefit is still weak.
+
+**MBIE's internal AI use.** RNZ reported that during 2026 MBIE [went from developing an AI policy, to dropping it, to trialling AI](https://www.rnz.co.nz/news/politics/2985040/mbie-abandons-ai-policy-in-same-month-ai-expansion-recommended). It is now doing early work on using AI agents for ministerial correspondence. The OIA response took more than 100 working days. The same report pointed to continuing and sometimes contested AI rollouts at ACC and Immigration New Zealand.
+
+### Culture, law and the international conversation
+
+- **Music charts.** From 14 December, Recorded Music NZ's rules [exclude fully AI-generated recordings](https://nz.rollingstone.com/music/music-news/new-zealand-bans-fully-ai-generated-music-from-charts-104280) from the Official Aotearoa Music Charts and from Aotearoa Music Awards consideration. Tracks made with AI help are still eligible if they are substantially human-made. This is industry self-regulation, not law. It answers part of the creator-protection debate raised during the election campaign.
+- **Space law.** Waikato University's Dr Anna Marie Brennan argued that New Zealand [has no legal approach to AI-driven rockets and satellites](https://www.rnz.co.nz/news/politics/3269269/ai-driven-spacecraft-will-need-their-own-laws-in-nz-researcher). It is one example of AI regulatory gaps appearing in specific sectors.
+- **NZ-US Summit.** At the summit in Auckland on 4 December, Anthropic directors Chris Liddell and Richard Fontaine urged New Zealand to ["lean in" to AI](https://www.rnz.co.nz/news/business/2996578/anthropic-directors-urge-new-zealand-to-embrace-ai-opportunities). They cited its energy position, Five Eyes membership and reputation as a "safe pair of hands." The message fits the data-centre pitch, but it is advocacy, not a commitment.
 
 ## Trend Line Across Recent Snapshots
 
-The progression across 2026 is becoming clearer:
+Looking back over 2026:
 
-- **March:** infrastructure, compute, privacy guidance and the AI Research Platform contest dominated.
-- **May and June:** government focused on practical adoption support, small business, health tools, cyber readiness and public-service capability.
-- **July and August:** infrastructure and institutions became more visible through Datagrid, NZIAT, public-sector use cases and startup activity.
-- **September:** adoption data, health pilots, cyber risk and data-centre politics broadened the national conversation.
-- **October:** regulators and public agencies moved towards transparency, accountability, procurement and community control.
-- **November:** AI adoption became measurable, governance entered mainstream business law, cyber guidance intensified, and more public and commercial organisations moved towards controlled operational deployment.
+- **March to June:** compute announcements, privacy guidance, small-business support and early public-sector tooling.
+- **July and August:** new institutions (NZIAT), Mercury's investment in Datagrid, and public-service use cases doubling.
+- **September:** adoption data, health pilots, first frontier-AI cyber warnings and data-centre politics.
+- **October:** regulators and agencies moved toward transparency, procurement and accountability.
+- **November:** a national adoption survey, Commerce Commission guidance, stronger cyber warnings, and a pause in policy during government formation.
+- **December:** cyber risk became a daily operational problem, Datagrid secured its grid connection, the data-centre pipeline widened, and larger funding rounds were reported for sector-specific AI companies.
 
-The momentum is **broadening and becoming more evidence-led**, rather than accelerating uniformly.
+**Three things are accelerating:**
 
-There is now visible activity across business, financial regulation, cyber security, public-sector delivery, policing, tertiary education, agritech, workplace safety, research commercialisation and infrastructure. However, the nature of the activity matters. Much of it remains procurement, standards, pilots, surveys, guidance or early-stage deployment rather than scaled transformation.
+1. **Cyber risk.** The NCSC's language has moved from "plan now" (September) to "assume breach" (November) to "about one AI attack a day" (December). It has also become a topic ministers must answer for.
+2. **Infrastructure.** The Datagrid story has moved from consent (March) to investment (July and November) to a signed grid-connection agreement (December). The final investment decision is the next milestone.
+3. **Capital for sector-specific AI.** If the reported rounds are confirmed, December ends a run of months in which NZ funding news was small.
 
-November’s strongest contribution was therefore not a single breakthrough. It was the combination of evidence and operating discipline: businesses reported measurable benefits, regulators clarified existing obligations, cyber agencies described immediate threats, and organisations began testing whether AI systems could work safely in real workflows.
+**Two things are narrowing or stalling:** national research investment, and coordinated regulation. Governance is still being built piece by piece: competition law in November, cyber and privacy in December, and space law as a newly identified gap.
+
+The most significant change is where the pressure comes from. Early in 2026, AI governance in New Zealand was mostly about how organisations should use AI responsibly. By December, much of the pressure came from outside: attackers using AI, global compute demand reaching the national grid, and offshore investors pricing New Zealand's AI applications.
 
 ## What Looks Quiet, Unchanged, or Early
 
-**The national AI Research Platform remains publicly unresolved.** NZIAT’s current AI programme says responsibility for the decision and investment process has moved from MBIE to NZIAT, which is establishing an AI Growth Engine to connect research, talent, partnerships and investment. But the public information reviewed for this snapshot still does not name a successful platform, publish a contract, confirm a funding allocation or provide a delivery timetable. ([nziat.co.nz](https://www.nziat.co.nz/our-work/artificial-intelligence-ai/?utm_source=openai))
-
-This remains the largest gap between New Zealand’s AI ambition and its visible national capability. The country has several credible research concepts and a newly established institution, but not yet a public result that can be assessed against the promised seven-year, up-to-$70 million investment.
-
-**Tertiary education procurement has not yet produced a public outcome.** The Tertiary Education Commission’s procurement for enterprise generative-AI services closed on **23 October** and could potentially reach about 420,000 staff and students. The tender includes licensing, identity, privacy, governance and capability-building, but no supplier selection or implementation timetable was visible in the public material reviewed. ([gets.govt.nz](https://www.gets.govt.nz/TEC/ExternalTenderDetails.htm?id=35015091&utm_source=openai))
-
-**Health was comparatively quiet in November.** The Ministry of Health continues to describe New Zealand as being in the early stages of assessing safe AI adoption, with existing work focused on bounded applications such as screening, administration and clinical support. There was no new nationwide health deployment in November comparable to the earlier emergency-department scribe and primary-care developments. ([health.govt.nz](https://www.health.govt.nz/strategies-initiatives/programmes-and-initiatives/precision-health-ai-and-genomics?utm_source=openai))
-
-**Venture activity did not materially change the national commercial picture.** There was no major locally developed foundation model, exceptionally large AI funding round or new infrastructure commitment in November that altered New Zealand’s position relative to the previous snapshot. The commercial story remains strongest in applied verticals such as agritech, education, finance, health and operational software.
-
-**A comprehensive AI regulatory framework remains absent.** The Commerce Commission, RBNZ, FMA, NCSC, Ombudsman, Police and other agencies are building a growing set of sector-specific expectations. That is more useful than general principles alone, but it remains fragmented. There is still no single cross-sector AI regulator or comprehensive risk-based AI statute.
+- **The national AI Research Platform.** December 2026 marks a year since [five concepts were shortlisted](https://aiforum.org.nz/2025/12/18/five-ai-research-concepts-selected-for-nziat-ai-platform-funding/) for the seven-year, up-to-$70 million investment. The public material reviewed still names no winner, contract or funding timetable. It remains the largest unresolved item in New Zealand's AI programme.
+- **Tertiary generative-AI procurement.** The TEC tender for services reaching up to about [420,000 staff and students](https://www.businessdesk.co.nz/technology/tertiary-education-commission-seeks-ai-deal-for-up-to-420000-staff-and-students/7YVC76ZOPFJM7JI7UYQPDBW7DI/) closed on 23 October. No supplier or rollout date had been made public, so the 2027 academic year may start without a national deal.
+- **Health.** There was no new national deployment. The nearest relevant evidence is from November: a Tend Health survey found [49% of respondents had used AI for an urgent health problem](https://www.nzdoctor.co.nz/article/undoctored/dr-chatgpt-new-research-finds-ai-may-be-sending-new-zealanders-urgent-care). Thirty percent felt the advice pushed them toward more urgent care than needed. Patients are using AI faster than the health system is.
+- **National AI policy.** The new government's AI priorities, portfolio holders and any changes to the 2025 AI strategy were not visible by year-end. Election-campaign proposals, including an Office of AI, data-centre obligations and creator-payment rules, did not become government policy.
+- **Follow-up on November's deployments.** Nothing new was published on Police's AI transcription tool, the Commerce Commission's AI guidance, or NZ Post's AI safety-monitoring tender. That is normal over the holidays, but it means none can yet be judged on results.
+- **Comprehensive regulation.** No cross-sector AI law or regulator is in prospect. The Privacy Commissioner's call for reform is the closest thing to a push for wider legislation.
 
 ## Overall Assessment
 
-November was a **measurement and accountability month**.
+**AI now creates real risk and attracts real investment in New Zealand. The country's ability to govern and measure it is lagging behind.**
 
-The national survey provides the clearest evidence yet that AI is being used by a substantial share of New Zealand businesses and is already improving selected workflows. But it also shows why adoption should not be confused with transformation: most use remains practical and incremental, productivity gains are self-reported, formal strategies are uncommon, and capability and security remain major constraints.
+December's most important developments were not policy announcements. They were:
 
-Governance also became more operational. The Commerce Commission translated existing law into concrete AI risks. Standards New Zealand supplied internationally aligned tools. The NCSC described AI-assisted cyber attacks as an immediate business-continuity issue. Police’s transcription rollout showed how live deployment depends on accuracy, human checking, data sovereignty and legal assurance.
+- the NCSC's statement that AI-enabled attacks now arrive daily;
+- Datagrid's signed grid connection;
+- reported funding rounds that, if confirmed, are among the largest for New Zealand AI-related companies this year.
 
-The country’s overall trajectory is therefore **selective acceleration with growing institutional discipline**.
+Each shows AI affecting security, the electricity grid and the capital market directly.
 
-What is active is increasingly clear:
+Government capability is growing more slowly. It relies on guidance, coordination units and pilots whose value is still under evaluation. The new government starts 2027 with several unresolved issues:
 
-- business experimentation and workflow automation;
-- applied agritech and sector-specific assistants;
-- cyber-risk management;
-- regulator and standards activity;
-- public-sector trials and carefully bounded deployments;
-- infrastructure planning and data-centre scrutiny.
+- the delayed research platform;
+- an unresolved tertiary AI contract;
+- calls for privacy reform;
+- a cyber incident plan that does not specifically address AI;
+- a data-centre pipeline of almost 6GW with limited public scrutiny.
 
-What remains stalled or early is equally clear:
+Overall, momentum is **accelerating in infrastructure, capital and threats**. It is **steady in business and public-sector adoption** and **stalled in national research investment and comprehensive regulation**.
 
-- the national AI Research Platform;
-- coordinated tertiary-sector implementation;
-- comprehensive regulation;
-- independently measured productivity gains;
-- large-scale health deployment;
-- a deep local frontier-model or venture ecosystem.
+Early 2027 has four clear tests:
 
-New Zealand is becoming better at using AI in specific places, but it has not yet shown that it can convert those activities into a coherent national advantage. The next test is whether the country can turn November’s evidence and guidance into durable capability: secure tools that staff can actually use, education infrastructure at scale, transparent research investment, and policy settings that survive the post-election negotiations.
-
-The month’s central message is simple: **AI adoption is now visible. The harder question is whether New Zealand can govern, measure and scale it well.**
+- whether Datagrid reaches a final investment decision;
+- whether the AI Advisory Pilot evaluation in February shows durable value;
+- whether the TEC and NZIAT finally announce results;
+- whether the new government sets out its AI direction or leaves it to individual agencies and the market.

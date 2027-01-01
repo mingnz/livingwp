@@ -5,397 +5,170 @@ article_kind: industry
 article_latest: true
 article_series: agriculture
 article_summary: >-
-  New Zealand agriculture’s AI frontier is moving from sensing to action:
-  Halter’s Mav is in beta, Herd-i and Aimer are scaling, and LIFT is testing
-  farm-system change. Independent evidence of sector-wide returns, however,
-  remains limited.
-article_updated_at: '2026-12-02T06:49:13+13:00'
+  Halter's US$255M raise and Mav's release to 1,200 New Zealand dairy farms mark
+  a step up in commercial farm AI. Independent evidence on farm returns, animal
+  welfare and environmental outcomes remains thin.
+article_updated_at: '2027-01-01T21:46:26+13:00'
 article_version: false
 description: >-
-  New Zealand agriculture’s AI frontier is moving from sensing to action:
-  Halter’s Mav is in beta, Herd-i and Aimer are scaling, and LIFT is testing
-  farm-system…
+  Halter's US$255M raise and Mav's release to 1,200 New Zealand dairy farms mark
+  a step up in commercial farm AI. Independent evidence on farm returns, animal…
 permalink: /whitepaper/agriculture/
 title: AI in Agriculture
 ---
 
 # AI in Agriculture in New Zealand: A Living Whitepaper
 
-New Zealand agriculture’s AI frontier is moving from sensing to action: Halter’s Mav is in beta, Herd-i and Aimer are scaling, and LIFT is testing farm-system change. Independent evidence of sector-wide returns, however, remains limited.
+Halter's US$255M raise and Mav's release to 1,200 New Zealand dairy farms mark a step up in commercial farm AI. Independent evidence on farm returns, animal welfare and environmental outcomes remains thin.
 
 ## Executive Summary
 
-- **The national adoption baseline is becoming more reliable, but agriculture remains behind the wider economy.** The new MBIE–Stats NZ Survey of Business Operations found that 52% of New Zealand businesses with six or more employees were using AI. Separate AWS research put agriculture, forestry and fishing adoption at 39%, compared with 50% nationally. These surveys are not directly comparable, but both indicate a substantial gap between experimentation and deep operational use. ([MBIE and Stats NZ](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai)) ([AWS research](https://www.aboutamazon.com.au/news/aws/kiwi-businesses-are-turning-ai-ambition-into-impact-one-year-in)) ([mbie.govt.nz](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai?utm_source=openai))
-- **Customer-facing agricultural AI is becoming more action-oriented.** Halter’s Mav is now available in beta to eligible New Zealand dairy farms, combining live farm data with an AI assistant that can recommend and, with approval, carry out operational changes. This is a significant product step, but Mav’s performance and farm-level returns remain company-reported and independently unverified. ([Mav](https://www.halterhq.com/en-nz/mav)) ([Farmers Weekly account](https://www.farmersweekly.co.nz/technology/halter-launches-mav-ai-tool-for-farmers/)) ([halterhq.com](https://www.halterhq.com/en-au/mav))
-- **Livestock computer vision is moving beyond pilots.** Herd-i reports monitoring 145,000 cows on approximately 130 farms, while Halter says its collars are now used on about one million New Zealand dairy cows. Both figures are self-reported and do not establish the proportion of farms using the systems actively or the average financial return. ([Herd-i](https://herd-i.com/herd-i-sponsors-nzdia)) ([Halter milestone report](https://www.farmersweekly.co.nz/news/halter-collars-now-on-one-million-nz-dairy-cows/)) ([herd-i.com](https://herd-i.com/herd-i-sponsors-nzdia?utm_source=openai))
-- **Aimer is scaling commercially while its government-backed AI-agent project remains early.** The company has raised NZ$3 million to develop a beef product planned for 2027 and says its pasture platform is used by more than 800 dairy farms across New Zealand, Chile and the United Kingdom. The MPI project tracker, however, recorded only NZ$25,489 of government contribution spent as at 30 September 2026 against a NZ$600,000 allocation. This indicates an active commercial business alongside a still-developing public co-investment project. ([Aimer funding announcement](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets)) ([MPI project tracker](https://www.mpi.govt.nz/funding-rural-support/sustainable-food-fibre-futures/primary-sector-investment-projects)) ([aimer-farming.com](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets?utm_source=openai))
-- **Horticultural AI is gaining infrastructure but remains largely pre-commercial.** Hectre’s Auckland laboratory is now operating, with a three-year programme developing hyperspectral imaging for internal fruit quality. Commercial validation is targeted for June 2028; the system is not yet evidence of production-scale deployment. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html))
-- **LIFT has created one of the country’s strongest real-world evidence programmes.** Nine commercial sheep and beef farms have been onboarded to test virtual fencing and related grazing-system changes. The programme is now operational, but outcome data on profit, production, animal welfare and environmental performance is still ahead. ([Pāmu LIFT update](https://www.pamunewzealand.com/lift-programme-news/lift-programme-names-nine-farms-taking-virtual-fencing-from-planning-to-practice)) ([pamunewzealand.com](https://www.pamunewzealand.com/lift-programme-news/lift-programme-names-nine-farms-taking-virtual-fencing-from-planning-to-practice))
-- **Government policy is still enabling rather than prescriptive.** New Zealand continues to rely on existing, technology-neutral law and responsible-AI guidance. Sector-specific issues—animal welfare, privacy, biosecurity, data ownership, interoperability and drone safety—are being handled through separate regulatory and industry processes.
-- **Independent evidence remains the central weakness.** Commercial deployments are real, but most quantified benefits are vendor-, farmer- or programme-reported. There is still no national, independently verified estimate of AI’s effect on agricultural productivity, emissions, animal welfare or farm profitability.
-
-New Zealand agriculture is therefore **commercially active but not broadly transformed**. Adoption is strongest where AI is attached to a repeated operational decision and supported by hardware, connectivity, data and human expertise.
+- **Capital is concentrating in physical AI.** On 15 December 2026, Halter said it had raised US$255 million at a US$5.3 billion post-money valuation. It also said it had sold 2.5 million collars worldwide, 1 million of them in the past quarter. These are company figures. They show investor confidence and manufacturing scale, not verified farm results. ([Halter](https://www.halterhq.com/en-us/news/halter-raises-series-f))
+- **Mav is now fully released, not in beta.** On 19 November, Halter made Mav available to its 1,200 New Zealand dairy customers on Pro and Unlimited plans. It plans to extend Mav to New Zealand beef farms, Australia and the United States in 2027. ([Halter](https://www.halterhq.com/en-nz/news/halter-turns-5000-farming-seasons-into-ai-assistant-mav-builds-a-hillside-archive-for-agricultural-intelligence)) ([Rural News](https://www.ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-mav-ai-farming-assistant-global-expansion))
+- **Herd-i's main outcome claim now has numbers, but it comes from one farm.** A New Zealand consultancy's analysis found 38% fewer lameness treatments and 41% less lameness antibiotic use over three seasons on a single farm. ([HerdWhistle, summarising Farm Progress](https://www.herdwhistle.com/what-s-new/ai-cameras-cow-lameness-antibiotic-reduction-november-2026))
+- **Sovereignty and cyber risk have entered the farm AI debate.** A Federated Farmers provincial president warned publicly about New Zealand's growing reliance on AI and digital systems that are owned and controlled overseas. ([The Post](https://www.thepost.co.nz/nz-news/361135887/you-cant-put-it-back-box-ai-poses-urgent-threat-farming-leader-says))
+- **The main public-evidence projects did not report results this period.** No new published outcomes were found for LIFT, the Biosecurity New Zealand AI pilot, the detailed drone rules, the national AI research platform or Aimer's MPI-backed project.
+- **Farm adoption still trails the wider economy.** Across the economy, 52% of businesses with six or more employees use AI. Separate AWS research put agriculture, forestry and fishing at 39%. The two surveys use different methods, but both suggest farming lags. ([MBIE and Stats NZ](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai)) ([AWS research](https://www.aboutamazon.com.au/news/aws/kiwi-businesses-are-turning-ai-ambition-into-impact-one-year-in))
 
 ## What Has Changed Since the Last Update
 
-### The sector now has an official economy-wide adoption measure
+This edition covers a short period that includes the holidays. The biggest change is money flowing to one New Zealand company. Independent evidence has not moved.
 
-The new Survey of Business Operations 2026 is an important improvement in the evidence base. MBIE and Stats NZ surveyed almost 10,000 businesses with six or more employees and found that 52% were using AI, with a further 18% planning to do so. Among AI users, 68% reported operational benefits and almost 60% reported increased worker productivity. These are self-reported business outcomes, not independently audited productivity estimates. ([SOBO 2026](https://www.mbie.govt.nz/business-and-employment/business/support-for-business/survey-of-business-operations-2026)) ([MBIE summary](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai)) ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/business/support-for-business/survey-of-business-operations-2026?utm_source=openai))
+### Halter's Series F
 
-The survey does not remove the need for sector-specific data. AWS’s separate research reported agriculture, forestry and fishing adoption at 39%, with only a small proportion of users at an advanced stage. The two figures use different samples and methodologies, but the direction is consistent: agricultural businesses are less likely than the average New Zealand business to have embedded AI deeply in core operations. ([6degreesmedia.com.au](https://6degreesmedia.com.au/wp-content/uploads/2026/10/UNLOCKING-NEW-ZEALANDS-AI-POTENTIAL-2026_ENG-1.pdf?utm_source=openai#page=9))
+Blackbird led Halter's US$255 million Series F. New investors ICONIQ and DST Global joined, alongside Founders Fund, Skip Capital, BOND and Icehouse Ventures. Halter says the valuation more than doubled during 2026. It also ran its first employee share sale. ([Halter](https://www.halterhq.com/en-us/news/halter-raises-series-f)) Australian coverage reported the round in local currency as $385 million at an $8 billion valuation. That report says Halter's valuation had almost tripled since its Series E in March. ([Forbes Australia](https://www.forbes.com.au/news/entrepreneurs/halter-8-billion-biggest-startup-raises-2026/))
 
-This also clarifies why company-level success stories can coexist with limited farm-gate adoption. A sector can produce globally competitive agritech companies while most businesses use AI only for isolated tasks, basic software functions or not at all.
+This matters for New Zealand agriculture in three ways:
 
-### Halter has launched Mav as a live farm assistant
+- **Funding for products.** Halter can now pay for faster product development, including Mav and moving into beef and offshore markets.
+- **Evidence still missing.** Selling 1 million collars in a quarter shows strong demand and manufacturing capacity. It does not show active use, uptime, average return or welfare outcomes on New Zealand farms.
+- **Strategic focus.** The announcement was datelined Colorado and talks about "ranchers." The company's growth story is now strongly tied to the US. New Zealand dairy farms remain Halter's reference market, but its product priorities may increasingly follow the US.
 
-The largest product change is Halter’s launch of Mav, an AI assistant connected to Halter’s existing livestock, pasture, mating, health and grazing data.
+### Mav has moved from beta to full release
 
-Mav is currently available to New Zealand dairy farms on Halter’s Pro and Unlimited plans during beta. It can answer farm-specific questions, generate scheduled updates and propose actions such as changing grazing targets or moving animals between mobs. Halter says changes require farmer approval and that Mav is designed to support, rather than replace, veterinarians and consultants. ([Mav product page](https://www.halterhq.com/en-nz/mav)) ([halterhq.com](https://www.halterhq.com/en-au/mav))
+The previous edition described Mav as a beta product. Since the 19 November launch, it is available to all 1,200 of Halter's New Zealand dairy customers on Pro and Unlimited plans. Halter reports that users asked more than 100,000 questions during the beta. ([Telco News](https://telconews.co.nz/story/halter-launches-ai-assistant-for-new-zealand-dairy-farms))
 
-This represents a shift from AI as a monitoring layer to AI as an interaction and workflow layer. Farmers do not need to open multiple dashboards or manually interpret every alert; the system attempts to connect the information to a decision.
+On 1 December, founder Craig Piggott said Mav would expand to New Zealand beef farms, Australia and the US. ([Rural News](https://www.ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-mav-ai-farming-assistant-global-expansion))
 
-The deployment is still limited. Mav is a beta product for a subset of Halter’s New Zealand dairy customers, not a general agricultural assistant. Halter has reported more than 100,000 questions during the beta rollout, but this is a company-reported usage measure rather than an independent assessment of answer quality, decision accuracy or financial value. ([Farmers Weekly report](https://www.farmersweekly.co.nz/technology/halter-launches-mav-ai-tool-for-farmers/)) ([farmersweekly.co.nz](https://www.farmersweekly.co.nz/technology/halter-launches-mav-ai-tool-for-farmers/?utm_source=openai))
+Halter also launched a physical "Agricultural Intelligence" archive. Its first volume covers the 2026 calving and pre-mating period, with case studies from five farmers who donated their farm data. ([Rural News](https://www.ruralnewsgroup.co.nz/rural-news/rural-agribusiness/halter-mav-ai-farming-assistant-agricultural-intelligence-archive)) The archive makes some farm data more visible, but Halter chose the farms and the story it tells. It is not an independent evaluation of how accurate Mav is, what it gets wrong, or what it is worth to farmers.
 
-### Halter’s hardware footprint has continued to expand
+### Herd-i's case study now has numbers
 
-Halter has also reported that its collars are now worn by approximately one million New Zealand dairy cows, or about 21% of the national dairy herd. The figures come from the company and should not be read as an independently audited measure of active customers, system uptime or farm outcomes. ([Farmers Weekly report](https://www.farmersweekly.co.nz/news/halter-collars-now-on-one-million-nz-dairy-cows/)) ([farmersweekly.co.nz](https://www.farmersweekly.co.nz/news/halter-collars-now-on-one-million-nz-dairy-cows/?utm_source=openai))
+The previous edition noted that Herd-i cited an independent case study without enough detail to assess it. Coverage of Herd-i's US launch has since supplied the numbers. A New Zealand consultancy's analysis of one farm found 38% fewer lameness treatments and 41% less lameness antibiotic use over three seasons after the system was used to flag cows earlier. ([HerdWhistle](https://www.herdwhistle.com/what-s-new/ai-cameras-cow-lameness-antibiotic-reduction-november-2026))
 
-The scale matters because it creates a large operating base for Halter’s software and data products. It also strengthens the company’s ability to train models on repeated observations of animal behaviour, pasture conditions and farm decisions.
+These results are encouraging and are now specific. But they come from one farm with no published control group, so they cannot be generalised to Herd-i's roughly 130 New Zealand farms.
 
-However, scale does not eliminate the reliability question. Hardware, batteries, connectivity, collar fit, software alerts and farm support all form part of the service. In physical agriculture, the commercial test is whether the complete system works reliably through difficult seasons, not simply whether the underlying model performs well in a controlled evaluation.
+### Sovereignty and cyber risk have entered the debate
 
-### Herd-i has emerged as another substantial livestock deployment
+On 21 December, Robert Hickson, Federated Farmers' Wairarapa provincial president, argued that New Zealand's growing reliance on overseas-owned and controlled AI creates both cyber-security and geopolitical risks. He linked this to a year of major cyberattacks, including incidents affecting Woolworths. Victoria University AI lecturer Andrew Lensen said the concerns were warranted. ([The Post](https://www.thepost.co.nz/nz-news/361135887/you-cant-put-it-back-box-ai-poses-urgent-threat-farming-leader-says))
 
-Herd-i provides a useful counterpoint to Halter. Its in-shed camera system monitors cows as they leave the dairy, using computer vision to score locomotion and body condition. The company reports that the system is now used on approximately 130 farms and monitors 145,000 cows daily, more than double the number reported a year earlier. ([Herd-i](https://herd-i.com/herd-i-sponsors-nzdia)) ([Farmers Weekly coverage](https://www.farmersweekly.co.nz/technology/ai-cow-monitoring-technology-gains-ground-on-nz-dairy-farms/)) ([herd-i.com](https://herd-i.com/herd-i-sponsors-nzdia?utm_source=openai))
+This is one provincial leader's view, not national Federated Farmers policy. It still adds a new issue to the farm-data debate, which has mostly focused on privacy and interoperability. The new question is what happens to farm operations when models, cloud services or vendors are offshore, unavailable or compromised.
 
-This is a clear operating deployment rather than a research announcement. It is also a relatively contained use case: cameras are installed in a fixed dairy-shed environment, the system observes every cow at a repeated point in the milking process, and farm staff receive prioritised information.
+### What did not move
 
-The evidence of impact remains mixed. A Canterbury farmer described fewer cows being flagged for lameness over successive seasons and lower animal-health costs, but the account is individual and not a controlled evaluation. Herd-i has also cited an independent case study reporting reductions in lameness and antibiotic use, although the company’s public material does not provide enough detail to generalise those outcomes across farms. ([Herd-i expansion announcement](https://herd-i.com/herd-i-appoints-ceo-to-lead-u-s-expansion)) ([herd-i.com](https://herd-i.com/herd-i-appoints-ceo-to-lead-u-s-expansion?utm_source=openai))
-
-### Aimer has secured new capital but its public-sector project is still early
-
-Aimer Farming has raised NZ$3 million to extend its pasture-management platform into beef farming, improve its dairy product and expand satellite-based measurement. The company says its platform is used by more than 800 dairy farms across New Zealand, Chile and the United Kingdom. Those are company-reported commercial figures. ([Aimer announcement](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets)) ([aimer-farming.com](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets?utm_source=openai))
-
-The planned beef product is important because beef farms have different measurement, stocking and finishing requirements from dairy farms. Aimer’s strategy is to turn pasture measurement into a broader operating system for feed planning and animal performance, rather than limit the product to data collection.
-
-The government-backed AI-agent project should be treated separately. MPI describes a three-year project intended to test AIMER across hundreds of farms and develop recommendations around grazing, feed supply, productivity and emissions. Its project tracker recorded NZ$25,489 of MPI spending as at 30 September 2026. That does not prove delay or failure—spending is not a complete measure of technical progress—but it does show that the public co-investment project had not yet become evidence of scaled national deployment. ([MPI project information](https://www.mpi.govt.nz/dmsdocument/71899/direct#page=1)) ([mpi.govt.nz](https://www.mpi.govt.nz/dmsdocument/71899/direct?utm_source=openai#page=1))
-
-### Hectre’s laboratory has converted an announcement into a development programme
-
-Hectre’s Auckland laboratory officially opened on 27 October. The facility supports a near-NZ$5 million, three-year programme developing hyperspectral imaging to detect internal defects, maturity, starch content and firmness without cutting fruit. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html)) ([auckland.ac.nz](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html))
-
-This is a meaningful step beyond a grant announcement because research infrastructure is now in place and the company has published staged technical milestones. Hectre is targeting an algorithm with at least 80% accuracy by June 2027 and a prototype validated in commercial packhouse conditions by June 2028.
-
-The distinction between existing and new products remains important. Hectre’s external-fruit assessment tools are already commercial, with the company reporting use in 22 countries. Internal-fruit analysis is still research and validation work. Accuracy, throughput, cultivar variation, seasonal change and integration with packhouse systems will determine whether the project becomes a production technology.
-
-### Pāmu has strengthened its internal digital capability
-
-Pāmu has appointed Hannah Ross-McAlpine as chief technology and digital officer, with responsibility spanning digital strategy, data, infrastructure, cyber security and emerging technologies. The appointment follows a period in which Pāmu says technology and data moved from a support function to a more central business role. ([ChannelLife](https://channellife.co.nz/story/pamu-appoints-hannah-ross-mcalpine-as-digital-chief)) ([channellife.co.nz](https://channellife.co.nz/story/pamu-appoints-hannah-ross-mcalpine-as-digital-chief))
-
-This is not evidence of a new AI deployment by itself. It is evidence of organisational preparation. Pāmu’s network of 112 farms gives it a potential test environment for technology under commercial conditions, and its role in LIFT gives the organisation a direct interest in evaluating whether digital systems change farm performance.
-
-The broader lesson is that AI adoption requires more than buying a model or subscribing to software. Businesses need people responsible for data quality, connectivity, implementation, cyber security, vendor management and change across farm teams.
-
-### The national AI platform remains difficult to assess
-
-The New Zealand Institute for Advanced Technology says it is establishing an AI Growth Engine to connect research, talent, partnerships and investment. Public material continues to identify agriculture, bioeconomy and outdoor physical AI as important application areas. However, it does not yet provide a clearly documented, agriculture-facing service with public access arrangements, operating deployments or measurable farm outcomes. ([NZIAT](https://www.nziat.co.nz/our-work/artificial-intelligence-ai)) ([nziat.co.nz](https://www.nziat.co.nz/our-work/artificial-intelligence-ai/))
-
-The unresolved status matters because the platform was intended to address exactly the constraints affecting agricultural AI: shared datasets, outdoor test sites, low-power computing, physical-AI safety and translation from research to commercial tools. Until the final structure, delivery milestones and user-access model are visible, it remains a strategic investment pathway rather than an operating agricultural capability.
+- **LIFT:** Nine demonstration farms are running, and Beef + Lamb NZ is promoting field days. No outcome data on production, profit, welfare or the environment has been published yet. ([Beef + Lamb NZ](https://beeflambnz.com/events/blnz-nni-livestock-innovation-farming-transformation-lift-field-day))
+- **Biosecurity New Zealand's AI tool for drafting import health standards:** The four-month pilot announced in July should have finished, but no public evaluation or decision on routine use was found.
+- **Agricultural drone reform:** The target date is still mid-2027. No detailed rules were identified. ([Rural News](https://www.ruralnewsgroup.co.nz/rural-news/rural-agribusiness/nz-agricultural-drone-certification-reform-2027))
+- **NZIAT AI research platform:** Funding was due to start in July 2026, with five consortia shortlisted. Two of them focus on bioeconomy and outdoor "edge" AI. No announcement of the final host or an agriculture-facing service was identified. ([A Few Quiet Yarns](https://www.afewquietyarns.co.nz/news/nziat-70-million-ai-research-platform-funding-begins/)) ([AI Forum](https://aiforum.org.nz/2025/12/18/five-ai-research-concepts-selected-for-nziat-ai-platform-funding/))
+- **Aimer's MPI-backed AI-agent project:** The last public tracker showed NZ$25,489 of a NZ$600,000 allocation spent as at 30 September 2026. The next quarterly figure is not yet public. ([MPI](https://www.mpi.govt.nz/funding-rural-support/sustainable-food-fibre-futures/primary-sector-investment-projects))
 
 ## Current State of AI Adoption
 
-### Livestock and pastoral systems
+### Adoption is shallow overall
 
-Livestock remains the most advanced area of agricultural AI adoption in New Zealand.
+MBIE and Stats NZ's Survey of Business Operations 2026 found that 52% of businesses with six or more employees were using AI. Among those users, 68% reported operational benefits. These benefits are self-reported. ([MBIE](https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai)) AWS's separate research put agriculture, forestry and fishing at 39%, with few businesses at an advanced stage. ([AWS](https://www.aboutamazon.com.au/news/aws/kiwi-businesses-are-turning-ai-ambition-into-impact-one-year-in))
 
-The leading systems are not standalone models. They combine sensors, cameras, GPS, satellite data, connectivity, farm-management software and human workflows. The commercial value comes from integrating the technology into decisions farmers already make:
+The sector therefore has two speeds. A few New Zealand agritech companies are building AI at global scale, while most farm businesses use AI lightly or not at all.
 
-- Which animals require attention?
-- When should a mob move?
-- How much pasture is available?
-- Which paddocks should be deferred or harvested?
-- Which animals are ready for mating, treatment or drafting?
-- How can labour be reduced without losing oversight?
+### Livestock and pastoral systems lead
 
-Halter’s collars and platform address animal movement, pasture management, mating and behaviour. Herd-i focuses on repeated computer-vision observations of cows. Aimer focuses on pasture measurement, forecasting and feed decisions. Each is narrower than a general-purpose farm intelligence system, but each has a clearer path to adoption because the use case is specific and recurring.
+Livestock remains the most advanced area. The working systems pair a model with hardware, connectivity and an existing farm routine:
 
-The next product layer is conversational and agentic AI. Mav illustrates this direction by allowing farmers to query several data streams through one interface and request approved changes. Aimer’s government-supported work points in a similar direction, although its public project remains early. The likely near-term model is not fully autonomous farming; it is AI that prepares recommendations, schedules work and surfaces exceptions while farmers or advisers retain control.
+- **Halter:** Collars for virtual fencing, animal movement, pasture and mating. Halter says they are on about 1 million New Zealand dairy cows, roughly 21% of the national herd. Mav now sits on top as an assistant that can answer questions and propose actions for the farmer to approve. ([Farmers Weekly](https://www.farmersweekly.co.nz/news/halter-collars-now-on-one-million-nz-dairy-cows/)) ([Halter Mav](https://www.halterhq.com/en-nz/mav))
+- **Herd-i:** Cameras at the dairy-shed exit that score lameness and body condition. The company reports about 130 farms and 145,000 cows monitored daily. ([Herd-i](https://herd-i.com/herd-i-sponsors-nzdia))
+- **Aimer Farming:** Pasture measurement by smartphone and satellite, plus feed planning. The company reports more than 800 dairy farms across New Zealand, Chile and the UK. It has raised NZ$3 million and plans a beef product in 2027. ([Aimer](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets))
 
-### Generative AI and farm administration
+All of these footprint numbers are self-reported.
 
-Generative AI remains more widely accessible than physical AI but less deeply embedded in farm operations.
+### Generative AI in farm administration and processing
 
-Research commissioned by DairyNZ and undertaken by Perrin Ag found early use of ChatGPT, Claude, Gemini and Copilot for drafting documents, summarising technical information, analysing spreadsheets, translating instructions, preparing procedures and building farm-specific chatbots. A later discussion of the research reported that a survey of approximately 105 rural professionals found Copilot and ChatGPT were the most commonly used tools, with privacy the leading concern. ([Perrin Ag](https://www.perrinag.net.nz/news-and-community/artificial-intelligence-on-the-farm-practical-opportunities-for-new-zealand-dairy-farmers/)) ([NZ Association of Ruminant Nutritionists](https://nzarn.org.nz/2026/10/20/rachel-durie-practical-use-of-genai-insights-from-dairy-farmers-and-rural-professionals/)) ([perrinag.net.nz](https://www.perrinag.net.nz/news-and-community/artificial-intelligence-on-the-farm-practical-opportunities-for-new-zealand-dairy-farmers/?utm_source=openai))
+On farms, generative AI is used mostly for low-risk tasks that a person reviews: drafting documents, summarising guidance, translating instructions and analysing spreadsheets. Research by Perrin Ag for DairyNZ found that rural professionals most often use Copilot and ChatGPT, and that privacy is their main concern. ([Perrin Ag](https://www.perrinag.net.nz/news-and-community/artificial-intelligence-on-the-farm-practical-opportunities-for-new-zealand-dairy-farmers/)) ([NZARN](https://nzarn.org.nz/2026/10/20/rachel-durie-practical-use-of-genai-insights-from-dairy-farmers-and-rural-professionals/))
 
-The strongest current applications are low-risk, human-reviewed tasks:
+Adoption is more organised after the farm gate. Microsoft reports that 35% of Fonterra's global workforce was actively using AI tools by February 2026, across Copilot products and Fonterra's own Co-op GPT. This is a vendor-published figure. ([Microsoft](https://news.microsoft.com/source/asia/features/how-ai-is-helping-fonterra-work-differently-across-the-co-operative/))
 
-- Drafting employment, health and safety or compliance documents.
-- Summarising research and technical guidance.
-- Translating farm instructions.
-- Preparing meeting notes and reports.
-- Searching trusted internal knowledge.
-- Analysing spreadsheets and structured records.
-- Supporting scenario discussions without making the final decision.
+### Horticulture and environmental sensing
 
-The central limitation is that general-purpose models do not automatically understand local farm conditions, tacit knowledge, animal-health context or the reliability of the data supplied to them. Their outputs need source control, review and clear boundaries around personal, commercial and animal-health information.
+Hectre's external fruit-inspection products are commercial. Its Auckland hyperspectral laboratory, which is developing ways to see inside fruit, opened in October. The programme targets an algorithm with at least 80% accuracy by June 2027 and validation in a packhouse by June 2028. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html)) University of Canterbury work on AI-based soil-moisture estimation is still at the research stage. ([University of Canterbury](https://www.canterbury.ac.nz/news-and-events/news/2026/ai-powered-system-set-to-transform-water-use-for-farmers-))
 
-### Horticulture, weather and packhouse systems
+Not every sensor-based decision tool is AI. The line between telemetry, rule-based alerts and machine learning still matters when judging adoption claims.
 
-Horticulture has a substantial AI pipeline, but deployment is uneven.
+### Biosecurity
 
-Hectre’s external inspection systems are commercial, while internal-fruit analysis remains in development. UC Vision and HoloCrop continue to work on three-dimensional crop reconstruction and fruit counting, while University of Canterbury researchers are developing an AI-enabled soil-moisture system combining sensors, satellite signals and modelling. These projects demonstrate strong technical capability but do not yet amount to widespread autonomous horticulture. ([University of Canterbury soil-moisture project](https://www.canterbury.ac.nz/news-and-events/news/2026/ai-powered-system-set-to-transform-water-use-for-farmers-)) ([canterbury.ac.nz](https://www.canterbury.ac.nz/news-and-events/news/2026/ai-powered-system-set-to-transform-water-use-for-farmers-?utm_source=openai))
+Biosecurity agencies have announced or tested several AI tools:
 
-There is also a wider layer of predictive environmental technology. Metris, for example, operates weather stations and sensors for orchard-specific frost, wind, evapotranspiration, soil-moisture and disease-risk information. This is valuable decision support, but not every predictive or sensor-based system should automatically be classified as AI. The distinction matters because agricultural technology discussions often conflate telemetry, rules-based alerts, statistical models and machine learning. ([Farmers Weekly on Metris](https://www.farmersweekly.co.nz/technology/weather-technology-takes-guesswork-out-of-orchard-management/)) ([farmersweekly.co.nz](https://www.farmersweekly.co.nz/technology/weather-technology-takes-guesswork-out-of-orchard-management/?utm_source=openai))
+- A generative-AI pilot to help draft import health standards, with Biosecurity New Zealand experts keeping final decisions. ([Beehive](https://www.beehive.govt.nz/release/new-ai-tool-help-develop-biosecurity-standards))
+- AI-enabled cameras for yellow-legged hornet surveillance. ([MPI](https://www.mpi.govt.nz/news/media-releases/new-technology-introduced-for-autumn-push-in-hornet-eradication))
+- A portable system from Earth Sciences New Zealand that identifies submerged invasive weeds in underwater video. ([Earth Sciences NZ](https://earthsciences.nz/news/ai-helps-pinpoint-submerged-invasive-weeds-impacting-our-aquatic-environments))
 
-### Biosecurity and environmental monitoring
+None of these has published evidence of performance or routine use.
 
-AI adoption is also expanding in the wider agricultural system, particularly in biosecurity.
+### Physical AI and drones
 
-The Government has been developing a generative-AI tool to assist with the document-heavy preparation of import health standards. A four-month pilot was announced in July, with final decisions remaining with Biosecurity New Zealand experts. No public evaluation of the pilot’s accuracy, time savings or ongoing operating status was identified in the available material. ([Beehive announcement](https://www.beehive.govt.nz/release/new-ai-tool-help-develop-biosecurity-standards)) ([beehive.govt.nz](https://www.beehive.govt.nz/release/new-ai-tool-help-develop-biosecurity-standards?utm_source=openai))
-
-Biosecurity New Zealand has also tested AI-enabled cameras to monitor yellow-legged hornets, while Earth Sciences New Zealand researchers have developed a portable AI system to identify submerged invasive weeds in underwater video. The latter has been tested in several lakes and rivers, including Lake Whakatipu, the Kawarau River, Lake Wānaka and Lake Ōkataina. ([MPI hornet technology](https://www.mpi.govt.nz/news/media-releases/new-technology-introduced-for-autumn-push-in-hornet-eradication)) ([Earth Sciences New Zealand](https://earthsciences.nz/news/ai-helps-pinpoint-submerged-invasive-weeds-impacting-our-aquatic-environments)) ([mpi.govt.nz](https://www.mpi.govt.nz/news/media-releases/new-technology-introduced-for-autumn-push-in-hornet-eradication?utm_source=openai))
-
-These applications show that agricultural AI is not confined to farm production. Biosecurity, environmental compliance, pest surveillance and market access may provide some of the strongest public-value use cases because early detection can prevent much larger losses.
-
-### Physical AI and robotics
-
-Physical AI remains less mature than software-based decision support.
-
-Current New Zealand examples include:
-
-- Virtual fencing and animal guidance.
-- In-shed computer vision.
-- Orchard scanning.
-- Automated fruit inspection.
-- Soil and weather sensing.
-- Drone-based monitoring and application.
-- AI-enabled pest surveillance.
-- Research into autonomous vehicles and outdoor robotics.
-
-The challenge is not only model performance. Physical systems must operate safely in variable terrain, weather, dust, darkness, poor connectivity and changing biological conditions. They must also be supportable by farm teams and have a fallback mode when hardware or communications fail.
-
-Government reforms may widen access to agricultural drones, but the change is not yet in force. The announced notification-based pathway is expected to take effect in mid-2027 after detailed design and engagement. Under current guidance, agricultural spraying and topdressing by unmanned aircraft still require the relevant Part 102 certification. ([Beehive drone reform announcement](https://www.beehive.govt.nz/release/agricultural-productivity-soar-drone-reform)) ([CAA guidance](https://www.aviation.govt.nz/assets/drones/operating-considerations/UA-Operating-considerations_agrichemicals-and-VTA.pdf)) ([beehive.govt.nz](https://www.beehive.govt.nz/release/agricultural-productivity-soar-drone-reform?trk=public_post_comment-text&utm_source=openai))
+Under current rules, agricultural spraying and topdressing by drone still require Part 102 certification. ([CAA](https://www.aviation.govt.nz/assets/drones/operating-considerations/UA-Operating-considerations_agrichemicals-and-VTA.pdf)) The proposed notification pathway for lower-risk work is due in mid-2027. The Agricultural Drone Association supports it. Aviation industry groups have raised concerns about competency and chemical safety. ([Rural News](https://www.ruralnewsgroup.co.nz/rural-news/rural-agribusiness/nz-agricultural-drone-certification-reform-2027))
 
 ## Governance, Policy and Regulation
 
-### New Zealand remains principles-based and technology-neutral
+New Zealand still has no standalone AI Act. MBIE describes its approach as light-touch, principles-based and technology-neutral. Farm AI is governed through existing law on privacy, animal welfare, health and safety, agrichemicals, aviation, biosecurity and contracts. ([MBIE](https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/new-zealands-ai-strategy-investing-with-confidence/addressing-barriers-to-ai-uptake-in-new-zealand)) That gives vendors and farm businesses flexibility, but they must turn those general principles into practical safeguards themselves.
 
-New Zealand’s AI strategy continues to favour adoption through existing law, responsible-business guidance and sector-specific controls rather than a standalone AI Act. MBIE describes the approach as light-touch, principles-based and technology-neutral, relying on frameworks such as privacy, consumer protection, human rights, health and safety and environmental law. ([MBIE AI strategy](https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/new-zealands-ai-strategy-investing-with-confidence/addressing-barriers-to-ai-uptake-in-new-zealand)) ([mbie.govt.nz](https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/new-zealands-ai-strategy-investing-with-confidence/addressing-barriers-to-ai-uptake-in-new-zealand?utm_source=openai))
+Four issues matter most:
 
-For agriculture, obligations may arise under:
-
-- The Privacy Act 2020.
-- Animal-welfare law and relevant codes of welfare.
-- Health and safety requirements.
-- Agrichemical and environmental controls.
-- Aviation rules for drones.
-- Biosecurity and traceability requirements.
-- Consumer, export-market and product-quality claims.
-- Employment and workplace-monitoring obligations.
-- Intellectual property, confidentiality and contractual data rights.
-
-This approach is flexible, but it also leaves vendors and agricultural businesses responsible for translating general principles into operating safeguards.
-
-### Privacy obligations are becoming more relevant to farm AI
-
-Farm AI often handles data that is not obviously personal: animal identifiers, employee activity, contractor records, geolocation, video, health observations and farm performance. Some of these datasets can become personal information when linked to identifiable workers, contractors, customers or landowners.
-
-The Privacy Commissioner advises organisations to conduct a privacy assessment before using AI with personal information and warns that free or trial AI tools may not provide adequate safeguards. The new Information Privacy Principle 3A, which came into force on 1 May 2026, also strengthens obligations when personal information is collected indirectly. ([Privacy Commissioner guidance](https://www.privacy.org.nz/resources-and-learning/knowledge-base/view/641/)) ([IPP3A guidance](https://www.privacy.org.nz/assets/New-order/Resources-/Publications/Guidance-resources/AI-Guidance-Resources-/IPP3A-General-Information-Paper-A1150454.pdf)) ([privacy.org.nz](https://www.privacy.org.nz/resources-and-learning/knowledge-base/view/641/?utm_source=openai))
-
-For agricultural businesses, practical controls should include clear vendor terms, access permissions, retention rules, human review, audit trails and an understanding of whether data may be used to train external models.
-
-### Animal welfare remains the key test for virtual fencing
-
-Virtual fencing creates a direct governance issue because software and wearable hardware influence animal movement through cues and, in some systems, aversive stimulation.
-
-LIFT’s stated design principles include monitoring animal welfare, measuring environmental outcomes, retaining farmer control and reporting trade-offs. This is important because the relevant question is not simply whether a virtual boundary can contain animals. It is whether animals learn consistently, whether individual animals are identified when they do not respond, whether water and shelter remain accessible, and what happens during power, GPS, battery or communications failures.
-
-The public evidence base is still developing. Company welfare charters and farmer accounts provide useful operational information, but they are not substitutes for independent, longitudinal assessment across different breeds, terrains, seasons and management systems.
-
-### Data ownership and interoperability are becoming strategic issues
-
-AI value increases when data from different systems can be combined. Yet farmers may face difficulty extracting, transferring or reusing data generated through vendor platforms.
-
-The early-stage Atamai project is explicitly testing a farmer-controlled data aggregation model, initially focused on compliance and certification. Its developers argue that farmers should benefit more directly from data generated on their land. The tool is still being tested and is not evidence of a mature industry-wide data cooperative. ([Farmers Weekly on Atamai](https://www.farmersweekly.co.nz/technology/new-farm-data-tool-aims-to-give-farmers-greater-control/)) ([farmersweekly.co.nz](https://www.farmersweekly.co.nz/technology/new-farm-data-tool-aims-to-give-farmers-greater-control/?utm_source=openai))
-
-Industry discussions also identify interoperability as a major barrier. Different machinery, sensor and software platforms can create vendor lock-in and prevent farmers from building a complete view of the farm. This issue is likely to become more important as AI assistants depend on access to multiple data sources. ([Farmers Weekly on interoperability](https://www.farmersweekly.co.nz/technology/farm-technology-industry-tackles-costly-data-compatibility-divide/)) ([farmersweekly.co.nz](https://www.farmersweekly.co.nz/technology/farm-technology-industry-tackles-costly-data-compatibility-divide/?utm_source=openai))
-
-### Drone reform is an enabling policy, not yet an adoption result
-
-The Government has announced a simpler future pathway for routine agricultural drone operations, including spraying, spreading fertiliser and distributing seed. The proposed changes are intended to reduce certification costs and delays, but they are scheduled for mid-2027 and the detailed rules remain to be designed.
-
-Industry groups have raised concerns about training, competency, hazardous chemicals, terrain and regulator oversight. The policy may eventually support wider drone adoption, but the announcement itself is not evidence that AI-enabled agricultural drones are operating at scale in New Zealand.
+- **Privacy.** Animal, location, video and staff-activity data can become personal information once it is linked to identifiable people. The Privacy Commissioner advises a privacy assessment before using AI with personal information. Information Privacy Principle 3A, in force since 1 May 2026, tightens obligations when personal information is collected indirectly. ([Privacy Commissioner](https://www.privacy.org.nz/resources-and-learning/knowledge-base/view/641/))
+- **Animal welfare.** Virtual fencing steers animals through software and wearable cues. Key questions include how individual animals learn, how non-responders are handled, and what happens when batteries or connectivity fail. These need independent, long-term assessment. LIFT is the best-placed domestic programme to provide it.
+- **Data control and interoperability.** The more assistants like Mav depend on one vendor's data, the more it matters whether farmers can export data and combine it across platforms. Farmer-controlled models such as Atamai remain early. ([Farmers Weekly](https://www.farmersweekly.co.nz/technology/new-farm-data-tool-aims-to-give-farmers-greater-control/))
+- **Resilience and sovereignty.** This issue is newly prominent. Farms that depend on AI now also need to know where their data is hosted, how systems behave during outages or cyber incidents, and what manual fallback exists. Existing policy guidance does not directly address this for agriculture.
 
 ## Case Studies
 
-### Mav: from farm data to approved action
+| Case | What it does | Status | Evidence quality |
+|---|---|---|---|
+| Halter Mav | Conversational assistant over collar, pasture, health and mating data; proposes actions for farmer approval | Fully released to 1,200 NZ dairy customers; beef and offshore expansion planned for 2027 | Usage figures and curated case studies from the company; no independent evaluation |
+| Herd-i | Shed-exit cameras score lameness and body condition | Commercial; ~130 NZ farms; US launch | One-farm consultancy analysis (38% fewer treatments, 41% less antibiotic use); no controlled trial |
+| Aimer Farming | Pasture measurement, forecasting and feed plans | Commercial in dairy; beef product planned for 2027; MPI AI-agent project at an early stage | Customer numbers self-reported; public project has minimal spend to date |
+| LIFT (Pāmu, MPI, B+LNZ) | Tests virtual fencing and wearables on sheep and beef farms | Nine demonstration farms operating | Designed to produce strong evidence; no results yet |
+| Hectre | Hyperspectral imaging of internal fruit quality | Lab operating; not yet commercial | Milestones published; accuracy not yet shown |
 
-**Technology:** A conversational AI assistant connected to Halter’s livestock, pasture, mating and health data.
-
-**Operating status:** In beta for New Zealand dairy farms on eligible Pro and Unlimited plans. Farmers can ask questions, receive scheduled reports and approve actions through the system. ([Halter](https://www.halterhq.com/en-nz/mav))
-
-**Evidence status:** Halter reports more than 100,000 beta questions and has published farmer examples. Independent evaluation of accuracy, time savings, financial return and error rates is not yet available.
-
-**Strategic significance:** Mav is an early example of agricultural AI moving from dashboards and alerts toward workflow orchestration. Its success will depend on whether farmers trust the recommendations, whether the underlying data is reliable and whether the system handles exceptions safely.
-
-### Herd-i: computer vision for dairy herd health
-
-**Technology:** In-shed cameras and machine-learning models that assess locomotion and body condition after milking.
-
-**Operating status:** Herd-i reports approximately 130 farms and 145,000 cows monitored daily. The system is commercialised and operating in New Zealand, with a United States expansion under way. ([Herd-i](https://herd-i.com/herd-i-sponsors-nzdia))
-
-**Evidence status:** Farmer reports suggest earlier identification of lameness and reduced workload. Company-published case-study results are encouraging, but broader independent evidence across farms remains limited.
-
-**Strategic significance:** Herd-i shows why contained, repeatable environments are favourable for agricultural computer vision. The system addresses a defined observation problem and fits into an existing milking routine.
-
-### Aimer Farming: pasture intelligence expanding toward beef
-
-**Technology:** Smartphone pasture measurement, satellite imagery, predictive modelling, digital farm representations and automated grazing or supplement plans.
-
-**Operating status:** Aimer reports more than 800 dairy-farm customers across three countries. A dedicated beef offering is planned for 2027. ([Aimer](https://www.aimer-farming.com/blog-articles/aimer-farming-raises-3-million-to-bring-pasture-tech-to-kiwi-beef-farmers-and-new-markets))
-
-**Evidence status:** Commercial adoption is self-reported. The MPI-supported AI-agent project remains in development, and its public tracker does not yet show evidence of large-scale evaluated outcomes.
-
-**Strategic significance:** Aimer’s model demonstrates the value of low-friction measurement, including smartphone use and offline capability. Its next challenge is whether the product can generalise across pasture types, regions and the different economic decisions of beef farms.
-
-### LIFT: virtual fencing as a farm-system experiment
-
-**Technology:** Virtual fencing, livestock monitoring, pasture management and system-level grazing changes.
-
-**Operating status:** Nine commercial farms have been selected across New Zealand. Technology deployment and farm-system baselining are under way. ([Pāmu LIFT update](https://www.pamunewzealand.com/lift-programme-news/lift-programme-names-nine-farms-taking-virtual-fencing-from-planning-to-practice))
-
-**Evidence status:** Early farmer observations are positive but anecdotal. The programme’s planned production, financial, environmental and practical reporting is more significant than any individual testimonial, but robust results have not yet been published.
-
-**Strategic significance:** LIFT is designed to test where virtual fencing changes the economics and management of hill-country farms, rather than simply whether collars function.
-
-### Hectre: internal fruit quality remains pre-commercial
-
-**Technology:** Hyperspectral imaging and computer vision for detecting internal apple defects and quality characteristics.
-
-**Operating status:** Research laboratory open in Auckland. Algorithm development is targeted for 2027 and commercial packhouse validation for 2028. ([University of Auckland](https://www.auckland.ac.nz/en/news/2026/11/02/new-hectre-lab-fruit-innovation.html))
-
-**Evidence status:** Hectre’s external inspection products are commercial; the internal-analysis project remains a research and prototype programme.
-
-**Strategic significance:** The project shows how New Zealand can use domestic horticulture and packhouse operations as a testbed for export-oriented food technology.
-
-### Biosecurity AI: document automation under expert control
-
-**Technology:** Generative AI to assist with preparing import health standards.
-
-**Operating status:** A four-month pilot was announced in July 2026. The available public material does not yet establish whether the tool has moved into routine production use.
-
-**Evidence status:** No public performance evaluation was identified.
-
-**Strategic significance:** The project illustrates a relatively cautious public-sector pattern: use AI for document-intensive work while keeping expert officials responsible for final decisions.
+Taken together, the commercial cases are strongest in the fixed, repeated settings of livestock management. The best evidence, however, is expected from a public–industry programme (LIFT) that has not yet reported. That gap between commercial momentum and tested outcomes defines the current period.
 
 ## Trends
 
-### 1. AI is moving from prediction toward action
+**AI is moving from dashboards to decisions.** Mav's full release makes an assistant that can recommend actions a mainstream product for about 1,200 New Zealand dairy farms. That raises the bar for accuracy, explaining its reasoning, permissions and human override. Errors now lead to actions, not just misleading charts.
 
-The most important product shift is the move from measuring conditions to recommending or executing the next step. Halter’s Mav can connect farm data to approved changes. Aimer is developing decision support around pasture and feed. This is more valuable than another dashboard, but it also raises the standard for accuracy, explainability, permissions and human override.
+**Investment is concentrating.** One company now holds a large share of sector capital, customers and farm data. This can pay for fast product development, but it increases the risk of farmers being locked into one vendor. It also means that much of the national evidence about pastoral AI sits inside private companies.
 
-### 2. Adoption is concentrated in data-rich, repeated workflows
+**Export markets increasingly set priorities.** Halter, Herd-i and Aimer all use New Zealand as a testbed and reference market while growing offshore. New Zealand farmers benefit from early access. The risk is that product roadmaps will favour large US operations over the affordability and simplicity needed by smaller or less-connected New Zealand farms.
 
-AI is advancing fastest where:
+**Company-curated evidence is becoming more detailed, but it is not independent.** Halter's archive and Herd-i's one-farm figures are more specific than slogans. They are still selected by the companies or drawn from single farms. What is missing is comparison groups, failure rates, and returns broken down by farm type and region.
 
-- The same observation is made repeatedly.
-- The operating environment is reasonably controlled.
-- Data is generated as part of an existing workflow.
-- The economic decision is clear.
-- The user receives a specific next action.
-
-This favours in-shed computer vision, pasture measurement, virtual fencing and packhouse inspection over broad, farm-wide “digital brain” claims.
-
-### 3. Commercial scale is ahead of independent evidence
-
-Halter, Herd-i and Aimer now report substantial operating footprints. Those figures show market activity, not necessarily net sector impact.
-
-The most important missing evidence includes:
-
-- Average return on investment across customers.
-- Effects on labour requirements and labour quality.
-- Reliability and downtime.
-- Animal-welfare outcomes.
-- Environmental effects.
-- Differences between early adopters and ordinary farms.
-- Distribution of benefits across farm sizes and regions.
-
-The industry will become more credible as it publishes denominators, comparison groups, failure rates and negative results alongside successful case studies.
-
-### 4. Reliability is becoming a competitive advantage
-
-In agriculture, a model can be accurate while the product still fails commercially because a collar loses power, a camera is obstructed, a network drops out or an alert arrives too late.
-
-Vendors are increasingly competing on service design: installation, support, connectivity, maintenance, data recovery and fallback procedures. This is particularly important as AI systems begin to influence animal movement, grazing plans, irrigation or chemical application.
-
-### 5. Interoperability may determine who captures the value
-
-The next generation of agricultural assistants will need to draw on farm maps, animal records, weather, pasture, machinery, environmental and financial information.
-
-If these data remain trapped in separate platforms, the result will be fragmented assistants that each understand only part of the farm. If they can be combined under farmer-controlled permissions, AI may create more valuable whole-system insights.
-
-This makes open interfaces, export rights, common standards and transparent vendor contracts strategically important, even though they are less visible than new model releases.
-
-### 6. Physical AI is advancing faster than farm-wide adoption
-
-The technical capability for computer vision, virtual fencing, sensing and autonomous machinery is improving. Adoption remains constrained by:
-
-- Capital cost.
-- Connectivity.
-- Workforce capability.
-- Safety and animal welfare.
-- Integration with existing systems.
-- Seasonal and geographic variation.
-- The need for local servicing and support.
-
-New Zealand’s varied landscapes make it a valuable test environment, but they also make it difficult to generalise results from one farm or region.
-
-### 7. Export orientation remains central
-
-Halter, Hectre, Herd-i and Aimer are using New Zealand as both a development environment and a reference market. The domestic sector benefits from access to locally developed tools, but companies also need international scale to support product development and investment.
-
-This creates a tension. Products may be optimised for export-market growth and high-performing early adopters rather than for affordability, interoperability and simplicity across smaller or less-connected New Zealand farms.
+**Resilience is becoming a governance topic.** Cyber incidents in 2026 and warnings from farm leaders are pushing the question beyond privacy: can a farm keep running when its AI does not?
 
 ## Outlook
 
-Over the next two years, the most credible pathways for agricultural AI adoption are likely to be:
+Milestones to watch in 2027:
 
-1. **Expansion of farm-specific assistants**  
-   Mav and similar products will likely add more data sources, scheduled monitoring and approved workflow actions. The important test will be whether these systems reduce decision time without increasing error, dependency or data lock-in.
+- **Mav's expansion to beef and offshore markets.** The test is whether it works on hill-country beef farms with patchier data and connectivity than dairy farms.
+- **Aimer's beef launch and MPI tracker updates.** These will show whether the AI-agent co-investment starts to scale.
+- **Hectre's June 2027 algorithm milestone,** the first public test of internal fruit-quality AI.
+- **First LIFT results.** This is the most important pending New Zealand evidence on virtual fencing economics and welfare.
+- **Detailed drone rules before the mid-2027 start.** Competency and chemical-safety requirements will decide whether uptake widens safely.
+- **The NZIAT AI platform decision.** This will show whether agriculture-focused proposals, such as BioAI or edge autonomy, receive public investment.
+- **Outcomes of Biosecurity New Zealand's AI pilot,** the clearest test of generative AI in agricultural regulation.
 
-2. **Aimer’s entry into beef farming**  
-   The planned 2027 beef product will test whether pasture intelligence can move beyond dairy’s established measurement routines and address beef-specific finishing, stocking and processor requirements.
-
-3. **Evidence from LIFT**  
-   LIFT should become the most important source of New Zealand-specific evidence on virtual fencing. Its value will depend on transparent reporting of costs, failures, animal responses, environmental results and differences between farms.
-
-4. **Commercial validation of horticultural sensing**  
-   Hectre’s June 2027 algorithm target and June 2028 packhouse-validation target should clarify whether internal-fruit AI can meet the accuracy and throughput requirements of export horticulture.
-
-5. **Growth in livestock computer vision**  
-   Herd-i’s expansion suggests that fixed-camera systems addressing defined animal-health observations may scale faster than more ambitious autonomous systems.
-
-6. **More AI in biosecurity and compliance**  
-   Document processing, pest surveillance, traceability and environmental reporting are likely to attract adoption because they have clear public and commercial value and can retain human decision-makers.
-
-7. **Agricultural drone reform as a 2027 test**  
-   If the proposed notification pathway is implemented with suitable training and safety requirements, it may lower the barrier to drone-based monitoring and application. Until then, the policy remains an announced reform rather than a deployment result.
-
-8. **A sharper divide between prepared and unprepared businesses**  
-   Farms with clean data, reliable connectivity, capable staff and a specific business problem will be better positioned to gain value. Businesses buying disconnected tools without a change plan are more likely to remain at the basic-adoption stage.
-
-The largest unanswered question is distribution. AI may lift productivity substantially in data-rich, well-capitalised operations while leaving smaller farms and remote regions behind. Broad adoption will require extension, finance, interoperability, training and independent evaluation—not only more prototypes.
+The main risk is uneven benefit. Well-capitalised, well-connected farms with clean data are best placed to gain. Without independent evaluation, interoperability and extension support, the gap between leading farms and the rest is likely to widen.
 
 ## Overall Assessment
 
-AI in New Zealand agriculture is **operational in selected workflows, increasingly capable of taking action, and still far from sector-wide transformation**.
+New Zealand agriculture ends 2026 with its strongest commercial AI position yet. A domestic company is valued at US$5.3 billion, an AI farm assistant is in general release to about 1,200 dairy farms, and computer-vision herd monitoring is operating at scale. These are real operating deployments, not pilots.
 
-The strongest evidence is now in livestock and pastoral systems. Halter has reached substantial reported hardware scale and launched Mav as a farm-specific AI assistant. Herd-i has built a growing commercial deployment for cow-health monitoring. Aimer is expanding its pasture platform and preparing a beef offering. These systems demonstrate that agricultural AI can move beyond experimentation when it is attached to a repeated, economically important decision.
+The evidence has not kept pace with the capital. Almost every quantified benefit still comes from vendors, single farms or self-reported surveys. The publicly funded evaluations that could change this (LIFT, the biosecurity pilot and the national AI platform) had not reported as of the end of 2026. Sector-level adoption still trails the wider economy.
 
-Horticulture has a strong development pipeline. Hectre’s laboratory is now operating, while research teams continue to develop crop scanning, soil-moisture and internal-quality systems. Most of this work remains in proof-of-concept, prototype or commercial-validation stages.
-
-The public sector is also beginning to use AI in biosecurity and regulatory workflows, but the available evidence is still dominated by pilot announcements and policy intent. The national AI research platform remains strategically important but is not yet visible as a mature, agriculture-facing operating service.
-
-The central correction to industry hype is therefore unchanged: **New Zealand can build globally ambitious agricultural AI while most farms remain basic users or non-users.** The next phase will be judged less by model capability than by reliability, data access, farmer control, animal welfare and independently credible evidence of value.
-
-The technologies most likely to endure will be those that combine agricultural expertise with robust infrastructure, transparent governance, human oversight and measurable improvements in ordinary farm operations.
+For industry stakeholders, the key question for 2027 is no longer whether agricultural AI works commercially. It is whether its benefits can be shown independently, spread beyond early adopters, and kept resilient and under farmer control as more farm decisions run through a small number of platforms.
